@@ -52,10 +52,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: 9f6e7f05783276d217311e1b2ab6ea6bb1f8b536
 workflow-type: tm+mt
-source-wordcount: '2543'
-ht-degree: 99%
+source-wordcount: '2498'
+ht-degree: 94%
 ---
 # Campaign Web et console cliente Campaign {#capabilities-matrix}
 
@@ -85,12 +85,12 @@ Utilisez les liens fournis pour parcourir la documentation de Campaign v8 (cons
 
 ## Canaux de communication {#channels-capabilities}
 
-Avec l’interface d’utilisation de Campaign Web, vous pouvez créer, concevoir et envoyer des **e-mails**, des **SMS**, des **notifications push** et du **courrier**, puis mesurer leur impact à l’aide de divers rapports dédiés, comme indiqué [dans cette section](../msg/gs-messages.md). Toutefois, les canaux suivants ne sont actuellement **pas** disponibles : in-app, LINE, centre d’appels/canal personnalisé, marketing social avec X (Twitter).
+Grâce à l’interface utilisateur web de Campaign, vous pouvez créer, concevoir et envoyer des **e-mails**, des **SMS**, des **notifications push**, du **courrier**, des **messages LINE**, des **diffusions de centre d’appels** et des **diffusions de canal personnalisé**, et mesurer leur impact à l’aide de divers rapports dédiés, comme décrit [dans cette section](../msg/gs-messages.md). Cependant, les canaux suivants ne sont actuellement **pas** disponibles : in-app, marketing social avec X (Twitter).
 
-Utilisez les liens fournis pour parcourir la documentation de Campaign v8 (console cliente) et en savoir plus sur ces canaux.
+Certaines fonctionnalités de canal ne sont disponibles que dans la console cliente :
 
-* **Messagerie LINE** LINE est une application gratuite de messagerie instantanée, d’appels vocaux et vidéo, disponible sur tous les appareils mobiles et sur PC. Adobe Campaign vous permet d’envoyer des messages LINE uniquement depuis la console cliente. [En savoir plus](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/line.html?lang=fr){target="_blank"}
-* **Centre d’appel et canaux personnalisés**. Le centre d’appel et d’autres canaux personnalisés peuvent être implémentés dans votre environnement Campaign. Ces canaux ne peuvent être disponibles que dans la console cliente. [Apprenez-en davantage en consultant la documentation de Campaign Classic v7.](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/communication-channels.html?lang=fr#other-channels){target="_blank"}
+* **Rapports du centre d’appels**. Les rapports ne sont pas disponibles dans l’interface utilisateur web pour le canal du centre d’appel. Utilisez la console cliente pour y accéder. [En savoir plus](../call-center/gs-call-center.md)
+* **Configuration de canal personnalisée**. Vous créez des diffusions pour des canaux personnalisés dans l’interface utilisateur web, mais vous configurez le canal personnalisé lui-même dans la console cliente. [En savoir plus](../call-center/gs-custom-channel.md)
 * **Marketing social** avec X (Twitter). Vous interagissez avec vos clientes et clients via X (Twitter) en publiant des messages et en envoyant des messages directs. Cette fonctionnalité, fournie avec le module complémentaire de marketing social, n’est disponible que depuis la console cliente. [En savoir plus](https://experienceleague.adobe.com/docs/campaign/campaign-v8/connect/ac-tw.html?lang=fr){target="_blank"}
 
 ## Landing pages et applications web {#Webapps-capabilities}

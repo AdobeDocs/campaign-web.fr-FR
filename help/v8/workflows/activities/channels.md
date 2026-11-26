@@ -1,7 +1,7 @@
 ---
 audience: end-user
 title: Utiliser une activité de workflow de diffusion
-description: Découvrez comment ajouter une activité de workflow de diffusion (E-mail, Notification push, SMS, WhatsApp, Courrier).
+description: Découvrez comment ajouter une activité de workflow de diffusion (e-mail, notification push, SMS, courrier).
 exl-id: 155b40e2-1aa2-4251-bbaa-7e16e36f649e
 TQID: 'https://experienceleague.adobe.com/A58FyTL-G-NDqeY27VY8ZKw5iHg7iQ9KMdOob-yFCFM'
 product_v2:
@@ -14,14 +14,14 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 9f6e7f05783276d217311e1b2ab6ea6bb1f8b536
 workflow-type: tm+mt
-source-wordcount: '995'
+source-wordcount: '987'
 ht-degree: 100%
 ---
-# Activités E-mail, SMS, WhatsApp, Notification push, Courrier {#channel}
+# Activités e-mail, SMS, notification push, courrier {#channel}
 
-Adobe Campaign Web vous permet d’automatiser et d’exécuter des campagnes marketing sur les canaux e-mail, SMS, WhatsApp, courrier et notification push. Vous pouvez combiner des activités de canal dans la zone de travail du workflow afin de créer des workflows cross-canal qui déclenchent des actions en fonction du comportement de la clientèle et des données.
+Adobe Campaign Web vous permet d’automatiser et d’exécuter des campagnes marketing sur les canaux e-mail, SMS, courrier et notification Push. Vous pouvez combiner des activités de canal dans la zone de travail du workflow afin de créer des workflows cross-canal qui déclenchent des actions en fonction du comportement de la clientèle et des données.
 
 Vous pouvez, par exemple, créer une campagne de bienvenue par e-mail qui inclut une série de messages sur différents canaux, tels que les canaux e-mail, SMS, notifications push et courrier. Vous pouvez également envoyer un e-mail de relance une fois qu’un client ou une cliente effectue un achat, ou encore envoyer un message d’anniversaire personnalisé par SMS.
 
@@ -34,7 +34,6 @@ Grâce aux activités de canal, vous pouvez créer des campagnes personnalisées
 >* [Créer une diffusion par SMS autonome](../../sms/create-sms.md)
 >* [Créer une diffusion par notification push autonome](../../push/create-push.md)
 >* [Créer une diffusion par courrier autonome](../../direct-mail/create-direct-mail.md)
->* [Créer une diffusion WhatsApp autonome](../../whatsapp/create-whatsapp.md)
 
 ## Conditions préalables requises {#channel-activity-prereq}
 
@@ -81,7 +80,7 @@ Commencez à créer votre workflow avec les activités pertinentes :
 
 Pour configurer une diffusion dans le cadre d’un workflow, procédez comme suit :
 
-1. Ajoutez une activité de canal : **[!UICONTROL E-mail]**, **[!UICONTROL SMS]**, **[!UICONTROL WhatsApp]**, **[!UICONTROL Notification push (Android)]**, **[!UICONTROL Notification push (iOS)]** ou **[!UICONTROL Courrier]**.
+1. Ajoutez une activité de canal : **[!UICONTROL E-mail]**, **[!UICONTROL SMS]**, **[!UICONTROL Notification push (Android)]**, **[!UICONTROL Notification Push (iOS)]** ou **[!UICONTROL Courrier]**.
 
 1. Sélectionnez le **Type de diffusion** : unique ou récurrent.
 

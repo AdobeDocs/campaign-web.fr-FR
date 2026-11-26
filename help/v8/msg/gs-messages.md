@@ -14,18 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 9f6e7f05783276d217311e1b2ab6ea6bb1f8b536
 workflow-type: tm+mt
-source-wordcount: '172'
-ht-degree: 100%
+source-wordcount: '176'
+ht-degree: 74%
 ---
 # Commencer avec les messages{#gs-messages}
 
-Avec Adobe Campaign, vous pouvez envoyer des campagnes cross-canal, y compris sous forme d’e-mails, de SMS, de notifications push, de [WhatsApp](../whatsapp/get-started-whatsapp.md) et de courrier, puis mesurer leur impact à l’aide de différents rapports dédiés.
+Avec Adobe Campaign, vous pouvez réaliser des campagnes cross-canal, notamment par e-mail, SMS, notification push et courrier, et mesurer leur impact à l’aide de différents rapports dédiés.
 
 Vous concevez et envoyez ces messages à l’aide de diffusions, et vous pouvez les personnaliser pour chaque destinataire. Ces diffusions peuvent être autonomes ou incluses dans des workflows, dans le cadre d’une campagne marketing. Découvrez comment créer et gérer des diffusions dans Adobe Campaign dans [cette section](gs-deliveries.md).
 
-Adobe Campaign v8 inclut les canaux de diffusion suivants : e-mail, SMS, notifications push et courrier. Les autres canaux tels que la messagerie in-app ou le marketing social avec X (Twitter) ne sont pas encore pris en charge.
+Adobe Campaign v8 comprend les canaux de diffusion suivants : e-mail, SMS, notification push, courrier, LINE, centre d’appel et canaux personnalisés. Les autres canaux tels que la messagerie in-app ou le marketing social avec X (Twitter) ne sont pas encore pris en charge.
 
 Parcourez les sections ci-dessous pour découvrir comment créer et envoyer des messages.
 
