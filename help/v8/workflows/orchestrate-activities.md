@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
 workflow-type: tm+mt
-source-wordcount: '1791'
-ht-degree: 96%
+source-wordcount: '1827'
+ht-degree: 94%
 ---
 # Orchestrer les activités {#orchestrate}
 
@@ -55,9 +55,9 @@ La barre d’outils, située dans le coin supérieur droit de la zone de travail
 
 ## Enregistrer ou ignorer vos modifications {#save-cancel}
 
-Utilisez le bouton **[!UICONTROL Enregistrer]** en haut de l’écran pour enregistrer les modifications apportées à votre workflow.
+Utilisez le bouton **[!UICONTROL Enregistrer]**, en haut de l’écran, pour enregistrer les modifications apportées à votre workflow.
 
-Dès que vous apportez une modification, un bouton **[!UICONTROL Annuler]** devient également disponible à côté de **[!UICONTROL Enregistrer]**. Cliquez dessus pour ignorer toutes les modifications non enregistrées et restaurer la dernière version enregistrée du workflow. Comme cette action est irréversible, un message de confirmation s’affiche avant l’abandon des modifications.
+Dès que vous apportez une modification, un bouton **[!UICONTROL Annuler]** est également disponible à côté de **[!UICONTROL Enregistrer]**. Cliquez dessus pour ignorer toutes les modifications non enregistrées et restaurer la dernière version enregistrée du workflow. Comme cette action est irréversible, un message de confirmation s’affiche avant l’abandon des modifications.
 
 ## Gérer des activités {#manage}
 
@@ -74,6 +74,10 @@ Vous pouvez ainsi :
 * **Déplacez** une activité et tous ses nœuds enfant vers une autre transition. Voir [cette section](#move).
 * Accédez aux **Options d’exécution** de l’activité.
 * Accédez aux **Logs et tâches** de l’activité.
+
+>[!NOTE]
+>
+>Une activité désactivée ne produit aucune donnée. Vous ne pouvez donc pas démarrer le workflow si une activité activée a besoin de ces données, même avec d’autres activités entre les deux. Pour arrêter le workflow à une activité, mettez l’activité en pause à la place.
 
 Plusieurs activités de **Ciblage**, telles que **Combiner** ou **Déduplication**, vous permettent de traiter la population restante et de l’inclure dans une transition de sortie supplémentaire. Par exemple, si vous utilisez une activité **Partage**, le complément est constitué de la population qui ne correspond à aucun des sous-ensembles définis précédemment. Pour utiliser cette fonctionnalité, activez l’option **Générer le complément**.
 

@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
 workflow-type: tm+mt
-source-wordcount: '567'
-ht-degree: 100%
+source-wordcount: '583'
+ht-degree: 97%
 ---
 # Démarrer et surveiller vos workflows {#start-monitor}
 
@@ -23,6 +23,8 @@ Une fois que vous avez créé votre workflow et conçu les tâches à effectuer 
 ## Démarrez le workflow {#start}
 
 Pour démarrer le workflow, accédez au menu **[!UICONTROL Workflows]** ou à la campagne associée, puis cliquez sur le bouton **[!UICONTROL Démarrer]** dans le coin supérieur droit de la zone de travail.
+
+Le workflow ne peut pas démarrer si une activité activée nécessite des données provenant d’une activité désactivée. [En savoir plus](orchestrate-activities.md#manage)
 
 Une fois le workflow en cours d’exécution, chaque activité de la zone de travail est exécutée dans un ordre séquentiel, jusqu’à ce que le workflow soit terminé.
 
