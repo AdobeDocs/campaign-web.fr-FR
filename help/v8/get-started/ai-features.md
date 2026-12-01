@@ -67,8 +67,8 @@ Coworker Adobe une expérience de conversation qui s’intègre à vos applicati
 
 Pour en savoir plus, consultez la documentation de Coworker :
 
-* [Prise en main du Chat des collègues](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"} — Comment accéder au Chat des collègues et y naviguer, et où chaque expérience est disponible.
-* [Cas d’utilisation de la discussion avec des collègues](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} - toutes les compétences de Campaign, les outils derrière et des exemples d’invites.
+* [Prise en main du Chat des collègues](https://experienceleague.adobe.com/fr/docs/coworker/content/chat/ui-guide){target="_blank"} — Comment accéder au Chat des collègues et y naviguer, et où chaque expérience est disponible.
+* [Cas d’utilisation de la discussion avec des collègues](https://experienceleague.adobe.com/fr/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} - toutes les compétences de Campaign, les outils derrière et des exemples d’invites.
 
 ## Accéder à un collègue {#access-coworker}
 
@@ -113,7 +113,7 @@ Les invites suggérées dépendent de la page sur laquelle vous vous trouvez. Vo
 | **Navigation** | Contrôles de panneau pour démarrer une nouvelle conversation, développer le panneau et le fermer | Rail de navigation avec **[!UICONTROL Nouvelle conversation]**, **[!UICONTROL Accueil]**, **[!UICONTROL Conversations]**, **[!UICONTROL Artefacts]** et **[!UICONTROL Personnalisations]**, et vos conversations récentes |
 | **Compétences en matière de campagne** | Mêmes compétences | Mêmes compétences |
 
-Pour plus d&#39;informations sur les options d&#39;accès et sur leur disponibilité, consultez [Prise en main du Chat avec un collègue](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}.
+Pour plus d&#39;informations sur les options d&#39;accès et sur leur disponibilité, consultez [Prise en main du Chat avec un collègue](https://experienceleague.adobe.com/fr/docs/coworker/content/chat/ui-guide){target="_blank"}.
 
 ## Fonctionnement {#how-it-works}
 
@@ -419,6 +419,6 @@ Non. Tout ce qui écrit dans Campaign doit d&#39;abord être approuvé, et vos a
 
 +++**Où puis-je trouver la liste complète des compétences et des outils de Campaign ?**
 
-Voir les [cas d&#39;utilisation du Chat des collègues : Campaign](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}.
+Voir les [cas d&#39;utilisation du Chat des collègues : Campaign](https://experienceleague.adobe.com/fr/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}.
 
 +++
