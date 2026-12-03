@@ -19,7 +19,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '380'
-ht-degree: 75%
+ht-degree: 77%
 ---
 # Prise en main des rapports de diffusion {#reports}
 
@@ -71,7 +71,7 @@ Pour afficher et gérer les rapports, procédez comme suit :
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_deliveries_overview"
->title="Présentation de la diffusion LINE"
+>title="Vue d’ensemble de la diffusion LINE"
 >abstract="Affichez les messages à diffuser, les messages diffusés et les erreurs de diffusion pour votre diffusion LINE."
 
 >[!CONTEXTUALHELP]
