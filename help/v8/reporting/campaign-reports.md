@@ -20,7 +20,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '377'
-ht-degree: 86%
+ht-degree: 100%
 ---
 # Prise en main des rapports de campagne {#campaign-reports}
 
@@ -83,4 +83,4 @@ Pour accéder à vos rapports de campagne et les gérer, procédez comme suit :
 >[!CONTEXTUALHELP]
 >id="acw_campaign_reporting_line_click_streams"
 >title="Flux de clics générés"
->abstract="Afficher l&#39;activité de lien suivi générée par les destinataires de la diffusion LINE."
+>abstract="Affichez l’activité de lien suivi générée par les destinataires de la diffusion LINE."

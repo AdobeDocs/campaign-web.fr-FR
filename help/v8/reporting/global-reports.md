@@ -22,7 +22,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '389'
-ht-degree: 78%
+ht-degree: 100%
 ---
 # Prise en main des rapports globaux {#global-report-gs}
 
@@ -68,13 +68,13 @@ Pour accéder à vos rapports globaux et les gérer, procédez comme suit :
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_deliveries_overview"
->title="Présentation de la diffusion LINE"
+>title="Vue d’ensemble de la diffusion LINE"
 >abstract="Affichez les messages à diffuser, les messages diffusés et les erreurs de diffusion pour LINE."
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_targeted_audience"
 >title="Audience ciblée LINE"
->abstract="Affichez l’audience ciblée par la diffusion LINE et les résultats de la diffusion qui en résultent."
+>abstract="Affichez l’audience ciblée par la diffusion LINE et les résultats de la diffusion."
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_delivery_stats"
@@ -84,7 +84,7 @@ Pour accéder à vos rapports globaux et les gérer, procédez comme suit :
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_line_exclusions"
 >title="Causes d’exclusion LINE"
->abstract="Découvrez pourquoi les profils ciblés ont été exclus de la diffusion LINE, comme les règles d&#39;éligibilité, de validation ou de configuration."
+>abstract="Découvrez pourquoi les profils ciblés ont été exclus de la diffusion LINE, comme les règles d’éligibilité, de validation ou de configuration."
 
 >[!CONTEXTUALHELP]
 >id="acw_global_reporting_throughput_line"
