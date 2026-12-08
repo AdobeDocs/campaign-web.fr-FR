@@ -23,12 +23,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '932'
-ht-degree: 57%
+source-wordcount: '967'
+ht-degree: 56%
 ---
 # Gérer le processus de validation {#campaign-approvals}
+
+>[!CONTEXTUALHELP]
+>id="acw_homepage_welcome_rn2"
+>title="Autres types de validation"
+>abstract="Vous pouvez désormais exiger des validations de budget et de début de diffusion pour les diffusions de Campaign, en plus des validations de contenu et de cible."
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=fr" text="Voir les notes de mise à jour"
 
 >[!IMPORTANT]
 >
@@ -38,15 +44,15 @@ Le processus de validation permet de coordonner plusieurs parties prenantes et d
 
 Lorsque les validations sont activées, vous devez soumettre le contenu ou la cible à la validation. Les réviseurs et réviseuses désignés reçoivent des notifications par e-mail demandant la validation et peuvent les approuver ou les refuser directement depuis l’interface d’utilisation web. Les diffusions ne peuvent pas être envoyées tant que toutes les validations requises n’ont pas été accordées. Vous pouvez activer les éléments suivants :
 
-* **Validation du contenu** : validez le contenu, la conception et la personnalisation du message. Vous pouvez ajouter une étape de modification avant la validation du contenu, gérée par un opérateur désigné, ainsi qu’une étape de validation pour un validant externe une fois le contenu validé en interne.
+* **Validation du contenu** : validation du contenu, de la conception et de la personnalisation du message. Vous pouvez ajouter une étape de modification avant la validation du contenu, gérée par un opérateur désigné, ainsi qu’une étape de validation pour un validant externe une fois le contenu validé en interne.
 * **Validation de la cible** : validez l&#39;audience et les critères de ciblage.
 * **Validation du budget** : validation du budget de la diffusion
-* **Début de diffusion** : permet de restreindre les personnes autorisées à envoyer la diffusion à un réviseur ou une réviseuse spécifique
+* **Démarrage de la diffusion** : permet de restreindre les personnes autorisées à envoyer la diffusion à un réviseur ou une réviseuse spécifique
 * **Confirmation de diffusion** : demandez une confirmation finale avant l&#39;envoi.
 
 ## Configuration des paramètres de validation {#configure-approvals}
 
-Les paramètres de validation sont hérités du modèle de campagne et peuvent être modifiés pour chaque campagne. La même section **[!UICONTROL Validations]** est également disponible dans les paramètres d’une diffusion créée dans une campagne. Elle vous permet de remplacer la configuration au niveau de la campagne pour cette diffusion uniquement.
+Les paramètres de validation sont hérités du modèle de campagne et peuvent être modifiés pour chaque campagne. La même section **[!UICONTROL Validations]** est également disponible dans les paramètres d’une diffusion créée dans une campagne, ce qui vous permet de remplacer la configuration au niveau de la campagne pour cette diffusion uniquement.
 
 Pour configurer les paramètres de validation au niveau de la campagne, procédez comme suit :
 
@@ -62,18 +68,18 @@ Pour configurer les paramètres de validation au niveau de la campagne, procéde
    >
    > Si vous décidez d’activer une option de validation, cliquez sur l’icône de dossier dans le champ **[!UICONTROL Réviseur]** pour sélectionner un opérateur ou un groupe d’opérateurs.
 
-1. Configuration de la **[!UICONTROL validation du contenu]** : lorsqu&#39;elle est activée, le contenu de la diffusion doit être validé avant envoi. Lorsque cette option est activée, deux champs s’affichent :
+1. Configurer la **[!UICONTROL validation du contenu]** : lorsqu&#39;elle est activée, le contenu de la diffusion doit être validé avant l&#39;envoi. Lorsque cette option est activée, deux champs s’affichent :
 
-   * **[!UICONTROL Attribuer l&#39;édition du contenu]** : ajoute une étape d&#39;édition avant la validation du contenu. Un opérateur désigné, tel qu’un webmaster, est averti de la modification du contenu, puis le met à disposition pour approbation.
+   * **[!UICONTROL Attribuer une modification de contenu]** : ajoute une étape de modification avant l’approbation du contenu. Un opérateur désigné, tel qu’un webmaster, est averti de la modification du contenu, puis le met à disposition pour approbation.
    * **[!UICONTROL Validation externe du contenu]** : ajoute une étape de validation pour un validant externe, tel qu’un partenaire ou un fournisseur, qui valide le rendu de la diffusion (par exemple la cohérence de la marque) une fois le contenu validé en interne.
 
-1. Définissez la **[!UICONTROL Validation de la cible]** : lorsqu&#39;elle est activée, l&#39;audience cible de la diffusion doit être validée.
+1. Définissez la **[!UICONTROL validation de la cible]** : lorsqu&#39;elle est activée, l&#39;audience cible de la diffusion doit être validée.
 
-1. Définir le **[!UICONTROL Validation du budget]** : lorsqu&#39;il est activé, le budget de la diffusion doit être validé. Cette option nécessite qu’un budget soit déjà affecté à la campagne, ce qui est actuellement fait à partir de la console cliente.
+1. Définir la **[!UICONTROL validation du budget]** : lorsqu&#39;elle est activée, le budget de la diffusion doit être validé. Cette option nécessite qu’un budget soit déjà affecté à la campagne, ce qui est actuellement fait à partir de la console cliente.
 
-1. Définissez le **[!UICONTROL Début de diffusion]** : limitez le début de diffusion à un opérateur ou à un groupe d’opérateurs spécifique. Si un opérateur ou une opératrice non autorisé(e) tente d’envoyer la diffusion, il ou elle voit une erreur indiquant qu’il ou elle n’est pas autorisé(e) à effectuer cette action.
+1. Définir le **[!UICONTROL démarrage de la diffusion]** : limitez le démarrage de la diffusion à un opérateur ou un groupe d’opérateurs spécifique. Si un opérateur ou une opératrice non autorisé(e) tente d’envoyer la diffusion, il ou elle voit une erreur indiquant qu’il ou elle n’est pas autorisé(e) à effectuer cette action.
 
-1. Définir le **[!UICONTROL Confirmer la diffusion avant l’envoi]** : nécessite une confirmation manuelle finale avant l’envoi, même une fois toutes les autres validations terminées.
+1. Définir **[!UICONTROL Confirmer la diffusion avant l&#39;envoi]** : nécessite une confirmation manuelle finale avant l&#39;envoi, même après toutes les autres validations.
 
 >[!NOTE]
 >
@@ -120,7 +126,7 @@ Les réviseurs désignés peuvent approuver ou rejeter les soumissions de conten
 
 1. Révisez le contenu ou les informations sur la cible.
 
-1. Cliquez sur le bouton **[!UICONTROL Valider le contenu]**, **[!UICONTROL Valider la cible]** ou **[!UICONTROL Valider le budget]**.
+1. Cliquez sur le bouton **[!UICONTROL Approuver le contenu]**, **[!UICONTROL Approuver la cible]** ou **[!UICONTROL Approuver le budget]**.
 
    ![Copie d’écran montrant le bouton Approuver le contenu dans le tableau de bord de la diffusion](assets/approvals3.png){zoomable="yes"}
 

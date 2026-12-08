@@ -10,18 +10,12 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '489'
+source-wordcount: '427'
 ht-degree: 96%
 ---
 # Jointure {#join}
-
->[!CONTEXTUALHELP]
->id="acw_homepage_welcome_rn5"
->title="Branches de workflow multiples et activité Jointure"
->abstract="Plusieurs branches sont désormais prises en charge. Au lieu d’utiliser un branchement, vous pouvez cliquer sur Ajouter une branche dans la barre d’outils. L’activité Rendez-vous a également été améliorée. Il s’agit désormais d’une activité de jointure générique qui vous permet de choisir entre les options de jointure ET et OU."
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=fr" text="Voir les notes de mise à jour"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_and-join"
@@ -33,7 +27,7 @@ ht-degree: 96%
 >title="Activité de jointure"
 >abstract="L’activité **Jointure** permet de fusionner plusieurs transitions entrantes. Choisissez de continuer lorsque toutes les transitions entrantes sont terminées (ET) ou lorsqu’une transition entrante est terminée (OU)."
 
-L&#39;activité **Joindre** est une activité de contrôle de flux **Flow**. Elle synchronise plusieurs branches d’exécution d’un workflow.
+L’activité **Joindre** est une activité **Contrôle de flux**. Elle synchronise plusieurs branches d’exécution d’un workflow.
 Vous pouvez choisir le mode d’évaluation des transitions entrantes :
 
 * **ET** : se poursuit uniquement après l’activation de toutes les transitions entrantes sélectionnées.

@@ -25,21 +25,27 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '170'
-ht-degree: 22%
+source-wordcount: '213'
+ht-degree: 25%
 ---
 # Prise en main des messages LINE {#get-started-line}
+
+>[!CONTEXTUALHELP]
+>id="acw_homepage_welcome_rn1"
+>title="Canal Line"
+>abstract="Adobe Campaign prend désormais en charge le canal LINE. Créez et envoyez des messages LINE à l&#39;aide de contenu texte, image ou vidéo, dans des diffusions autonomes ou dans des workflows, aux côtés de vos autres canaux."
+>additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=fr" text="Voir les notes de mise à jour"
 
 LINE est une application gratuite de messagerie instantanée, d’appels vocaux et vidéo, disponible sur tous les appareils mobiles et sur PC. Vous pouvez utiliser Adobe Campaign pour envoyer des messages LINE. Utilisez LINE dans des diffusions autonomes ou dans des workflows, aux côtés de vos autres canaux.
 
 ![Exemple de message LINE reçu sur un appareil mobile](assets/line-message.png)
 
-* **[!UICONTROL Diffusions]** : créez une diffusion LINE autonome à partir du menu **[!UICONTROL Diffusions]** sur le rail de gauche, comme pour les SMS ou les notifications push. [En savoir plus](send-line.md).
+* **[!UICONTROL Diffusions]** : créez une diffusion LINE autonome à partir du menu **[!UICONTROL Diffusions]** sur le rail de gauche, semblable à SMS ou à une notification push. [En savoir plus](send-line.md).
 
 * **[!UICONTROL Workflows]** : dans la zone de travail des workflows, ajoutez une activité de canal **[!UICONTROL LINE]**, choisissez un modèle de diffusion, puis définissez le contenu et les paramètres dans le tableau de bord de la diffusion. En savoir plus sur les activités de canal dans [cette page](../workflows/activities/channels.md).
 
   >[!NOTE]
   >
-  >Dans l’activité **[!UICONTROL Créer une audience]** qui alimente votre activité de canal **[!UICONTROL LINE]**, modifiez la dimension de ciblage en **[!UICONTROL Abonnements des visiteurs]**. Veillez à activer l’option **[!UICONTROL Afficher tous les schémas]** dans le panneau latéral. Le sélecteur de modèles de diffusion n’est disponible qu’une fois cette dimension de ciblage définie.
+  >Dans l’activité **[!UICONTROL Créer une audience]** qui alimente votre activité de canal **[!UICONTROL LINE]**, modifiez la dimension de ciblage en **[!UICONTROL Abonnements des visiteurs]**. Assurez-vous d’activer **[!UICONTROL Afficher tous les schémas]** dans le panneau latéral. Le sélecteur de modèles de diffusion n’est disponible qu’une fois cette dimension de ciblage définie.

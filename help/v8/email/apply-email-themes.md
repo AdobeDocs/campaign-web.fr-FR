@@ -30,18 +30,12 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '2077'
+source-wordcount: '2032'
 ht-degree: 100%
 ---
 # Appliquer des thèmes au contenu de votre e-mail {#apply-email-themes}
-
->[!CONTEXTUALHELP]
->id="acw_homepage_welcome_rn2"
->title="Thèmes dans le Concepteur d’e-mail (LA)"
->abstract="Appliquez des styles de thème et des variables réutilisables pour que le contenu des e-mails reste cohérent avec votre marque. Cette fonctionnalité est disponible uniquement pour un nombre limité d’organisations (disponibilité limitée)."
->additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=fr" text="Voir les notes de mise à jour"
 
 >[!CONTEXTUALHELP]
 >id="acw_email_apply_theme"
