@@ -19,10 +19,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
 workflow-type: tm+mt
-source-wordcount: '703'
-ht-degree: 100%
+source-wordcount: '707'
+ht-degree: 89%
 ---
 # Documentation de l’interface utilisateur web d’Adobe Campaign {#campaign-documentation}
 
@@ -66,13 +66,13 @@ Découvrez les dernières améliorations apportées à Adobe Campaign Web et �
 >[!BEGINTABS]
 
 
->[!TAB Version de mars 2026]
+>[!TAB Version du 26 septembre]
 
-La version de mars est en ligne. De nouvelles fonctionnalités et améliorations sont désormais disponibles dans l’interface d’utilisation  web de Campaign. Les points forts sont les suivants :
+La version de septembre est en ligne. De nouvelles fonctionnalités et améliorations sont désormais disponibles dans l’interface d’utilisation  web de Campaign. Les points forts sont les suivants :
 
-* **Création de schémas (GA)** - Créez et gérez des schémas directement dans l’UI web de Campaign.
-* **Thèmes dans le Concepteur d’e-mail (LA)** - Appliquez des styles et des variables de thème réutilisables pour que le contenu des e-mails reste cohérent avec votre marque.
-* **Améliorations apportées aux workflows** - Les activités **Diffusion automatisée** et **Démarrer** sont désormais disponibles et l’option **Jointure** prend désormais en charge l’option OR. Vous pouvez désormais également ajouter plusieurs branches à vos workflows.
+* **Canal LINE** - Créez et envoyez des messages LINE à l&#39;aide de contenu texte, image ou vidéo, dans des diffusions autonomes ou dans des workflows, aux côtés de vos autres canaux.
+* **Types de validation supplémentaires** - Vous pouvez désormais exiger des validations de budget et de début de diffusion pour les diffusions de Campaign, en plus des validations de contenu et de cible.
+* **Enrichissement de base de données externe** - Vous pouvez désormais enrichir les données d’une base de données externe dans l’activité **Enrichissement** ou **Créer une audience**.
 
 Pour une vue d’ensemble complète, consultez les notes de mise à jour.
 
@@ -152,6 +152,6 @@ Les questions fréquentes sur l’interface d’utilisation web de Campaign sont
 
 ## Autres ressources
 
-* [Description du produit Adobe Campaign](https://helpx.adobe.com/fr/legal/product-descriptions/adobe-campaign-managed-cloud-services.html){target="_blank"}
+* [Description du produit Adobe Campaign](https://helpx.adobe.com/legal/product-descriptions/adobe-campaign-managed-cloud-services.html){target="_blank"}
 * [Documentation Adobe Campaign v8](https://experienceleague.adobe.com/docs/campaign-v8.html?lang=fr){target="_blank"}
 * [Pixels de suivi d’e-mails et conseils de la CNIL](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/new/cnil-pixel-tracking){target="_blank"}
