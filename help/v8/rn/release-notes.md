@@ -38,14 +38,14 @@ Les versions de l’interface utilisateur d’Adobe Campaign Web fonctionnent 
 
 ## Version du 26 septembre {#26-9-release}
 
-_2 septembre 2026_
+_22 Septembre 2026_
 
 ### Nouvelles fonctionnalités {#26-9-features}
 
 <table>
 <thead>
 <tr>
-<th><strong>Canal LINE</strong><br/></th>
+<th><strong>Canal Line</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -64,8 +64,8 @@ _2 septembre 2026_
 * **Ciblage des SMS basé sur les visiteurs** : le mapping de ciblage des visiteurs est désormais disponible pour les diffusions SMS. [En savoir plus](../sms/create-sms.md)
 * **Bouton d’annulation du workflow** : un nouveau bouton **Annuler** permet d’annuler les modifications non enregistrées dans un workflow. [En savoir plus](../workflows/orchestrate-activities.md#save-cancel)
 * **Déduplication avec plusieurs valeurs** : l’option **Suivant une liste de valeurs** prend désormais en charge plusieurs attributs. [En savoir plus](../workflows/activities/deduplication.md#deduplication-configuration)
-* **Mapping de ciblage mobile** : vous pouvez désormais créer des mappings de ciblage pour les cibles des applications mobiles. [En savoir plus](../administration/target-mappings.md#create-mapping)
-* **Enrichissement de base de données externe** : vous pouvez désormais enrichir les données d&#39;une base de données externe dans l&#39;activité **Enrichissement** ou **Créer une audience**. [En savoir plus](../workflows/activities/enrichment.md#external-data)
-* **Réconciliation des audiences de fichiers** : vous pouvez désormais choisir d’importer des destinataires dans la base de données lors du ciblage d’une audience à partir d’un fichier. [En savoir plus](../audience/file-audience.md#upload)
-* **Jointures directes sur les collections** : lors de la sélection d’un attribut directement à partir d’une collection, vous pouvez désormais choisir la manière dont la condition est créée : à l’aide de l’option par défaut recommandée, d’une fonction d’agrégat ou d’une jointure directe avancée. [En savoir plus](../query/build-query.md#links)
+* **Mapping de ciblage mobile** : vous pouvez désormais créer des mappings de ciblage pour les cibles d&#39;applications mobiles. [En savoir plus](../administration/target-mappings.md#create-mapping)
+* **Enrichissement de base de données externe** : vous pouvez désormais enrichir les données d’une base de données externe dans l’activité **Enrichissement** ou **Créer une audience**. [En savoir plus](../workflows/activities/enrichment.md#external-data)
+* **Réconciliation de l&#39;audience du fichier** : vous pouvez désormais configurer si vous souhaitez importer des destinataires dans la base de données lors du ciblage d&#39;une audience à partir d&#39;un fichier. [En savoir plus](../audience/file-audience.md#upload)
+* **Jointures directes sur les collections** : lors de la sélection d&#39;un attribut directement à partir d&#39;une collection, vous pouvez désormais choisir comment la condition est créée : à l&#39;aide de l&#39;option par défaut recommandée, d&#39;une fonction d&#39;agrégat ou d&#39;une jointure directe avancée. [En savoir plus](../query/build-query.md#links)
 
