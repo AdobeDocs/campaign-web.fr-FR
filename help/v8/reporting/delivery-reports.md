@@ -19,7 +19,7 @@ topic_v2:
 source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
 workflow-type: tm+mt
 source-wordcount: '380'
-ht-degree: 77%
+ht-degree: 100%
 ---
 # Prise en main des rapports de diffusion {#reports}
 
@@ -77,19 +77,19 @@ Pour afficher et gérer les rapports, procédez comme suit :
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_targeted_population"
 >title="Population ciblée LINE"
->abstract="Le graphique et le tableau **Population ciblée** affichent des données relatives à votre audience LINE : messages à diffuser et exclusions."
+>abstract="Le tableau et le graphe **Population ciblée** affichent des données relatives à votre audience LINE : messages à diffuser et exclusions."
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_overall_stats"
 >title="Statistiques globales LINE"
->abstract="Le rapport **Statistiques globales** présente les données des messages LINE envoyés : succès et erreurs."
+>abstract="Le rapport **Statistiques globales** présente des données relatives aux messages LINE envoyés : succès et erreurs."
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_line_exclusions"
 >title="Exclusions LINE"
->abstract="Le graphique et le tableau **Exclusions** affichent les raisons qui ont empêché les profils exclus de recevoir le message LINE."
+>abstract="Le graphe et le tableau **Exclusions** affichent les raisons qui ont empêché les profils exclus de recevoir le message LINE."
 
 >[!CONTEXTUALHELP]
 >id="acw_delivery_reporting_throughput_line"
 >title="Débit de diffusion LINE"
->abstract="Le rapport **Débit de diffusion** présente la vitesse de diffusion de vos messages LINE au cours d&#39;une période spécifiée."
+>abstract="Le rapport **Débit de diffusion** présente la vitesse de diffusion de vos messages LINE dans un délai donné."
