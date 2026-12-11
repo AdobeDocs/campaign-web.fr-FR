@@ -25,7 +25,7 @@ Le rapport **[!UICONTROL Ouvertures]** permet d&#39;identifier les diffusions qu
 
 ![](assets/delivery_reports_opens.png)
 
-Quatre tableaux et graphiques offrent une répartition du nombre total de destinataires ayant ouvert un email, en fonction de leur :
+Quatre tableaux et graphiques offrent uneventilation du nombre total de destinataires ayant ouvert un email, en fonction de leur :
 
 * Navigateur
 * Appareil
