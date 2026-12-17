@@ -91,4 +91,4 @@ Coworker est puissant, et vous gardez le contrôle.
 
 * **Où puis-je trouver la liste complète des compétences et des outils de Campaign ?**
 
-  Voir les [cas d&#39;utilisation du Chat des collègues : Campaign](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}.
+  Voir les [cas d&#39;utilisation du Chat des collègues : Campaign](https://experienceleague.adobe.com/fr/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}.

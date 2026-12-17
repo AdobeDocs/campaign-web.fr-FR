@@ -88,4 +88,4 @@ Les invites suggérées dépendent de la page sur laquelle vous vous trouvez. Vo
 | **Navigation** | Contrôles de panneau pour démarrer une nouvelle conversation, développer le panneau et le fermer | Rail de navigation avec **[!UICONTROL Nouvelle conversation]**, **[!UICONTROL Accueil]**, **[!UICONTROL Conversations]**, **[!UICONTROL Artefacts]** et **[!UICONTROL Personnalisations]**, et vos conversations récentes |
 | **Compétences en matière de campagne** | Mêmes compétences | Mêmes compétences |
 
-Pour plus d&#39;informations sur les options d&#39;accès et sur leur disponibilité, consultez [Prise en main du Chat avec un collègue](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}.
+Pour plus d&#39;informations sur les options d&#39;accès et sur leur disponibilité, consultez [Prise en main du Chat avec un collègue](https://experienceleague.adobe.com/fr/docs/coworker/content/chat/ui-guide){target="_blank"}.

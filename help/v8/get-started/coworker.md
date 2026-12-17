@@ -66,8 +66,8 @@ Coworker Adobe une expérience de conversation qui s’intègre à vos applicati
 
 Pour en savoir plus, consultez la documentation de Coworker :
 
-* [Prise en main du Chat des collègues](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"} — Comment accéder au Chat des collègues et y naviguer, et où chaque expérience est disponible.
-* [Cas d’utilisation de la discussion avec des collègues](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} - toutes les compétences de Campaign, les outils derrière et des exemples d’invites.
+* [Prise en main du Chat des collègues](https://experienceleague.adobe.com/fr/docs/coworker/content/chat/ui-guide){target="_blank"} — Comment accéder au Chat des collègues et y naviguer, et où chaque expérience est disponible.
+* [Cas d’utilisation de la discussion avec des collègues](https://experienceleague.adobe.com/fr/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} - toutes les compétences de Campaign, les outils derrière et des exemples d’invites.
 
 ## Fonctionnement {#how-it-works}
 
