@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f4a1136890e690d81132a520fa2cbd957109a225
 workflow-type: tm+mt
 source-wordcount: '1485'
 ht-degree: 6%
@@ -62,15 +62,15 @@ Les concepts ci-dessous sont utilisés dans Adobe Campaign Standard et Campaign 
 >
 >Les fonctionnalités de ces rôles/droits nommés peuvent varier dans l’implémentation, ce qui peut entraîner des problèmes d’autorisation (par exemple, élévation des privilèges ou perturbations des fonctionnalités). Nous recommandons aux utilisateurs de passer en revue ces mappages après la transition pour garantir un contrôle d’accès approprié. [En savoir plus sur les autorisations](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/admin/permissions/manage-permissions)
 
-Le tableau ci-dessous décrit l’approche de migration des groupes de rôles utilisateur lors de la transition de Adobe Campaign Standard vers Campaign v8. Dans Campaign Standard, un **Groupe de sécurité**, appelé **Groupe d’opérateurs** dans Campaign v8, est utilisé pour affecter un ensemble de rôles à un utilisateur. Bien que certains groupes de sécurité/groupes d’opérateurs soient disponibles par défaut, les utilisateurs peuvent créer des groupes ou modifier des groupes existants si nécessaire.
+Le tableau ci-dessous décrit l’approche de migration des groupes de rôles utilisateur lors de la transition de Adobe Campaign Standard vers Campaign v8. Dans Campaign Standard, un **groupe de sécurité**, appelé **groupe d’opérateurs** dans Campaign v8, est utilisé pour affecter un ensemble de rôles à un utilisateur. Bien que certains groupes de sécurité/groupes d’opérateurs soient disponibles par défaut, les utilisateurs peuvent créer des groupes ou modifier des groupes existants si nécessaire.
 
 | | **Campaign Standard** | **Campaign v8** |
 |---------|----------|---------|
 | **Terminologie**  | Groupe de sécurité | Groupe D’Opérateurs |
 
-Dans Adobe Campaign Standard et Campaign v8, les **groupes de sécurité** et **groupes d’opérateurs** sont mappés aux profils de produit dans Admin Console. Si vous souhaitez affecter un **Groupe de sécurité** ou **Groupe d’opérateurs** à un utilisateur, vous pouvez lier le **profil de produit** correspondant dans Admin Console. Cette association est synchronisée lorsque l’utilisateur se connecte. [En savoir plus sur le profil de produit](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/admin/permissions/manage-permissions)
+Dans Adobe Campaign Standard et Campaign v8, les **groupes de sécurité** et les **groupes d’opérateurs** sont mappés sur les profils de produit dans Admin Console. Si vous souhaitez affecter un **groupe de sécurité** ou un **groupe d’opérateurs** à un utilisateur, vous pouvez lier le **profil de produit** correspondant dans Admin Console. Cette association est synchronisée lorsque l’utilisateur se connecte. [En savoir plus sur le profil de produit](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/admin/permissions/manage-permissions)
 
-| **Groupe de sécurité** | **Groupe d’opérateurs Campaign v8** |
+| **Groupe de sécurité Campaign Standard** | **Groupe d’opérateurs Campaign v8** |
 |----------|---------|
 | Administrateurs | Administrateurs |
 | Responsables de la diffusion | Administrateurs |
@@ -80,11 +80,11 @@ Dans Adobe Campaign Standard et Campaign v8, les **groupes de sécurité** et **
 
 >[!IMPORTANT]
 >
->Lors de la migration de Adobe Campaign Standard vers Campaign v8, les utilisateurs possédant le rôle **Modèle de données** mais pas **Administration** obtiendront automatiquement l’accès **Administration**, car la création de schémas dans Campaign v8 nécessite des droits d’administration. Pour éviter cela, supprimez leur rôle **Modèle de données** avant la migration.
+>Lors de la migration de Adobe Campaign Standard vers Campaign v8, les utilisateurs disposant du rôle **Modèle de données** mais pas de **Administration** obtiendront automatiquement l’accès **Administration**, car la création d’un schéma dans Campaign v8 nécessite des droits d’administration. Pour éviter cela, supprimez leur rôle de **modèle de données** avant la migration.
 
-Dans Adobe Campaign Standard, le terme **rôle utilisateur** est appelé **droit nommé** dans Campaign v8. Le tableau ci-dessous décrit la terminologie utilisée pour **Droits nommés** dans Campaign v8, qui correspond à **Rôles utilisateur** dans Campaign Standard.
+Dans Adobe Campaign Standard, le terme **rôle d’utilisateur** est appelé **droit nommé** dans Campaign v8. Le tableau ci-dessous décrit la terminologie utilisée pour **Droits nommés** dans Campaign v8 correspondant à **rôles d’utilisateur** dans Campaign Standard.
 
-| **Rôle utilisateur** | **Droit nommé dans Campaign v8** | **Description**  |
+| **Rôle d’utilisateur Campaign Standard** | **Droit nommé dans Campaign v8** | **Description**  |
 |----------|---------|---------|
 | Administration | Administration | L’utilisateur disposant du droit d’administration dispose d’un accès complet à l’instance. |
 | Modèle de données  | Administration | Droit pour exécuter des publications et créer des ressources personnalisées. Fonctionnalité liée à la création de schémas disponible pour l’administrateur dans Campaign v8.  |
@@ -102,12 +102,12 @@ Dans Adobe Campaign Standard, le terme **rôle utilisateur** est appelé **droit
 
 >[!IMPORTANT]
 >
->Les entités organisationnelles dans Adobe Campaign Standard sans **Toutes (toutes)** comme parent direct ou indirect ne seront pas migrées vers Campaign v8.
+>Les entités organisationnelles dans Adobe Campaign Standard sans **Toutes (toutes)** en tant que parent direct ou indirect ne seront pas migrées vers Campaign v8.
 ></br>
->Les utilisateurs appartenant à plusieurs groupes de sécurité sont affectés à l&#39;entité organisationnelle du groupe de sécurité ayant le rang le plus élevé. Si plusieurs groupes comportent des entités de niveau supérieur parallèles, le système sélectionne l’entité organisationnelle de l’utilisateur dans Campaign Standard et l’utilisateur n’a accès qu’à l’entité organisationnelle sélectionnée par le système et à ses enfants. Dans Campaign v8, après la migration, l’utilisateur aurait accès à **toutes les entités organisationnelles attribuées et leurs enfants**, ce qui pourrait augmenter les privilèges. Pour éviter cela, évitez d&#39;affecter des utilisateurs à des groupes de sécurité ayant des entités organisationnelles parallèles. En savoir plus sur l’[affectation parallèle d’entités organisationnelles](#parallel-assignments).
+>Les utilisateurs appartenant à plusieurs groupes de sécurité sont affectés à l&#39;entité organisationnelle du groupe de sécurité ayant le rang le plus élevé. Si plusieurs groupes comportent des entités de niveau supérieur parallèles, le système sélectionne l’entité organisationnelle de l’utilisateur dans Campaign Standard et l’utilisateur n’a accès qu’à l’entité organisationnelle sélectionnée par le système et à ses enfants. Dans Campaign v8, après la migration, l’utilisateur aurait accès à **toutes les entités organisationnelles attribuées et leurs enfants**, ce qui pourrait augmenter les privilèges. Pour éviter cela, évitez d&#39;affecter des utilisateurs à des groupes de sécurité ayant des entités organisationnelles parallèles. En savoir plus sur l’affectation d’entité organisationnelle parallèle [&#128279;](#parallel-assignments).
 
 
-Dans Adobe Campaign Standard, l’**entité organisationnelle** est associée au modèle de hiérarchie existant **Dossier** dans Campaign v8 afin de conserver un contrôle d’accès similaire. [En savoir plus sur la gestion des dossiers](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/admin/permissions/folder-permissions)
+Dans Adobe Campaign Standard, l’**entité organisationnelle** est mappée au modèle de hiérarchie **Dossier** existant dans Campaign v8 afin de conserver un contrôle d’accès similaire. [En savoir plus sur la gestion des dossiers](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/admin/permissions/folder-permissions)
 
 | | **Campaign Standard** | **Campaign v8** |
 |---------|----------|---------|
@@ -120,7 +120,7 @@ Une affectation d’entité organisationnelle parallèle a lieu lorsqu’un util
 
 Prenons l’exemple de la hiérarchie d’entités organisationnelles suivante :
 
-![Exemple de diagramme d’affectation d’entité organisationnelle parallèle](assets/do-not-localize/parallel-org-units-sample.png){width="50%" zoomable="yes"}
+![Exemple de diagramme d&#39;affectation d&#39;entité organisationnelle parallèle](assets/do-not-localize/parallel-org-units-sample.png){width="50%" zoomable="yes"}
 
 Une affectation sans entités organisationnelles parallèles se présenterait comme suit :
 
@@ -135,7 +135,7 @@ L&#39;affectation suivante contient des entités organisationnelles parallèles 
 L’utilisateur a accès à A1-1, A2 et A2-1, qui existent dans des branches distinctes sans parent affecté commun.
 
 
-**Implications en matière de sécurité**
+**Incidences sur la sécurité**
 
 * Dans Campaign Standard, le système sélectionne une entité organisationnelle de niveau supérieur (A1-1 ou A2) pour l’utilisateur ou l’utilisatrice, ce qui limite l’accès à cette entité et à ses enfants.
 * Après la migration vers Campaign V8, l’utilisateur accède aux ressources de toutes les entités organisationnelles affectées et de leurs enfants.
@@ -172,11 +172,11 @@ Pour l’exemple ci-dessus où un utilisateur a accès à A1-1, A2 et A2-1, les 
 
 Dans Campaign v8, les **programmes** sont représentés sous la forme de **dossiers**. Campaign v8 permet de créer des dossiers et de restreindre leur accès.
 
-En utilisant les **Groupes** et **Droits nommés**, les **Opérateurs** peuvent avoir accès à des **Dossiers** spécifiques dans la hiérarchie de navigation, avec la possibilité d’attribuer des autorisations de lecture, d’écriture et de suppression. [En savoir plus sur la gestion des dossiers](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/admin/permissions/folder-permissions)
+En utilisant les **groupes** et **droits nommés**, les **opérateurs** peuvent se voir accorder l’accès à des **dossiers** spécifiques dans la hiérarchie de navigation, avec la possibilité d’attribuer des autorisations de lecture, d’écriture et de suppression. [En savoir plus sur la gestion des dossiers](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/admin/permissions/folder-permissions)
 
-Un **Programme** étant traité comme un **Dossier** dans Campaign v8, son accès peut être géré de la même manière que n’importe quel autre dossier. Après la migration, les administrateurs Campaign Standard peuvent suivre les étapes suivantes :
+Puisqu’un **programme** est traité comme un **dossier** dans Campaign v8, son accès peut être géré de la même manière que n’importe quel autre dossier. Après la migration, les administrateurs Campaign Standard peuvent suivre les étapes suivantes :
 
-1. Dans l’explorateur, cliquez avec le bouton droit de la souris sur un dossier et sélectionnez **[!UICONTROL Propriétés...]**.
+1. Dans l’explorateur, cliquez avec le bouton droit sur un dossier et sélectionnez **[!UICONTROL Propriétés...]**.
 
 1. Accédez à l’onglet **[!UICONTROL Sécurité]**.
 
@@ -186,7 +186,7 @@ Un **Programme** étant traité comme un **Dossier** dans Campaign v8, son accè
 
 Pour accéder aux API transactionnelles à partir de l&#39;instance d&#39;exécution dans Campaign v8, un nouveau **profil de produit** est requis, en plus des profils de produit **Administrateur** et **Message Center**. Ce nouveau **profil de produit** sera ajouté aux comptes techniques existants ou précréés dans Campaign Standard.
 
-Après la migration, les utilisateurs de Campaign Standard doivent consulter leurs **mappages de profils de produit** et attribuer le **profil de produit** approprié s’ils ne souhaitent pas lier leurs **comptes techniques** au **profil d’administrateur** de produit. Pour les intégrations futures, il est recommandé d’utiliser l’identifiant client Campaign v8 **Tenant ID** dans l’**URL REST** au lieu de l’identifiant client Campaign Standard **Tenant ID** précédent.
+Après la migration, les utilisateurs de Campaign Standard doivent vérifier leurs **mappages de profils de produit** et attribuer le **profil de produit** approprié s&#39;ils ne souhaitent pas lier leurs **comptes techniques** au **profil de produit administrateur**. Pour les intégrations futures, nous vous recommandons d’utiliser l’**ID client** de Campaign v8 dans l’**URL REST** au lieu de l’ancien **ID client** de Campaign Standard.
 
 ## Migration de l&#39;accès aux ressources Campaign intégrées pour les opérateurs Campaign Standard
 

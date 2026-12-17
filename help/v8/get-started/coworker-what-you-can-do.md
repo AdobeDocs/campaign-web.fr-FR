@@ -1,11 +1,11 @@
 ---
-title: Utiliser l’IA
-description: Utilisez Adobe Coworker dans Campaign Web pour explorer, créer et surveiller votre instance Adobe Campaign en langage naturel
+title: Ce que vous pouvez faire
+description: Découvrez ce que Adobe Coworker peut faire dans Adobe Campaign, avec des exemples d’invites, les invites qu’il suggère sur chaque page et un exemple
 feature: Overview
 role: User
 level: Beginner
 mini-toc-levels: 2
-exl-id: e2a28ef3-b673-40db-b554-386f112d2d01
+exl-id: 5a2eb212-5bd7-48db-9631-849e7920d7e2
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
@@ -34,117 +34,32 @@ topic_v2:
     internal-label: Customer experience
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 9c85465135e5842807bc16117c0465ca1002634f
+source-git-commit: df4469c72d42165c5edc7cfe60d59a556322f2f4
 workflow-type: tm+mt
-source-wordcount: '2485'
-ht-degree: 0%
+source-wordcount: '1507'
+ht-degree: 1%
 ---
-# Utiliser l’IA {#ai-features}
+# Ce que vous pouvez faire {#what-you-can-do}
 
 >[!BEGINSHADEBOX]
 
-**Sur cette page :** Découvrez comment ouvrir Adobe Coworker à partir de Campaign Web, ce que vous pouvez lui demander de faire sur votre instance Adobe Campaign, avec quelles invites commencer et quels mécanismes de sécurisation vous gardez le contrôle.
+**Sur cette page :** Découvrez ce que vous pouvez demander à votre collègue de faire dans Adobe Campaign, qui vous invite à commencer par , et comment une conversation unique passe d’une idée à un e-mail d’offre.
 
 >[!ENDSHADEBOX]
 
-Adobe Coworker Adobe l’expérience de conversation pour le travail sur l’expérience client. Dans Campaign Web, vous décrivez vos besoins dans le langage courant et Coworker trouve, crée, vérifie et génère des rapports sur des objets Campaign réels, tels que des workflows, des diffusions, des rapports et votre modèle de données. Il vous demande votre approbation avant de modifier quoi que ce soit.
-
-Coworker se connecte à votre instance Campaign par le biais du serveur MCP Campaign et fonctionne toujours avec vos propres connexions à Adobe et autorisations Campaign.
-
-## Navigation rapide {#quick-navigation}
-
-Utilisez ces liens groupés pour accéder directement à la rubrique dont vous avez besoin :
-
-* **L’IA dédiée à la conversation et le collègue :** [À propos du collègue](#about-cx-coworker), [Accédez au collègue](#access-coworker), [Fonctionnement](#how-it-works), [Prise en main](#get-started)
-* **Compétences :** [Ce que vous pouvez faire](#what-you-can-do), [Suggested prompts](#suggested-prompts), [Exemple : de l&#39;idée à l&#39;e-mail d&#39;offre](#example)
-* **Contrôle et sécurité :** [Mécanismes de sécurisation intégrés](#guardrails), [Étendue actuelle](#scope)
-* **Aide :** [FAQ](#faq)
-
-## À propos de Coworker {#about-cx-coworker}
-
-Coworker Adobe une expérience de conversation qui s’intègre à vos applications d’entreprise pour vous aider à travailler plus efficacement, en automatisant l’expérience client et les workflows marketing dans vos applications Adobe. Au lieu d’exécuter les étapes de configuration manuelles une par une, vous décrivez un objectif commercial en langage naturel, et un collègue planifie, exécute et valide le travail.
-
-Pour en savoir plus, consultez la documentation de Coworker :
-
-* [Prise en main du Chat des collègues](https://experienceleague.adobe.com/fr/docs/coworker/content/chat/ui-guide){target="_blank"} — Comment accéder au Chat des collègues et y naviguer, et où chaque expérience est disponible.
-* [Cas d’utilisation de la discussion avec des collègues](https://experienceleague.adobe.com/fr/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} - toutes les compétences de Campaign, les outils derrière et des exemples d’invites.
-
-## Accéder à un collègue {#access-coworker}
-
-Vous pouvez utiliser Coworker avec Adobe Campaign de deux manières :
-
-* **Dans Campaign Web :** ouvrez Coworker directement depuis l’interface Web de Campaign, dans le panneau de droite.
-* **Dans l’application Coworker :** Ouvrez Coworker en tant qu’expérience autonome, pleine page.
-
-Pour les deux options, vous devez utiliser l’instance Campaign à laquelle vous êtes connecté.
-
-### Ouvrir un collègue depuis Campaign Web {#access-campaign-web}
-
-1. Dans Campaign Web, cliquez sur l’icône **[!UICONTROL Demander à un collègue]** dans la barre supérieure.
-
-   ![](assets/coworker-ask-icon.png){width="100%"}
-
-1. Le panneau **[!UICONTROL Demander à un collègue]** s’ouvre dans la partie droite de l’écran. Sélectionnez l&#39;une des invites suggérées ou saisissez votre propre demande dans le champ **[!UICONTROL Demander quelque chose à votre collègue]**.
-
-   ![](assets/coworker-side-panel.png){width="100%"}
-
-Les invites suggérées dépendent de la page sur laquelle vous vous trouvez. Voir les [invites suggérées](#suggested-prompts).
-
-### Ouvrir l’application Coworker {#access-coworker-app}
-
-1. Connectez-vous à Adobe CX Enterprise à l’aide de votre Adobe ID.
-
-1. Dans la section **[!UICONTROL Accès rapide]**, cliquez sur **[!UICONTROL Collègue]**.
-
-   ![](assets/coworker-quick-access.png){width="100%"}
-
-1. Sélectionnez l&#39;une des invites suggérées ou saisissez votre propre demande dans le champ **[!UICONTROL Demander quelque chose à votre collègue]**.
-
-   ![](assets/coworker-app.png){width="100%"}
-
-### Comparer les deux options {#compare-access}
-
-| | Directement dans Campaign Web | Dans l’application Coworker |
-|---|---|---|
-| **Où elle s&#39;ouvre** | Dans un panneau sur le côté droit de Campaign Web, avec l’icône **[!UICONTROL Demander à votre collègue]** | Comme une expérience de pleine page à partir de la section Accès rapide **[!UICONTROL CX Enterprise]** |
-| **Point de départ** | Page Web de Campaign sur laquelle vous vous trouvez | La page d&#39;accueil de Coworker, avec les invites suggérées **[!UICONTROL Discover]** |
-| **Suggested prompts** | En rapport avec la page web de Campaign sur laquelle vous vous trouvez | Invites suggérées générales |
-| **Navigation** | Contrôles de panneau pour démarrer une nouvelle conversation, développer le panneau et le fermer | Rail de navigation avec **[!UICONTROL Nouvelle conversation]**, **[!UICONTROL Accueil]**, **[!UICONTROL Conversations]**, **[!UICONTROL Artefacts]** et **[!UICONTROL Personnalisations]**, et vos conversations récentes |
-| **Compétences en matière de campagne** | Mêmes compétences | Mêmes compétences |
-
-Pour plus d&#39;informations sur les options d&#39;accès et sur leur disponibilité, consultez [Prise en main du Chat avec un collègue](https://experienceleague.adobe.com/fr/docs/coworker/content/chat/ui-guide){target="_blank"}.
-
-## Fonctionnement {#how-it-works}
-
-Le serveur MCP Campaign connecte les assistants d’IA, tels que Coworker, directement à votre instance Adobe Campaign.
-
-1. Vous posez une question ou décrivez une tâche dans un langage courant.
-1. Un collègue envoie la requête au serveur MCP Campaign, ce qui la transforme en actions Campaign sécurisées.
-1. Le serveur MCP Campaign exécute ces actions sur votre instance Campaign (workflows, diffusions, rapports, modèle de données) et renvoie le résultat à ses collègues.
-
-Tout s’exécute sur votre propre instance. Chaque action est effectuée avec votre connexion à Adobe et vos propres autorisations Campaign. Vous ne pouvez donc voir et faire que ce que vous êtes déjà autorisé à voir et à faire dans Campaign.
-
-## Prise en main {#get-started}
-
-1. **Connexion :** Collègue affiche les instances Campaign auxquelles vous pouvez accéder.
-1. **Explorer :** Commencez par les questions suivantes : qu&#39;est-ce qui est en cours d&#39;exécution, qu&#39;est-ce qui a échoué, comment s&#39;est-il comporté ?
-1. **Créer :** des brouillons de workflows et de diffusions et approuver chaque modification.
-
-## Ce que vous pouvez faire {#what-you-can-do}
-
 Dans Adobe Campaign, Coworker fournit des compétences pour l’ensemble des fonctionnalités suivantes :
 
-* **Découvrez :** recherchez des campagnes, des workflows, des diffusions et des modèles, et obtenez des détails complets sur un objet.
-* **Créer des workflows :** Décrivez un workflow et obtenez un brouillon validé à réviser.
-* **Exécuter et surveiller :** Contrôler les workflows et comprendre pourquoi les exécutions échouent.
-* **Diffusions et contenu :** créez et mettez à jour des diffusions e-mail, SMS, iOS push et Android push.
-* **Assets :** chargez, publiez et joignez des images et des fichiers.
-* **Rapports de performances :** extrait les 18 rapports de diffusion intégrés de Campaign sous forme de données.
-* **Modèle de données :** explorez les schémas et étendez le modèle de données avec des tables personnalisées.
+* **[Découvrir](#discover):** Recherchez des campagnes, des workflows, des diffusions et des modèles et obtenez des détails complets sur un objet.
+* **[Créer des workflows](#build-workflows):** Décrivez un workflow et obtenez un brouillon validé à réviser.
+* **[Exécuter et surveiller](#run-monitor):** Contrôler les workflows et comprendre pourquoi les exécutions échouent.
+* **[Diffusions et contenu](#deliveries) :** créez et mettez à jour des diffusions par e-mail, par SMS, par notification push iOS et par notification push Android.
+* **[Assets](#assets):** Chargez, publiez et joignez des images et des fichiers.
+* **[Rapports de performances](#reporting) :** extraction des 18 rapports de diffusion intégrés de Campaign sous forme de données.
+* **[Modèle de données](#data-model) :** explorez les schémas et étendez le modèle de données avec des tables personnalisées.
 
 Chaque fonctionnalité est décrite ci-dessous, avec des exemples d’invites utilisables.
 
-### Découvrir {#discover}
+## Découvrir {#discover}
 
 Recherchez des termes commerciaux au lieu de créer des requêtes dans la console.
 
@@ -162,7 +77,7 @@ Recherchez des termes commerciaux au lieu de créer des requêtes dans la consol
 
 +++
 
-### Créer des workflows {#build-workflows}
+## Créer des workflows {#build-workflows}
 
 Décrivez le workflow dont vous avez besoin et envoyez un brouillon à réviser. Rien n&#39;est écrit dans Campaign tant que vous n&#39;avez pas approuvé le brouillon.
 
@@ -182,7 +97,7 @@ Vous pouvez également modifier les workflows existants de la même manière (un
 
 +++
 
-### Exécution et surveillance des workflows {#run-monitor}
+## Exécution et surveillance des workflows {#run-monitor}
 
 Maintenez les workflows en cours d’exécution et sachez pourquoi ils s’arrêtent.
 
@@ -209,7 +124,7 @@ Maintenez les workflows en cours d’exécution et sachez pourquoi ils s’arrê
 
 +++
 
-### Diffusions et contenu {#deliveries}
+## Diffusions et contenu {#deliveries}
 
 Créez et ajustez des diffusions e-mail, SMS, iOS push et Android push à partir de vos modèles.
 
@@ -231,7 +146,7 @@ Créez et ajustez des diffusions e-mail, SMS, iOS push et Android push à partir
 
 +++
 
-### Assets {#assets}
+## Assets {#assets}
 
 Intégrez des images et des fichiers dans vos messages.
 
@@ -246,7 +161,7 @@ Intégrez des images et des fichiers dans vos messages.
 
 +++
 
-### Rapports de performance {#reporting}
+## Rapports de performance {#reporting}
 
 Obtenez les 18 rapports de diffusion intégrés de Campaign sous forme de données, pour une diffusion, une liste de diffusions ou une campagne entière. Les taux sont recalculés à partir des totaux réels, de sorte que les rapports combinés restent exacts.
 
@@ -264,7 +179,7 @@ Obtenez les 18 rapports de diffusion intégrés de Campaign sous forme de donné
 
 +++
 
-### Modèle de données {#data-model}
+## Modèle de données {#data-model}
 
 Comprendre et étendre votre modèle de données.
 
@@ -290,7 +205,7 @@ Comprendre et étendre votre modèle de données.
 
 +++
 
-## Invites suggérées {#suggested-prompts}
+## Suggestions de prompts {#suggested-prompts}
 
 Lorsque vous ouvrez Coworker à partir d’une page de l’interface de Campaign, il suggère des invites liées à cette page. Vous pouvez les utiliser tels quels ou comme point de départ pour vos propres questions.
 
@@ -367,57 +282,3 @@ En une seule conversation, vous pouvez passer d’une idée à un e-mail d’off
 1. **Rapport :** Une fois la diffusion envoyée, elle extrait les ouvertures, les clics et les bounces.
 
 Vous validez chaque étape qui apporte une modification et vous envoyez la diffusion depuis Campaign.
-
-## Mécanismes de sécurisation intégrés {#guardrails}
-
-Coworker est puissant, et vous gardez le contrôle.
-
-* **Vous approuvez chaque modification :** Tout ce qui écrit dans Campaign vous demande d&#39;abord votre approbation.
-* **Aperçu d&#39;abord :** les brouillons, les simulations et les aperçus de base de données sont affichés avant que tout soit réel.
-* **Vos autorisations s’appliquent :** Votre connexion à Adobe et vos droits Campaign déterminent ce qui est autorisé.
-* **Objets protégés :** Les modèles et les workflows intégrés et les workflows en cours d&#39;exécution ne peuvent pas être modifiés. Seuls les brouillons de diffusions et les workflows arrêtés peuvent être modifiés.
-* **Aucun envoi accidentel :** Un collègue peut préparer une diffusion, mais il ne peut ni l&#39;envoyer ni la planifier. L’envoi de messages reste dans Campaign.
-* **Modifications sécurisées :** les sauvegardes sont conservées lorsque vous remplacez un objet, et les modifications sont refusées si quelqu’un d’autre a modifié l’objet entre-temps.
-* **Validation avant écriture :** les liens, références, canaux et définitions de schémas sont vérifiés avant d&#39;être enregistrés.
-* **Minimisation des données :** les exemples de journaux sont désactivés par défaut, car le texte du journal peut citer les données client.
-
-## Portée actuelle {#scope}
-
-**Pris en charge aujourd&#39;hui**
-
-* Diffusions par e-mail, SMS, notifications push iOS et Android.
-* Modèles et diffusions marketing.
-* Toute instance Campaign à laquelle vous pouvez accéder.
-
-**Pas encore pris en charge, ou par défaut**
-
-* L&#39;envoi et la planification restent dans Campaign.
-* Le publipostage direct et les canaux sociaux ne sont pas encore pris en charge.
-* Les messages transactionnels (Message Center) seront bientôt disponibles.
-* Examinez les brouillons générés par l’IA : des filtres complexes peuvent nécessiter un dernier ajustement dans Campaign.
-
-## FAQ {#faq}
-
-+++**Quelles versions de Campaign Coworker prend-il en charge ?**
-
-Les compétences de collègue fonctionnent avec Adobe Campaign v8. Campaign Classic v7 et Campaign Standard ne sont pas pris en charge.
-
-+++
-
-+++**Un collègue peut-il envoyer une diffusion ?**
-
-Non. Mes collègues peuvent créer et préparer une diffusion, qui vérifie le ciblage et la personnalisation, mais l’envoi et la planification restent dans Campaign.
-
-+++
-
-+++**Un collègue peut-il modifier mes données sans mon approbation ?**
-
-Non. Tout ce qui écrit dans Campaign doit d&#39;abord être approuvé, et vos autorisations Campaign s&#39;appliquent à chaque action.
-
-+++
-
-+++**Où puis-je trouver la liste complète des compétences et des outils de Campaign ?**
-
-Voir les [cas d&#39;utilisation du Chat des collègues : Campaign](https://experienceleague.adobe.com/fr/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}.
-
-+++

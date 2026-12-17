@@ -6,10 +6,10 @@ title: Documentation d’Adobe Campaign Web
 description: Documentation de Campaign Web
 breadcrumb-title: Interface utilisateur web de Campaign
 nudge: true
-source-git-commit: 9c85465135e5842807bc16117c0465ca1002634f
+source-git-commit: df4469c72d42165c5edc7cfe60d59a556322f2f4
 workflow-type: tm+mt
-source-wordcount: '1085'
-ht-degree: 98%
+source-wordcount: '1099'
+ht-degree: 97%
 ---
 
 # Documentation d’Adobe Campaign Web {#v8}
@@ -34,10 +34,14 @@ ht-degree: 98%
   + [Sélectionner des attributs et les ajouter aux favoris](get-started/attributes.md)
   + [Autorisations](get-started/permissions.md)
   + [Campaign Web et console cliente](get-started/capability-matrix.md)
-  + [Utiliser l’IA](get-started/ai-features.md)
   + [De Campaign Standard à v8](rn/acs-migration.md)
   + {hide-from-toc}[Aide contextuelle optimisée par l’IA](get-started/using-ai.md)
   + [FAQ](get-started/faq.md)
++ Coworker {#coworker}
+  + [Collègue dans Campaign Web](get-started/coworker.md)
+  + [Accéder à un collègue et commencer](get-started/coworker-access.md)
+  + [Ce que vous pouvez faire](get-started/coworker-what-you-can-do.md)
+  + [Mécanismes de sécurisation et FAQ](get-started/coworker-guardrails.md)
 + Messages {#msg}
   + [Commencer avec les messages](msg/gs-messages.md)
   + [Accéder aux diffusions](msg/gs-deliveries.md)
