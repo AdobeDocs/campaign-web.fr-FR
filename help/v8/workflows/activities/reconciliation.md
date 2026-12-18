@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '850'
-ht-degree: 100%
+source-wordcount: '887'
+ht-degree: 95%
 ---
 # Réconciliation {#reconciliation}
 
@@ -37,6 +37,12 @@ ht-degree: 100%
 >id="acw_orchestration_reconciliation_complement"
 >title="Complément de génération de réconciliation"
 >abstract="Complément de génération de réconciliation"
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment appliquer les bonnes pratiques de réconciliation pour lier des données non identifiées à des ressources existantes, configurer l&#39;activité et suivre un exemple de fichier importé, tout en vérifiant la compatibilité de la console cliente avant de vous fier à des workflows existants.
+
+>[!ENDSHADEBOX]
 
 L’activité **Réconciliation** est une activité de **Ciblage** qui définit le lien entre les données dans la base de données Adobe Campaign et les données dans une table de travail, par exemple les données chargées à partir d’un fichier externe.
 

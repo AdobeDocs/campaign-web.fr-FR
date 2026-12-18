@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2251'
-ht-degree: 100%
+source-wordcount: '2286'
+ht-degree: 98%
 ---
 # Notes de mise à jour 2026 {#2026-release}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser les mises à jour de l’interface utilisateur web Adobe Campaign 2026, en commençant par l’activité de workflow Approbation, les contrôles de suivi d’ouverture et la vue de liste de programme dédiée, pour bénéficier de chaque version.
+
+>[!ENDSHADEBOX]
 
 Cette page répertorie toutes les modifications et améliorations disponibles dans les **versions 2026**. Les dernières notes de mise à jour sont disponibles dans [cette page](release-notes.md).
 
