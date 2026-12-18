@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '835'
-ht-degree: 82%
+source-wordcount: '869'
+ht-degree: 78%
 ---
 # Déduplication {#deduplication}
 
@@ -42,6 +42,12 @@ ht-degree: 82%
 >id="acw_orchestration_deduplication_settings"
 >title="Paramètres de déduplication"
 >abstract="Pour supprimer des doublons dans les données entrantes, définissez la méthode de déduplication dans les champs ci-dessous. Par défaut, un seul enregistrement est conservé. Sélectionnez également le mode de déduplication en fonction d’une expression ou d’un attribut. Par défaut, l’enregistrement à conserver en dehors des doublons est sélectionné de manière aléatoire."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment supprimer les enregistrements en double des populations entrantes avec la déduplication, configurer la manière dont les doublons sont identifiés et conservés, et conserver les profils exclus dans une audience réutilisable, comme illustré dans un exemple.
+
+>[!ENDSHADEBOX]
 
 L’activité **Déduplication** est une activité de **ciblage**. Cette activité supprime les doublons dans les résultats des activités entrantes, tels que les profils dupliqués dans la liste des destinataires. L’activité **Déduplication** est généralement utilisée à la suite des activités de ciblage et avant les activités utilisant les données ciblées.
 
@@ -74,13 +80,13 @@ Pour configurer l’activité **Déduplication**, procédez comme suit :
 1. Sélectionnez la **méthode de déduplication** à utiliser :
 
    * **[!UICONTROL Sélection aléatoire]** : sélectionne au hasard parmi les doublons l’enregistrement à conserver.
-   * **[!UICONTROL En utilisant une expression]** : conserve les enregistrements dont l&#39;expression renseignée a la plus petite ou la plus grande valeur. Saisissez l’**[!UICONTROL Expression]**, puis choisissez l’ordre **[!UICONTROL Tri]** : **[!UICONTROL Croissant (valeurs les plus petites en premier)]** ou **[!UICONTROL Décroissant (valeurs les plus grandes en premier)]**.
+   * **[!UICONTROL En utilisant une expression]** : conserve les enregistrements dont l&#39;expression spécifiée a la plus petite ou la plus grande valeur. Saisissez l’**[!UICONTROL Expression]**, puis choisissez l’ordre **[!UICONTROL Tri]** : **[!UICONTROL Croissant (valeurs les plus petites en premier)]** ou **[!UICONTROL Décroissant (valeurs les plus grandes en premier)]**.
    * **[!UICONTROL Valeur non vide]** : conserve les enregistrements pour lesquels l&#39;expression n&#39;est pas vide.
-   * **[!UICONTROL En suivant une liste de valeurs]** : définit la priorité de l&#39;enregistrement en faisant correspondre une ou plusieurs valeurs pour un attribut ou une expression. Cliquez sur **[!UICONTROL Ajouter un attribut]** pour ajouter un attribut. Pour chaque attribut :
+   * **[!UICONTROL En suivant une liste de valeurs]** : définit la priorité d’enregistrement en faisant correspondre une ou plusieurs valeurs pour un attribut ou une expression. Cliquez sur **[!UICONTROL Ajouter un attribut]** pour ajouter un attribut. Pour chaque attribut :
 
      * Dans le champ **[!UICONTROL Attribut]**, sélectionnez l’attribut ou créez une expression.
      * Cliquez sur **[!UICONTROL Ajouter une valeur]** pour créer la liste ordonnée de valeurs à prioriser.
-     * Utilisez le menu déroulant **[!UICONTROL Trier pour d’autres valeurs]** pour choisir comment trier les valeurs qui ne figurent pas dans la liste, par exemple **[!UICONTROL Indifférent (aléatoire)]**.
+     * Utilisez la liste déroulante **[!UICONTROL Trier pour d&#39;autres valeurs]** pour choisir comment trier les valeurs qui ne figurent pas dans la liste, par exemple **[!UICONTROL Indifférent (aléatoire)]**.
 
      Lorsque plusieurs attributs sont définis, le premier est utilisé comme critère de tri principal, et les attributs suivants agissent comme des disjoncteurs, dans l’ordre.
 

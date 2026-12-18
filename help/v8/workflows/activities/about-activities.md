@@ -24,12 +24,18 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '616'
-ht-degree: 100%
+source-wordcount: '655'
+ht-degree: 94%
 ---
 # À propos des activités de workflows {#workflow-activities}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment effectuer un choix parmi les activités de ciblage pour les opérations d&#39;audience, les activités de gestion des données pour la manipulation des données de population et les activités de contrôle de canal et de flux pour la messagerie, afin de pouvoir choisir le bloc de création approprié pour chaque workflow.
+
+>[!ENDSHADEBOX]
 
 Les activités de workflows sont regroupées en trois catégories. Selon le contexte, les activités disponibles peuvent différer.
 

@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1827'
-ht-degree: 94%
+source-wordcount: '1862'
+ht-degree: 92%
 ---
 # Orchestrer les activités {#orchestrate}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment ajouter et connecter des activités sur la zone de travail visuelle du workflow, utiliser la barre d’outils pour parcourir et manipuler le diagramme, et enregistrer ou ignorer vos modifications pour que votre workflow reste organisé.
+
+>[!ENDSHADEBOX]
 
 Une fois que vous avez [créé un workflow](create-workflow.md), à partir du menu de workflow ou au sein d’une campagne, vous pouvez commencer à orchestrer les différentes tâches qu’il exécutera. Pour ce faire, une zone de travail visuelle dédiée vous permet de créer un diagramme de workflow. Dans ce diagramme, vous pouvez ajouter différentes activités et les enchaîner dans un ordre séquentiel. Des barres de défilement horizontales et verticales s’affichent autour de la zone de travail, ce qui vous permet de parcourir les workflows volumineux en faisant glisser directement la souris sur la zone à afficher.
 

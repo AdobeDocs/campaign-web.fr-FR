@@ -9,10 +9,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '194'
-ht-degree: 100%
+source-wordcount: '233'
+ht-degree: 83%
 ---
 # Fin {#end}
 
@@ -30,6 +30,12 @@ ht-degree: 100%
 >id="acw_orchestration_signal"
 >title="Signal externe"
 >abstract="Espace réservé pour la section de signal externe dans les paramètres d’activité de fin. Disponible uniquement pour les campagnes orchestrées. NE PAS SUPPRIMER"
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment marquer la fin d’un workflow avec l’activité de fin facultative et utiliser l’option Ensembles à joindre pour connecter les activités précédentes sélectionnées en tant que transitions entrantes, de sorte que votre zone de travail indique clairement où se termine le processus.
+
+>[!ENDSHADEBOX]
 
 L’activité **Fin** est une activité de **contrôle de flux**. Elle vous permet de marquer graphiquement la fin d’un workflow. Cette activité est facultative.
 
