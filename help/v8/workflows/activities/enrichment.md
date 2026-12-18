@@ -17,23 +17,29 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2734'
+source-wordcount: '2770'
 ht-degree: 87%
 ---
 # Enrichissement {#enrichment}
 
 >[!CONTEXTUALHELP]
 >id="acw_homepage_welcome_rn3"
->title="Enrichissement de la base de données externe"
->abstract="Vous pouvez désormais enrichir les données d’une base de données externe dans l’activité Enrichissement ou Créer une audience ."
+>title="Enrichissement par base de données externe"
+>abstract="Vous pouvez désormais enrichir les données à partir d’une base de données externe dans l’activité Enrichissement ou Créer une audience."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=fr" text="Voir les notes de mise à jour"
 
 >[!CONTEXTUALHELP]
 >id="acw_orchestration_enrichment"
 >title="Activité Enrichissement"
 >abstract="L’activité **Enrichissement** permet d’enrichir les données ciblées avec des informations supplémentaires provenant de la base de données. Elle est généralement utilisée dans un workflow après les activités de segmentation."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment ajouter une activité Enrichissement, créer des liens entre les tables de travail et les enregistrements de base de données et incorporer des champs de base de données externes afin d&#39;améliorer les populations ciblées avec des informations supplémentaires pour la segmentation et la personnalisation.
+
+>[!ENDSHADEBOX]
 
 L’activité **Enrichissement** est une activité de **ciblage**. Elle améliore les données ciblées avec des informations supplémentaires provenant de la base de données. Elle est généralement utilisée dans un workflow après les activités de segmentation.
 
