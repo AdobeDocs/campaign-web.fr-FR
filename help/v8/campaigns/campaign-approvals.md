@@ -23,18 +23,24 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '967'
-ht-degree: 56%
+source-wordcount: '1001'
+ht-degree: 57%
 ---
 # Gérer le processus de validation {#campaign-approvals}
 
 >[!CONTEXTUALHELP]
 >id="acw_homepage_welcome_rn2"
 >title="Autres types de validation"
->abstract="Vous pouvez désormais exiger des validations de budget et de début de diffusion pour les diffusions de Campaign, en plus des validations de contenu et de cible."
+>abstract="Vous pouvez désormais exiger des validations de budget et de début de diffusion pour les diffusions Campaign, en plus des validations de contenu et de cible."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=fr" text="Voir les notes de mise à jour"
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer les paramètres de validation, envoyer du contenu ou des cibles pour validation, approuver ou rejeter des envois et suivre leur statut, afin de garantir un contrôle qualité avant l&#39;envoi des diffusions de la campagne.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >
