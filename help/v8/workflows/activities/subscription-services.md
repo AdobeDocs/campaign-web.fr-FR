@@ -71,7 +71,7 @@ Pour configurer l’activité **Services d’abonnement**, procédez comme suit�
 
    * **Sélectionner un type d’opération depuis un chemin de transition entrante** : sélectionnez la colonne des données entrantes spécifiant l’opération à effectuer pour chaque enregistrement. Vous pouvez, par exemple, importer un fichier qui spécifie l’opération à réaliser pour chaque ligne dans une colonne « opération ».
 
-     Seuls les champs Booléen ou Entier peuvent être sélectionnés ici. Assurez-vous que les données contenant l’opération à effectuer correspondent à ce format. Par exemple, si vous chargez des données depuis une activité Chargement de fichier, vérifiez que vous avez correctement paramétré le format de la colonne qui contient l’opération dans l’activité **[!UICONTROL Chargement de fichier]**. Un exemple vous est présenté dans [cette section ](#uc2).
+     Seuls les champs Booléen ou Entier peuvent être sélectionnés ici. Assurez-vous que les données contenant l’opération à effectuer correspondent à ce format. Par exemple, si vous chargez des données depuis une activité Chargement de fichier, vérifiez que vous avez correctement paramétré le format de la colonne qui contient l’opération dans l’activité **[!UICONTROL Chargement de fichier]**. Un exemple vous est présenté dans [cette section &#x200B;](#uc2).
 
      >[!CAUTION]
      >

@@ -29,7 +29,7 @@ ht-degree: 92%
 
 >[!ENDSHADEBOX]
 
-Lorsque vous [étendez le schéma  [!DNL nms:offer] ](../administration/schemas.md) avec un lien de collection personnalisée, tel qu’un ensemble de segments liés à une offre, vous pouvez l’exposer en tant que liste modifiable directement dans la section **[!UICONTROL Options personnalisées]** de l’offre. Au lieu de gérer les enregistrements associés via un écran distinct, la collection est affichée sous forme de liste dans les détails de l’offre, et vous pouvez créer de nouveaux enregistrements associés directement dans cette liste, via une boîte de dialogue dédiée.
+Lorsque vous [étendez le schéma  [!DNL nms:offer] &#x200B;](../administration/schemas.md) avec un lien de collection personnalisée, tel qu’un ensemble de segments liés à une offre, vous pouvez l’exposer en tant que liste modifiable directement dans la section **[!UICONTROL Options personnalisées]** de l’offre. Au lieu de gérer les enregistrements associés via un écran distinct, la collection est affichée sous forme de liste dans les détails de l’offre, et vous pouvez créer de nouveaux enregistrements associés directement dans cette liste, via une boîte de dialogue dédiée.
 
 >[!NOTE]
 >

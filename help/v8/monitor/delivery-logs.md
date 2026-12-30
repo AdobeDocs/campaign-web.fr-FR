@@ -56,13 +56,13 @@ Toutes les étapes de validation, les avertissements et les erreurs sont répert
 * L’icône jaune indique une erreur de traitement non critique.
 * L’icône rouge indique une erreur critique qui empêche l’envoi de la diffusion. Les erreurs critiques doivent être corrigées pour que la diffusion soit envoyée.
 
-![ Onglet Logs affichant les étapes de validation, les avertissements et les erreurs avec des icônes colorées indiquant les types de messages.](assets/logs.png){zoomable="yes"}
+![&#x200B; Onglet Logs affichant les étapes de validation, les avertissements et les erreurs avec des icônes colorées indiquant les types de messages.](assets/logs.png){zoomable="yes"}
 
 ## Diffusions {#deliveries-tab}
 
 L&#39;onglet **Envois** propose un historique des occurrences de cette diffusion. Y est répertoriée la liste des messages envoyés et leur statut. Il permet de visualiser l&#39;état de la diffusion pour chaque destinataire.
 
-![ L’onglet Diffusions affichant l&#39;historique des messages envoyés et leur statut.](assets/logs2.png){zoomable="yes"}
+![&#x200B; L’onglet Diffusions affichant l&#39;historique des messages envoyés et leur statut.](assets/logs2.png){zoomable="yes"}
 
 ## Exclusions {#exclusion-tab}
 
