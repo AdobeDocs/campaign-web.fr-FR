@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1334'
-ht-degree: 100%
+source-wordcount: '1367'
+ht-degree: 97%
 ---
 # Créer des messages transactionnels
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer un modèle de message transactionnel, créer un message lié à un type d&#39;événement et ajouter des offres afin que les messages personnalisés soient envoyés automatiquement lorsqu&#39;un événement est déclenché.
+
+>[!ENDSHADEBOX]
 
 Dans les messages transactionnels, un événement déclenche l’envoi d’un message personnalisé. Pour activer cette fonctionnalité, créez un modèle de message pour chaque type d’événement. Ces modèles contiennent toutes les informations nécessaires à la personnalisation du message transactionnel.
 

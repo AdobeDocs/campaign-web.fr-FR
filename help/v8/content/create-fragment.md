@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1038'
-ht-degree: 100%
+source-wordcount: '1078'
+ht-degree: 96%
 ---
 # Créer des fragments de contenu {#fragments}
 
@@ -25,6 +25,12 @@ ht-degree: 100%
 >id="acw_fragments_create"
 >title="Définir vos propres fragments de contenu"
 >abstract="Définissez les propriétés du fragment et le type de fragment à créer. Vous pouvez ensuite utiliser le Concepteur d’e-mail ou l’éditeur d’expression pour configurer le contenu de votre fragment."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer des fragments de contenu à partir du menu dédié, enregistrer des parties de contenu d&#39;e-mail en tant que fragments visuels et les modifier, supprimer, archiver ou dupliquer afin qu&#39;un fragment enregistré soit disponible dans n&#39;importe quelle diffusion ou modèle de contenu.
+
+>[!ENDSHADEBOX]
 
 <!-- pas vu dans l'UI-->
 

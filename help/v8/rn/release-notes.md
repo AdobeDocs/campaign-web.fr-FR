@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '337'
-ht-degree: 38%
+source-wordcount: '373'
+ht-degree: 35%
 ---
 # Notes de mise à jour {#latest-release}
 
@@ -33,6 +33,12 @@ ht-degree: 38%
 >id="acw_homepage_learning_card2"
 >title="Notes de mise à jour"
 >abstract="Les versions de l’interface utilisateur d’Adobe Campaign Web fonctionnent sur un modèle de diffusion continu qui permet une approche plus évolutive et progressive du déploiement des fonctionnalités. Par conséquent, les notes de mise à jour de Campaign sont mises à jour plusieurs fois par mois, avec les derniers correctifs, les dernières fonctionnalités et les dernières améliorations. Nous vous recommandons de les vérifier régulièrement."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser la version de septembre 2026 de l’interface utilisateur web d’Adobe Campaign, y compris la prise en charge de la messagerie LINE et les améliorations apportées à l’accès à la navigation, aux validations de diffusion et au ciblage des SMS, pour bénéficier des dernières modifications.
+
+>[!ENDSHADEBOX]
 
 Les versions de l’interface utilisateur d’Adobe Campaign Web fonctionnent sur un modèle de diffusion continu qui permet une approche plus évolutive et progressive du déploiement des fonctionnalités. Par conséquent, ces notes de mise à jour sont complétées plusieurs fois par mois. Veuillez les vérifier régulièrement.
 

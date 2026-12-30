@@ -13,12 +13,18 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '3911'
-ht-degree: 100%
+source-wordcount: '3945'
+ht-degree: 99%
 ---
 # Comptes de la base externe {#external-accounts}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer des comptes externes pour des bases de données telles qu’Amazon Redshift, Azure Synapse Analytics et Databricks à l’aide de paramètres spécifiques au fournisseur, afin de connecter Adobe Campaign à des bases de données tierces.
+
+>[!ENDSHADEBOX]
 
 Utilisez un compte externe de type base de données externe pour connecter Adobe Campaign à une base de données tierce.
 

@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '296'
-ht-degree: 100%
+source-wordcount: '330'
+ht-degree: 89%
 ---
 # Envoyer des messages aux personnes abonnées à un service {#send-to-subscribers}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer une audience qui identifie les abonnés au service et comment créer une diffusion à l&#39;aide du mapping de ciblage Abonnements (nms:subscriptions), afin de pouvoir envoyer des messages aux abonnés d&#39;un service.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez créer des services d’abonnements dans Adobe Campaign et envoyer des messages à vos personnes abonnées. Découvrez comment créer des services d’abonnements sur [cette page](../audience//manage-services.md#create-service).
 

@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '676'
-ht-degree: 100%
+source-wordcount: '718'
+ht-degree: 94%
 ---
 # Rédiger le contenu de l’e-mail en partant de zéro {#create-email-content}
 
@@ -60,6 +60,12 @@ ht-degree: 100%
 >id="ac_edition_columns_template"
 >title="Définir les colonnes du modèle"
 >abstract="Le concepteur d’e-mail permet de définir facilement la disposition de votre modèle en définissant la structure des colonnes."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer une disposition d’e-mail avec des structures de glisser-déposer dans le Designer d’e-mail, personnaliser ses composants de contenu et ajouter des champs de personnalisation, afin de concevoir le corps de votre e-mail en partant de zéro et de prévisualiser le résultat.
+
+>[!ENDSHADEBOX]
 
 Le concepteur d’e-mail permet de définir facilement la structure de votre email. En ajoutant et en déplaçant des éléments structurels à l’aide de simples actions de glisser-déposer, vous pouvez concevoir le corps de votre e-mail en quelques secondes.
 
@@ -121,4 +127,4 @@ Pour commencer à créer le contenu de votre e-mail, procédez comme suit :
 
 Découvrez comment naviguer dans le Concepteur d’e-mail. Découvrez comment structurer et concevoir entièrement un e-mail, ainsi que le personnaliser et le tester.
 
->[!VIDEO](https://video.tv.adobe.com/v/3453566/?captions=fre_fr&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3425867/?quality=12)

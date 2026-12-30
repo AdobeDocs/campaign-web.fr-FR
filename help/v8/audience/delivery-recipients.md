@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '111'
-ht-degree: 100%
+source-wordcount: '151'
+ht-degree: 73%
 ---
 # Sélectionner les personnes destinataires d’une diffusion {#add-audience}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment définir les destinataires d&#39;une diffusion en sélectionnant une audience existante, en créant une audience unique ou en chargeant un fichier externe, et comment ajouter des populations témoins, afin de pouvoir atteindre les personnes appropriées.
+
+>[!ENDSHADEBOX]
 
 Pour sélectionner les personnes destinataires d’une diffusion, vous pouvez :
 

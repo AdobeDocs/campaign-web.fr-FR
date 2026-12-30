@@ -13,12 +13,18 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '213'
-ht-degree: 100%
+source-wordcount: '248'
+ht-degree: 85%
 ---
 # Créer un compte externe {#create-external-account}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer un compte externe en choisissant son libellé et son type, configurez des informations d&#39;identification et des options supplémentaires, puis testez la connexion afin de vérifier votre configuration avant de l&#39;enregistrer.
+
+>[!ENDSHADEBOX]
 
 Pour créer un compte externe, procédez comme suit. Les paramètres de configuration spécifiques dépendent du type de compte externe que vous créez.
 

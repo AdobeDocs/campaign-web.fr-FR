@@ -10,10 +10,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '593'
-ht-degree: 100%
+source-wordcount: '629'
+ht-degree: 94%
 ---
 # Diffusion automatisée {#automated-delivery}
 
@@ -21,6 +21,12 @@ ht-degree: 100%
 >id="acw_orchestration_automated-delivery"
 >title="Activité de diffusion automatisée"
 >abstract="L’activité **Diffusion automatisée** est utilisée à des fins d’automatisation : créez ou réutilisez une diffusion dans votre workflow, puis choisissez l’action à effectuer (préparer, préparer et démarrer, envoyer un BAT, etc.). Vous pouvez sélectionner une diffusion explicite existante créée en dehors du workflow ou créer une diffusion à partir d’un modèle à chaque exécution de l’activité."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment choisir la source de diffusion d&#39;une activité de diffusion automatisée, sélectionner l&#39;action à exécuter et configurer les transitions sortantes, avec un script facultatif pour adapter l&#39;activité à votre propre logique.
+
+>[!ENDSHADEBOX]
 
 L’activité **Diffusion automatisée** vous permet de créer, configurer et exécuter des actions de diffusion directement dans votre workflow. Vous pouvez l’utiliser pour exécuter une diffusion prédéfinie selon un planning ou dans le cadre d’un flux automatisé, ou pour générer une nouvelle diffusion à partir d’un modèle à chaque exécution de l’activité.
 

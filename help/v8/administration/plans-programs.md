@@ -19,12 +19,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '630'
-ht-degree: 100%
+source-wordcount: '666'
+ht-degree: 94%
 ---
 # Plans et programmes {#plan-and-programs}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer et configurer des plans, ajouter des programmes avec leurs propres paramètres et associer des campagnes nouvelles ou existantes à un programme, afin d’organiser votre travail marketing selon une hiérarchie claire.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign permet de configurer la hiérarchie des dossiers des plans marketing et des programmes.
 

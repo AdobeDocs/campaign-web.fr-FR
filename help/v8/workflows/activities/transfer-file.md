@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1266'
-ht-degree: 100%
+source-wordcount: '1301'
+ht-degree: 97%
 ---
 # Transfert de fichier {#transfer-file}
 
@@ -47,6 +47,12 @@ ht-degree: 100%
 >id="acw_orchestration_transferfile_source"
 >title="Source de transfert de fichier"
 >abstract="Saisissez le nom de fichier souhaité."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment choisir un protocole et une opération de transfert de fichiers, définir la destination du serveur distant et configurer l&#39;historisation des fichiers, puis consultez les options avancées et la gestion des erreurs pour recevoir ou envoyer des fichiers de manière fiable.
+
+>[!ENDSHADEBOX]
 
 L’activité **Transfert de fichier** est une activité de **Gestion des données**. Elle permet de recevoir ou d’envoyer des fichiers, de tester la présence de fichiers ou de répertorier les fichiers sur un serveur. Le protocole utilisé peut être soit un protocole serveur à serveur, soit un protocole HTTP.
 

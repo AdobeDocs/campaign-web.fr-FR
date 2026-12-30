@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '624'
-ht-degree: 100%
+source-wordcount: '658'
+ht-degree: 94%
 ---
 # Rapports globaux du canal de notification push {#campaign-reports-push}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment lire les mesures de résumé de diffusion des notifications push sur le canal, analyser les données d&#39;audience ciblée et interpréter les statistiques de diffusion afin de suivre les notifications réussies, les erreurs et les mises en quarantaines pour votre instance.
+
+>[!ENDSHADEBOX]
 
 Les rapports globaux offrent aux utilisateurs et aux utilisatrices une vue d’ensemble complète des mesures de trafic et d’engagement au niveau d’un canal.
 

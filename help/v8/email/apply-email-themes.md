@@ -30,10 +30,10 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2032'
-ht-degree: 100%
+source-wordcount: '2073'
+ht-degree: 98%
 ---
 # Appliquer des thèmes au contenu de votre e-mail {#apply-email-themes}
 
@@ -41,6 +41,12 @@ ht-degree: 100%
 >id="acw_email_apply_theme"
 >title="Appliquer un thème à votre e-mail"
 >abstract="Sélectionnez un thème pour votre e-mail afin d’appliquer rapidement un style spécifique adapté à votre marque et à votre conception."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment travailler dans les limites du thème, créer un thème de style réutilisable à partir d’un modèle de contenu et appliquer des thèmes par défaut ou personnalisés aux e-mails et aux modèles afin de proposer des conceptions cohérentes avec la marque plus rapidement et avec moins d’effort.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

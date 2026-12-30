@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '510'
-ht-degree: 100%
+source-wordcount: '547'
+ht-degree: 93%
 ---
 # Planificateur {#scheduler}
 
@@ -22,6 +22,12 @@ ht-degree: 100%
 >id="acw_orchestration_scheduler"
 >title="Activité Planificateur"
 >abstract="L’activité **Planificateur** vous permet de planifier le démarrage du workflow. Cette activité est à considérer comme un démarrage planifié. Elle ne peut être utilisée que comme première activité du workflow."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment suivre les bonnes pratiques de planification, configurer l&#39;activité Planificateur en tant que première activité de workflow et définir la fréquence d&#39;exécution avec un exemple quotidien récurrent, afin que votre workflow démarre automatiquement lorsque vous en avez besoin.
+
+>[!ENDSHADEBOX]
 
 L’activité **Planificateur** est une activité de **contrôle de flux**. Elle permet de planifier le démarrage du workflow. Cette activité est à considérer comme un démarrage planifié. Elle ne peut être utilisée que comme première activité du workflow.
 

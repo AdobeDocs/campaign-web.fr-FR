@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '480'
-ht-degree: 100%
+source-wordcount: '516'
+ht-degree: 93%
 ---
 # Mise à jour de données {#update-data}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment choisir un type d&#39;opération, identifier les enregistrements cibles et définir des champs et des conditions, puis consultez les options avancées de gestion des doublons afin de pouvoir effectuer des mises à jour en masse sur les données de la base de données.
+
+>[!ENDSHADEBOX]
 
 L’activité **Mise à jour de données** est une activité de **Gestion des données**. L’activité Mise à jour de données permet de mettre à jour en masse les champs de la base de données. Plusieurs options vous permettent de personnaliser la mise à jour des données.
 

@@ -36,12 +36,18 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '283'
-ht-degree: 95%
+source-wordcount: '321'
+ht-degree: 84%
 ---
 # Utiliser Campaign et d’autres solutions Adobe {#gs-integration}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment connecter Adobe Experience Manager pour les ressources et les modèles dans Campaign Web et comment GenStudio for Performance Marketing prend en charge la collaboration sur le contenu d’e-mail, afin de combiner les fonctionnalités des solutions et applications Adobe.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez connecter votre environnement Campaign à des solutions et applications [!DNL Adobe CX Enterprise] afin de combiner les fonctionnalités.
 

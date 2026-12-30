@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Metadata
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '198'
-ht-degree: 100%
+source-wordcount: '235'
+ht-degree: 84%
 ---
 # Créer la version texte d’un e-mail {#text-version-email}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser la synchronisation par e-mail Designer de [!UICONTROL Texte brut] avec le contenu HTML, puis désactivez [!UICONTROL Synchroniser avec HTML] pour modifier la version texte de manière indépendante, qui est utilisée lorsque le contenu HTML ne peut pas être affiché.
+
+>[!ENDSHADEBOX]
 
 Nous vous recommandons de créer une version texte du corps de votre e-mail, qui est utilisée lorsque le contenu HTML ne peut pas être affiché.
 

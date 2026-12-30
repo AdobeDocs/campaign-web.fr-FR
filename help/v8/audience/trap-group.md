@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '429'
-ht-degree: 100%
+source-wordcount: '469'
+ht-degree: 91%
 ---
 # Utiliser un groupe de recouvrements {#trap-group}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment travailler avec des groupes pièges qui ajoutent des destinataires en dehors de vos critères de ciblage, interprètent leur comportement de création de rapports et incluent des profils de test dans une diffusion par sélection ou condition, afin de vérifier la distribution et de protéger votre liste de diffusion.
+
+>[!ENDSHADEBOX]
 
 Un **[!UICONTROL groupe de recouvrements]** (également appelé **[!UICONTROL liste de contrôle]**) est utilisé pour inclure des adresses spécifiques dans vos diffusions afin de surveiller et vérifier le processus de distribution en ciblant les profils qui ne correspondent pas aux critères de ciblage définis. Ainsi, les personnes destinataires qui n’entrent pas dans le cadre de la diffusion peuvent la recevoir, comme toute autre personne destinataire cible.
 

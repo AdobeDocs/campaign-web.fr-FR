@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '450'
-ht-degree: 100%
+source-wordcount: '487'
+ht-degree: 92%
 ---
 # Filtrer des listes {#filter-lists}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment appliquer des filtres contextuels aux listes Web d&#39;Adobe Campaign, puis créer des règles de filtrage personnalisées avec le requêteur, afin d&#39;affiner les informations affichées dans une liste à l&#39;aide de vos propres critères.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Web fournit des filtres dans chaque liste d’objets, ce qui vous permet de filtrer les informations en fonction de critères contextuels spécifiques. Vous pouvez, par exemple, filtrer les diffusions selon leur statut, leur canal, leur date de contact ou leur dossier. Vous pouvez également masquer les BAT.
 

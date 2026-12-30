@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '90'
-ht-degree: 100%
+source-wordcount: '124'
+ht-degree: 72%
 ---
 # Débit des diffusions{#delivery-throughput}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment lire les volumes de traitement des messages horaires et les [!UICONTROL principales 5 diffusions] par gains de reprises, afin que vous puissiez interpréter la vitesse de débit entre Campaign et le MTA amélioré d’Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 Ce rapport regroupe les informations relatives au débit de diffusion d&#39;un envoi, ou de plusieurs envois. Ces données sont :
 

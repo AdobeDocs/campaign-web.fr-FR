@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '119'
-ht-degree: 100%
+source-wordcount: '158'
+ht-degree: 75%
 ---
 # URL et flux de clics{#urls-and-click-streams}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment trouver les URL qui font l&#39;objet de clics fréquents dans les diffusions, campagnes ou programmes, et utilisez le tableau Liens les plus visités pour comparer le nombre total de clics avec les destinataires qui ont cliqué sur du contenu, afin de déterminer les liens les plus performants.
+
+>[!ENDSHADEBOX]
 
 Le rapport **URL et flux de clics** affiche les URL ayant obtenu le plus de clics lors d&#39;une diffusion, ou plusieurs diffusions si elles sont liées à une campagne ou un programme.
 

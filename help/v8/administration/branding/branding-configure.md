@@ -19,12 +19,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '809'
-ht-degree: 100%
+source-wordcount: '846'
+ht-degree: 95%
 ---
 # Configurer des marques {#branding-configure}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer ou modifier des marques dans l’interface utilisateur web, définir les attributs d’identité et de tracking e-mail, et configurer le branding pour les instances de messagerie transactionnelle et en temps réel, afin de gérer les paramètres de marque de manière centralisée.
+
+>[!ENDSHADEBOX]
 
 Les administrateurs et administratrices techniques peuvent créer et gérer plusieurs marques directement à partir de l’interface d’utilisation web. Vous pouvez ainsi définir tous les éléments qui constituent votre identité de marque, y compris les logos et même les paramètres de tracking e-mail.
 

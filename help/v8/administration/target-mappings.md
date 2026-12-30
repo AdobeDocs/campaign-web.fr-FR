@@ -19,10 +19,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '918'
-ht-degree: 85%
+source-wordcount: '952'
+ht-degree: 82%
 ---
 # Gérer les mappings de ciblage {#target-mappings}
 
@@ -30,6 +30,12 @@ ht-degree: 85%
 >id="acw_targetmapping_list"
 >title="Mappings de ciblage "
 >abstract="Mappings de ciblage"
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser des mappings de ciblage qui lient les canaux de communication aux données des destinataires, vérifier les mappings existants et créer un nouveau mapping, afin de cibler la population qui répond à vos besoins.
+
+>[!ENDSHADEBOX]
 
 ## À propos des mappings de ciblage {#about}
 
@@ -69,16 +75,16 @@ Pour créer un mapping de ciblage, accédez au menu **[!UICONTROL Administration
 
 1. Développez la section **[!UICONTROL Options supplémentaires]** pour configurer les paramètres avancés, tels que le nom interne du mapping de ciblage, son dossier de stockage et sa description.
 
-1. Activez l’option **[!UICONTROL Mapping de ciblage pour les applications mobiles]** si vous ciblez des destinataires d’applications mobiles.
+1. Activez l&#39;option **[!UICONTROL Mapping de ciblage pour les applications mobiles]** si vous ciblez des destinataires d&#39;applications mobiles.
 
    ![Écran des propriétés des mappings de ciblage affichant les options de population](assets/target-mappings-properties0.png)
 
    Vous pouvez ensuite effectuer l’une des opérations suivantes :
 
-   * Laissez le champ **[!UICONTROL Schéma des applications abonnées existantes]** vide. Adobe Campaign génère automatiquement le schéma de stockage requis pour vous, en fonction du modèle du destinataire. Vous pouvez utiliser l’option **[!UICONTROL Spécifier des champs supplémentaires]** pour ajouter des champs personnalisés au schéma généré.
-   * Sélectionnez un schéma d’application d’abonné existant. Dans ce cas, l’option **[!UICONTROL Spécifier des champs supplémentaires]** est désactivée, puisque le schéma existe déjà, et les champs **[!UICONTROL Dimension de filtrage]** et **[!UICONTROL Dimension de ciblage]** sont automatiquement renseignés en fonction du schéma sélectionné.
+   * Laissez le champ **[!UICONTROL Schéma des applications abonnées existantes]** vide. Adobe Campaign génère automatiquement le schéma de stockage requis pour vous, en fonction du modèle du destinataire. Vous pouvez utiliser **[!UICONTROL Spécifier des champs supplémentaires]** pour ajouter des champs personnalisés au schéma généré.
+   * Select schéma d’application d’abonné existant. Dans ce cas, l’option **[!UICONTROL Spécifier des champs supplémentaires]** est désactivée, puisque le schéma existe déjà, et les champs **[!UICONTROL Dimension de filtrage]** et **[!UICONTROL Dimension de ciblage]** sont automatiquement renseignés en fonction du schéma sélectionné.
 
-   Les mappings de ciblage mobiles utilisent toujours leurs propres schémas de stockage dédiés, avec les logs d&#39;exclusion stockés séparément. L&#39;option **[!UICONTROL Exclusions]**, décrite dans la section **[!UICONTROL Stockage]** ci-dessous, ne s&#39;applique pas aux mappings de ciblage mobiles.
+   Les mappings de ciblage mobiles utilisent toujours leurs propres schémas de stockage dédiés, avec les logs d&#39;exclusion stockés séparément. L’option **[!UICONTROL Exclusions]**, décrite dans la section **[!UICONTROL Stockage]** ci-dessous, ne s’applique pas aux mappings de ciblage mobiles.
 
    >[!NOTE]
    >

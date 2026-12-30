@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1087'
-ht-degree: 100%
+source-wordcount: '1122'
+ht-degree: 96%
 ---
 # Configurer les paramètres de workflow {#workflow-settings}
 
@@ -22,6 +22,12 @@ ht-degree: 100%
 >id="acw_workflow_creation_properties"
 >title="Propriétés d&#39;exécution"
 >abstract="Dans cet écran, choisissez le modèle à utiliser pour créer le workflow et indiquez un libellé. Développez la section **Options supplémentaires** pour configurer d’autres paramètres tels que le nom interne du workflow, son dossier, son fuseau horaire et le groupe de personnes responsables. Il est vivement recommandé de sélectionner un groupe de personnes responsables afin d’alerter les opérateurs et opératrices en cas d’erreur."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer les propriétés d&#39;un workflow, définir les paramètres de segmentation et d&#39;exécution, et définir le comportement de gestion des erreurs, puis utiliser un script d&#39;initialisation pour définir des variables ou modifier les propriétés d&#39;activité de votre workflow spécifique.
+
+>[!ENDSHADEBOX]
 
 Lors de la création d’un workflow ou de l’orchestration des activités d’un workflow dans la zone de travail, accédez aux paramètres avancés du workflow. Par exemple, définissez un fuseau horaire spécifique pour le workflow, gérer le comportement du workflow en cas d’erreur ou indiquer le délai après lequel l’historique du workflow doit être purgé.
 

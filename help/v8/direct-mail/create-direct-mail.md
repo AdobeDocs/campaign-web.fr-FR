@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '504'
-ht-degree: 100%
+source-wordcount: '537'
+ht-degree: 93%
 ---
 # Création d’une diffusion courrier {#create-direct-mail}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer une diffusion de publipostage direct autonome en choisissant un modèle, en saisissant ses propriétés et en sélectionnant une audience, afin d’être prêt à concevoir le contenu du fichier d’extraction.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez créer une diffusion par courrier autonome ou créer une diffusion par courrier dans le cadre d’un workflow de campagne. Les étapes ci-dessous détaillent la procédure d’une diffusion par courrier autonome (ponctuelle). Si vous travaillez dans le contexte d’un workflow de campagne, les étapes de création sont détaillées dans [cette section](../workflows/activities/channels.md#create-a-delivery-in-a-campaign-workflow).
 

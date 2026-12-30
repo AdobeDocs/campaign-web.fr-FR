@@ -19,10 +19,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '307'
-ht-degree: 100%
+source-wordcount: '342'
+ht-degree: 89%
 ---
 # À propos des schémas {#schemas}
 
@@ -30,6 +30,12 @@ ht-degree: 100%
 >id="acw_schema"
 >title="Schémas"
 >abstract="Adobe Campaign utilise des schémas XML pour définir la structure physique et logique des données dans l’application. Depuis cet écran, vous pouvez afficher tous les schémas existants, accéder aux détails du schéma, configurer des formulaires personnalisés et créer ou étendre des schémas directement à partir de l’interface d’utilisation web."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment lire et interpréter [!DNL Adobe Campaign] schémas, qui définissent des structures de table SQL et des structures de données XML et décrivent les relations entre les objets de données, afin que vous puissiez voir comment les données de votre application sont stockées.
+
+>[!ENDSHADEBOX]
 
 **[!DNL Adobe Campaign]** utilise des schémas XML pour définir la structure physique et logique des données dans l’application. Un schéma est un document XML lié à une table de base de données qui définit les éléments suivants :
 

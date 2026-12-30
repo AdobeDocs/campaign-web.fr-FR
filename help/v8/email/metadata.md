@@ -14,10 +14,10 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 5a231f1dc49379d1be5d36e1732660111f851649
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '326'
-ht-degree: 100%
+source-wordcount: '358'
+ht-degree: 91%
 ---
 # Ajouter des métadonnées au contenu de votre e-mail {#email-metadata}
 
@@ -25,6 +25,12 @@ ht-degree: 100%
 >id="ac_edition_preheader"
 >title="Définir un pré-en-tête"
 >abstract="Un pré-en-tête est un bref résumé qui suit l’objet d’un e-mail lorsque vous le visualisez depuis votre client de messagerie. Dans de nombreux cas, il fournit un bref résumé de l’e-mail et contient généralement une seule phrase."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** découvrez comment configurer [!UICONTROL le pré-titre], [!UICONTROL le titre du document] et [!UICONTROL la langue du document] dans les paramètres du corps du Designer d’e-mail, en améliorant la lisibilité et l’accessibilité des e-mails et en spécifiant la langue utilisée par les lecteurs d’écran.
+
+>[!ENDSHADEBOX]
 
 Lors de la conception de vos e-mails, vous pouvez définir des méta-attributs supplémentaires pour votre contenu afin d’en améliorer la lisibilité et l’accessibilité. Le [concepteur d’e-mail](get-started-email-designer.md) [!DNL Journey Optimizer] vous permet de définir les éléments suivants :
 

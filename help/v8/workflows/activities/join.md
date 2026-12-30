@@ -10,10 +10,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '427'
-ht-degree: 96%
+source-wordcount: '463'
+ht-degree: 88%
 ---
 # Jointure {#join}
 
@@ -26,6 +26,12 @@ ht-degree: 96%
 >id="acw_orchestration_join"
 >title="Activité de jointure"
 >abstract="L’activité **Jointure** permet de fusionner plusieurs transitions entrantes. Choisissez de continuer lorsque toutes les transitions entrantes sont terminées (ET) ou lorsqu’une transition entrante est terminée (OU)."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment synchroniser les branches de workflow avec Joindre, choisir si AND ou OR évalue les transitions entrantes et suivez un exemple de diffusion qui contrôle à quel moment les notifications push sont envoyées, de sorte que les branches convergent comme prévu.
+
+>[!ENDSHADEBOX]
 
 L’activité **Joindre** est une activité **Contrôle de flux**. Elle synchronise plusieurs branches d’exécution d’un workflow.
 Vous pouvez choisir le mode d’évaluation des transitions entrantes :

@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '451'
-ht-degree: 100%
+source-wordcount: '483'
+ht-degree: 93%
 ---
 # Ajouter des filtres personnalisés {#custom-filters}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment sélectionner des attributs de schéma en tant que champs d&#39;accès rapide dans le volet Filtres de liste et comment restreindre les valeurs des filtres personnalisés de type lien, afin que les utilisateurs puissent trouver des enregistrements plus rapidement.
+
+>[!ENDSHADEBOX]
 
 La section **[!UICONTROL Configuration de la liste d’inventaire]** > **[!UICONTROL Filtres personnalisés]** vous permet de choisir les attributs qui s’affichent en tant que champs d’accès rapide dans le volet [Filtres](../query/filter.md) de la vue Liste d’un schéma, au-dessus du créateur de règles de **[!UICONTROL Filtres avancés]**.
 

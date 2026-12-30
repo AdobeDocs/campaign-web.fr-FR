@@ -20,12 +20,18 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 7290952f735cb680130f7b8f2d09b781874c9508
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '515'
-ht-degree: 100%
+source-wordcount: '554'
+ht-degree: 92%
 ---
 # Créer et gérer des modèles génératifs {#generative-models}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment gérer les modèles de génération d’images intégrés, personnalisés et tiers dans l’onglet [!UICONTROL Modèles génératifs] et comment ajouter des modèles personnalisés afin de développer vos options de création d’images par l’IA et d’améliorer l’alignement de la marque.
+
+>[!ENDSHADEBOX]
 
 Développez vos fonctionnalités de création d’images par l’IA avec des modèles intégrés, des modèles Firefly personnalisés et des fournisseurs de génération d’images tiers pour répondre à vos besoins spécifiques et améliorer l’alignement sur la marque.
 

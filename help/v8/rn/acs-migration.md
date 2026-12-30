@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Reporting
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: b4c02b038a1cb398f61d30a601b0df61f23f0432
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '569'
-ht-degree: 97%
+source-wordcount: '602'
+ht-degree: 92%
 ---
 # Transition de Campaign Standard vers Campaign v8 {#acs-to-ac}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment évaluer les avantages de la transition de Adobe Campaign Standard vers Adobe Campaign Managed Cloud Services v8, utiliser les fonctionnalités de l’interface web et appliquer des fonctionnalités qui prennent en charge la transition.
+
+>[!ENDSHADEBOX]
 
 Les utilisateurs et les utilisatrices d’Adobe Campaign Standard peuvent désormais passer à Adobe Campaign Managed Cloud Services v8. Cette transition offre plusieurs avantages :
 

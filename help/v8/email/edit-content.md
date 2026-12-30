@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '734'
-ht-degree: 100%
+source-wordcount: '777'
+ht-degree: 94%
 ---
 # Configurer le contenu de l’e-mail {#edit-content}
 
@@ -41,6 +41,12 @@ ht-degree: 100%
 >title="Modifier le tracking"
 >abstract="Par défaut, le tracking est activé pour la diffusion, ce qui signifie que tous les liens inclus dans le contenu du message sont suivis. Vous pouvez désactiver cette option à partir d’ici."
 >additional-url="https://experienceleague.adobe.com/fr/docs/campaign-web/v8/content/email-design/design-content/message-tracking" text="Ajouter des liens et suivre les messages"
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer les détails de l’expéditeur et la ligne d’objet à partir du tableau de bord de diffusion de l’e-mail, puis ouvrez le Designer d’e-mail pour structurer et concevoir le corps de l’e-mail, afin de pouvoir configurer et modifier le contenu de votre e-mail à partir d’un seul emplacement.
+
+>[!ENDSHADEBOX]
 
 La fenêtre **[!UICONTROL Modifier le contenu]** de l’e-mail vous permet d’effectuer les opérations suivantes :
 

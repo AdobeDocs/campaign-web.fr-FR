@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '800'
-ht-degree: 100%
+source-wordcount: '839'
+ht-degree: 95%
 ---
 # Définir une population témoin {#control-group}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment activer une population témoin, extraire des profils de la cible principale ou ajouter une population supplémentaire et comparer les résultats afin de mesurer l’impact de vos campagnes par rapport aux destinataires qui ont reçu le message.
+
+>[!ENDSHADEBOX]
 
 Une population témoin est une sous-population exclue de la diffusion. Définissez une population témoin pour éviter d’envoyer des messages à une partie de votre audience et pour comparer le comportement de la cible principale après la diffusion. Cette option permet de mesurer l’impact de votre campagne.
 

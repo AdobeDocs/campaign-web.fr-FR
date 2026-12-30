@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '158'
-ht-degree: 100%
+source-wordcount: '197'
+ht-degree: 80%
 ---
 # Indicateurs de tracking{#tracking-indicators}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment activer le tracking pendant la préparation de la diffusion, puis passez en revue le comportement des destinataires au moyen des mesures de diffusion et du graphique des 5 principales diffusions, y compris les ouvertures, les clics, les désabonnements et les déclarations de spam, pour voir comment les clients réagissent à vos e-mails.
+
+>[!ENDSHADEBOX]
 
 Le rapport **[!UICONTROL Indicateurs de tracking]** contient les indicateurs clés de tracking du comportement une fois les e-mails reçus.
 

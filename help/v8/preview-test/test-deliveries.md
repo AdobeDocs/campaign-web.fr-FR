@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1215'
-ht-degree: 100%
+source-wordcount: '1256'
+ht-degree: 96%
 ---
 # Envoi de BAT {#send-test-deliveries}
 
@@ -30,6 +30,12 @@ ht-degree: 100%
 >id="acw_deliveries_additional_proof_target"
 >title="Cible de BAT supplémentaire"
 >abstract="Ces règles ne peuvent être modifiées que dans la console cliente."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment préparer la simulation de contenu pour une diffusion avec une audience définie, sélectionner des profils de test pour recevoir des BAT et remplacer les données de profil existantes, afin de détecter des erreurs de contenu ou de personnalisation avant d’atteindre votre audience cible.
+
+>[!ENDSHADEBOX]
 
 Une fois le contenu de votre message défini, vous pouvez le prévisualiser et le tester en envoyant des BAT aux profils de test. Si vous avez inséré du contenu personnalisé, vous pouvez vérifier son contenu dans le message à l’aide des données de profil de test.
 

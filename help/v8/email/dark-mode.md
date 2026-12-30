@@ -32,10 +32,10 @@ level_v2:
 topic_v2:
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1519'
-ht-degree: 100%
+source-wordcount: '1557'
+ht-degree: 97%
 ---
 # Gérer le contenu en mode sombre {#dark-mode}
 
@@ -48,6 +48,12 @@ ht-degree: 100%
 >id="ac_edition_darkmode_preview"
 >title="Basculer vers le mode sombre"
 >abstract="Basculez vers le mode sombre pour prévisualiser le rendu sur les clients de messagerie pris en charge. <br>Le rendu final dépend du client de messagerie de la personne destinataire. Notez que tous les clients de messagerie ne prennent pas en charge le mode sombre."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment gérer le comportement en mode sombre et les limitations des clients de messagerie, prévisualiser le rendu par défaut dans le Designer de messagerie [!DNL Adobe Campaign] et définir des styles personnalisés pour la prise en charge des clients, de sorte que vos e-mails restent lisibles lorsque le mode sombre est activé.
+
+>[!ENDSHADEBOX]
 
 Lors de la conception de vos e-mails, le [Concepteur d’e-mail](get-started-email-designer.md) d’[!DNL Adobe Campaign] vous permet de basculer vers le **[!UICONTROL mode sombre]**.
 

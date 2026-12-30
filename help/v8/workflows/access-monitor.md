@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '363'
-ht-degree: 100%
+source-wordcount: '398'
+ht-degree: 91%
 ---
 # Accéder et gérer des workflows {#access-monitor}
 
@@ -22,6 +22,12 @@ ht-degree: 100%
 >id="acw_targeting_workflow_list"
 >title="Workflows"
 >abstract="Sur cet écran, vous pouvez accéder à la liste complète des workflows autonomes et de campagne, vérifier leur statut actuel, les dates de dernière/prochaine exécution et créer un nouveau workflow. Rendez-vous sur l’onglet « Modèles » pour accéder aux modèles de workflow disponibles."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment parcourir les workflows de campagnes et autonomes à partir du menu Workflows , passer en revue leurs statuts d’exécution et ouvrir les modèles de workflows à partir de l’onglet Modèles afin de trouver rapidement ce dont vous avez besoin.
+
+>[!ENDSHADEBOX]
 
 Le menu **[!UICONTROL Workflows]** vous permet d’accéder à la liste complète des workflows. Les **workflows autonomes**, créés à partir de cet écran et les **workflows de campagne**, créés dans une campagne, sont répertoriés dans cette liste.
 

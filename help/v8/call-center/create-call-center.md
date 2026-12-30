@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '759'
-ht-degree: 100%
+source-wordcount: '795'
+ht-degree: 95%
 ---
 # Créer et envoyer une diffusion de centre d’appel {#create-call-center}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer une diffusion de centre d’appels autonome, définir son audience, modifier le contenu, puis la prévisualiser, la tester et l’envoyer afin de générer le fichier d’extraction pour votre centre de contacts.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez créer une diffusion de centre d’appel autonome ou en créer une dans le cadre d’un workflow de campagne. Les étapes ci-dessous détaillent la procédure d’une diffusion autonome (ponctuelle). Si vous travaillez dans le contexte d’un workflow de campagne, les étapes de création sont détaillées dans [cette section](../workflows/activities/channels.md#create-a-delivery-in-a-campaign-workflow).
 

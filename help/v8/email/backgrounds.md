@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '366'
-ht-degree: 100%
+source-wordcount: '407'
+ht-degree: 89%
 ---
 # Personnaliser l’arrière-plan des e-mails {#backgrounds}
 
@@ -22,6 +22,12 @@ ht-degree: 100%
 >id="ac_edition_backgroundimage"
 >title="Paramètres d’arrière-plan"
 >abstract="Vous pouvez personnaliser la couleur d’arrière-plan ou l’image d’arrière-plan de votre contenu. Notez que l’image d’arrière-plan n’est pas prise en charge par tous les clients de messagerie."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment suivre les recommandations de style d’arrière-plan dans le Designer d’e-mail, configurer les couleurs du corps et des structures de l’e-mail et ajouter des images ou des couleurs d’arrière-plan au niveau des colonnes afin de personnaliser l’aspect de votre e-mail.
+
+>[!ENDSHADEBOX]
 
 Lors de la définition des arrière-plans dans le concepteur d’e-mail, Adobe recommande ce qui suit :
 

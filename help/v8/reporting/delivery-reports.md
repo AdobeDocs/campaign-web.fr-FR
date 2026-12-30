@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '380'
-ht-degree: 100%
+source-wordcount: '416'
+ht-degree: 91%
 ---
 # Prise en main des rapports de diffusion {#reports}
 
@@ -27,6 +27,12 @@ ht-degree: 100%
 >id="acw_campaign_reporting_deliveries_selection"
 >title="Reporting agrégé pour les diffusions"
 >abstract="Sélectionnez au moins deux diffusions pour afficher un rapport de données agrégées."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment accéder aux rapports depuis un tableau de bord de diffusion et choisir le rapport à afficher, puis limiter les résultats des diffusions récurrentes en sélectionnant des diffusions spécifiques ou une date de contact pour vous concentrer sur ce qui importe.
+
+>[!ENDSHADEBOX]
 
 Les **rapports de diffusion** fournissent des informations détaillées et des données exclusivement axées sur vos **diffusions** sur chaque canal. Ils fournissent des informations détaillées sur les performances, l’efficacité et les résultats de vos diffusions individuelles, ce qui vous permet d’obtenir une vue d’ensemble complète.
 

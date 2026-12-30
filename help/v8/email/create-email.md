@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1695'
-ht-degree: 100%
+source-wordcount: '1735'
+ht-degree: 97%
 ---
 # Créer votre premier e-mail {#first-email}
 
@@ -27,6 +27,12 @@ ht-degree: 100%
 >id="acw_homepage_learning_card3"
 >title="Commencer avec les e-mails"
 >abstract="Vous pouvez créer une diffusion par e-mail autonome ou créer un e-mail dans le cadre d’un workflow de campagne. Découvrez comment créer la diffusion, sélectionner l’audience et concevoir le contenu de l’e-mail."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer une diffusion e-mail autonome dans Adobe Campaign, sélectionner une audience existante de membres du programme de fidélité et personnaliser un modèle prédéfini avec du contenu basé sur un profil afin de planifier et d’envoyer votre premier e-mail ciblé.
+
+>[!ENDSHADEBOX]
 
 Découvrez comment créer votre premier e-mail ciblé. Dans ce cas d’utilisation, vous planifiez l’envoi d’un e-mail aux membres argent et or du programme de fidélité à une date spécifique.
 
@@ -265,4 +271,4 @@ Après avoir validé et testé votre e-mail, vous pouvez lancer sa préparation 
 
 Découvrez comment créer entièrement une diffusion par e-mail, définir l’audience, concevoir le contenu, simuler l’aperçu et envoyer un BAT.
 
->[!VIDEO](https://video.tv.adobe.com/v/3454007/?captions=fre_fr&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3425866/?quality=12)

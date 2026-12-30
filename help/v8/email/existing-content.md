@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '330'
-ht-degree: 88%
+source-wordcount: '370'
+ht-degree: 78%
 ---
 # Importer le contenu des e-mails {#existing-content}
 
@@ -22,6 +22,12 @@ ht-degree: 88%
 >id="acw_deliveries_email_import_content"
 >title="Utiliser un contenu d’e-mail existant"
 >abstract="Le concepteur d’e-mail permet d’importer du contenu HTML existant. Ce contenu peut être un fichier HTML avec une feuille de style incorporée ou un dossier ZIP contenant le fichier HTML, la feuille de style (CSS) et les images."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment importer un fichier HTML ou un package ZIP dans le Designer de messagerie, convertir le contenu à modifier et enregistrer l’e-mail obtenu en tant que modèle afin de réutiliser le contenu HTML dont vous disposez déjà.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez importer du contenu HTML existant dans le concepteur d’e-mail. Ce contenu peut être :
 
@@ -66,4 +72,4 @@ Pour importer un fichier contenant du contenu HTML, procédez comme suit :
 
 Découvrez comment créer un e-mail en chargeant un fichier HTML, le rendre compatible avec le concepteur d’e-mail et le convertir en modèle.
 
->[!VIDEO](https://video.tv.adobe.com/v/3447034/?captions=fre_fr&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3427633/?quality=12)

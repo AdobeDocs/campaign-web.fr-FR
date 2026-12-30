@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '592'
-ht-degree: 100%
+source-wordcount: '623'
+ht-degree: 95%
 ---
 # Configurer les options de [!DNL Campaign] {#options}
 
@@ -32,6 +32,12 @@ ht-degree: 100%
 >id="acw_options_create"
 >title="Option Créer"
 >abstract="Option Créer"
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment accéder aux options techniques [!DNL Campaign] et les filtrer, comment créer des options personnalisées et comment limiter l’adresse e-mail de l’expéditeur pour les diffusions, afin de personnaliser l’application en fonction de vos besoins.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Web propose des options techniques qui vous permettent de configurer l’application de manière plus spécifique. Certaines de ces options sont intégrées, tandis que d’autres peuvent être ajoutées manuellement selon vos besoins.
 

@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '930'
-ht-degree: 95%
+source-wordcount: '968'
+ht-degree: 91%
 ---
 # Utiliser la fonctionnalité de génération de contenu {#generative-gs}
 
@@ -36,6 +36,12 @@ ht-degree: 95%
 >title="Conditions de l’IA générative d’Adobe"
 >abstract="L’accès à cette fonctionnalité est soumis à votre acceptation des directives d’utilisation de l’IA générative d’Adobe Experience Cloud. Vérifiez la précision des résultats de cette fonctionnalité et assurez-vous qu’ils sont adaptés à votre cas d’utilisation."
 >additional-url="https://www.adobe.com/fr/legal/licenses-terms/adobe-gen-ai-user-guidelines.html" text="Directives à l’intention des utilisateurs de l’IA générative Adobe"
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer les autorisations nécessaires pour accéder à Generate Content in Adobe Campaign Web, appliquer ses mécanismes de sécurisation et ses limitations, et utiliser ses fonctionnalités, afin de produire rapidement du contenu percutant dans plusieurs langues.
+
+>[!ENDSHADEBOX]
 
 >[!INFO]
 >
@@ -82,7 +88,7 @@ L’option Générer du contenu simplifie la création et l’exécution de camp
 >
 >* Avant de commencer à utiliser cette fonctionnalité, lisez la section connexe sur les [Mécanismes de sécurisation et limitations](#generative-guardrails).
 >
->* Vous devez accepter les termes d’un [contrat d’utilisation](https://www.adobe.com/fr/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html) avant de pouvoir utiliser l’IA pour générer du contenu dans Adobe Campaign Web. Pour plus d’informations, contactez votre personne représentante Adobe.
+>* Vous devez accepter les termes d’un [contrat d’utilisation](https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html) avant de pouvoir utiliser l’IA pour générer du contenu dans Adobe Campaign Web. Pour plus d’informations, contactez votre personne représentante Adobe.
 
 ## Accéder à la fonctionnalité de génération de contenu {#generative-access}
 
@@ -115,7 +121,7 @@ Vous trouverez ci-dessous des instructions générales concernant l’utilisatio
 * La taille maximale pour les ressources de marque chargées est de 50 Mo. Des fichiers plus volumineux ou de nombreuses images peuvent augmenter le temps de traitement.
 * Utilisez des [modèles d’e-mail intégrés](../content/create-email-templates.md), des modèles spécifiques à la marque ou des modèles personnalisés pour créer le contenu de votre e-mail à l’aide de l’IA. Il est recommandé d’utiliser des modèles d’e-mail contenant jusqu’à 8 à 10 images.
 * Signalez les sorties problématiques à l’aide des icônes de pouces vers le haut, vers le bas ou d’indicateurs lors de la sélection de variantes.
-* Votre utilisation de la fonctionnalité Générer du contenu est soumise aux instructions d’utilisation de l’IA générative d’Adobe Experience Cloud. [En savoir plus](https://www.adobe.com/fr/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html).
+* Votre utilisation de la fonctionnalité Générer du contenu est soumise aux instructions d’utilisation de l’IA générative d’Adobe Experience Cloud. [En savoir plus](https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html).
 * Dans le cadre de l’engagement d’Adobe à la transparence dans l’utilisation d’outils d’IA générative dans la création de médias, Adobe applique Content Credentials (informations de traçabilité du contenu) lorsque le contenu ou un projet qui inclut une ressource générée par un Firefly est téléchargé ou exporté. [En savoir plus](https://helpx.adobe.com/fr/firefly/using/content-credentials.html).
 
 Les limitations suivantes s’appliquent à la fonctionnalité Générer du contenu dans Adobe Campaign Web :

@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '184'
-ht-degree: 100%
+source-wordcount: '219'
+ht-degree: 84%
 ---
 # Branchement {#fork}
 
@@ -27,6 +27,12 @@ ht-degree: 100%
 >id="acw_orchestration_fork_transitions"
 >title="Transitions de l’activité Branchement"
 >abstract="Par défaut, deux transitions sont créées avec une activité **Branchement**. Cliquez sur le bouton **Ajouter une transition** pour définir une transition sortante supplémentaire, puis renseignez son libellé."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer des branches de workflow simultanées avec une activité Branchement , ajouter et étiqueter les transitions sortantes, et suivre des exemples d’exécution de requêtes ou d’envoi simultané d’e-mails et de SMS pour exécuter des tâches en parallèle.
+
+>[!ENDSHADEBOX]
 
 L’activité **Branchement** est une activité de **contrôle de flux**. Elle permet de créer des transitions sortantes afin de lancer plusieurs activités simultanément.
 

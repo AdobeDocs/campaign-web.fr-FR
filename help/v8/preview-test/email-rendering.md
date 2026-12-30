@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '245'
-ht-degree: 100%
+source-wordcount: '282'
+ht-degree: 86%
 ---
 # Tester le rendu des e-mails {#email-rendering}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment remplir les conditions préalables pour le rendu des e-mails dans [!DNL Adobe Campaign], connectez votre compte Litmus et exécutez des tests qui affichent des aperçus sur les clients de bureau, mobiles et web, afin que votre message s’affiche de manière optimale pour les destinataires.
+
+>[!ENDSHADEBOX]
 
 Avant d’envoyer votre e-mail, vérifiez que l’affichage de votre message est optimal pour les destinataires sur divers clients web et appareils.
 

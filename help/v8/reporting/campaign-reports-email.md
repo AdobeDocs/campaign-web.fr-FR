@@ -19,12 +19,18 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1707'
-ht-degree: 100%
+source-wordcount: '1740'
+ht-degree: 98%
 ---
 # Rapports de campagne du canal E-mail {#campaign-reports-email-channel}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment analyser les résultats des diffusions de campagnes par e-mail, enquêter sur les échecs par type d&#39;erreur et domaine, et passer en revue les indicateurs de tracking, afin que vous puissiez comprendre comment les destinataires interagissent avec vos messages.
+
+>[!ENDSHADEBOX]
 
 Chaque rapport de campagne est divisé en différents widgets qui détaillent le succès et les erreurs de votre campagne. Les rapports et mesures du canal E-mail sont détaillés ci-dessous. Découvrez comment accéder aux rapports de campagne sur [cette page](campaign-reports.md).
 

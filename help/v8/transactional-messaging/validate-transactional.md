@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '293'
-ht-degree: 100%
+source-wordcount: '328'
+ht-degree: 89%
 ---
 # Valider des messages transactionnels
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment simuler le contenu d&#39;un message transactionnel avec un exemple de contexte et envoyer un BAT afin de vérifier la personnalisation et de tester le message via le canal sélectionné avant sa mise en ligne.
+
+>[!ENDSHADEBOX]
 
 Pendant ou après la création de votre message transactionnel, vous pouvez valider le contenu à l’aide d’un exemple de données.
 

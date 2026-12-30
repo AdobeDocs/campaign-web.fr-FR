@@ -16,19 +16,25 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1450'
-ht-degree: 100%
+source-wordcount: '1490'
+ht-degree: 97%
 ---
 # Générer du texte {#generative-text}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer les invites et les paramètres de texte pour les e-mails et les landing pages dans Adobe Campaign Web, affiner les variations générées et produire du texte pour les notifications push et les SMS qui correspond à vos objectifs de marque et de communication.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >
 >Avant de commencer à utiliser cette fonctionnalité, lisez la section sur les [Mécanismes de sécurisation et limitations](generative-gs.md#generative-guardrails) connexes.
 ></br>
 >
->Vous devez accepter les termes d’un [contrat d’utilisation](https://www.adobe.com/fr/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html){target="_blank"} avant de pouvoir utiliser l’IA pour générer du contenu dans Adobe Campaign Web. Pour plus d’informations, contactez votre représentant ou représentante Adobe.
+>Vous devez accepter les termes d’un [contrat d’utilisation](https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html){target="_blank"} avant de pouvoir utiliser l’IA pour générer du contenu dans Adobe Campaign Web. Pour plus d’informations, contactez votre personne représentante Adobe.
 
 Utilisez l’IA dans Adobe Campaign Web pour générer un texte attrayant qui trouve un écho auprès de votre audience. Que vous souhaitiez améliorer le contenu de vos e-mails, créer un contenu de page de destination convaincant, rédiger des messages de notification push ou composer des SMS, l’IA vous aide à transmettre un message clair et percutant.
 

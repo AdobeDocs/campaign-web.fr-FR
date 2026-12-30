@@ -17,16 +17,22 @@ feature_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '510'
-ht-degree: 100%
+source-wordcount: '547'
+ht-degree: 93%
 ---
 # Évaluer votre contenu {#brands-score}
 
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment évaluer le contenu d’une campagne par rapport aux directives de votre marque publiées à l’aide de [!UICONTROL l’alignement des marques], puis comment évaluer la qualité du contenu de manière indépendante, afin de confirmer que le contenu de votre e-mail s’aligne sur votre marque avant sa sortie.
+
+>[!ENDSHADEBOX]
+
 >[!AVAILABILITY]
 >
->Vous devez accepter un [contrat d’utilisation](https://www.adobe.com/fr/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html){target="_blank"} avant de pouvoir utiliser l’outil Générer du contenu. Pour plus d’informations, contactez votre représentant ou représentante Adobe.
+>Vous devez accepter un [contrat d’utilisation](https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html){target="_blank"} avant de pouvoir utiliser l’outil Générer du contenu. Pour plus d’informations, contactez votre représentant ou représentante Adobe.
 
 La fonction de révision du contenu fournit des outils d’évaluation complets permettant de mesurer la conformité de vos campagnes avec les directives de votre marque et de maintenir les normes de qualité du contenu dans toutes les communications :
 

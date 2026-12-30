@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1517'
-ht-degree: 100%
+source-wordcount: '1556'
+ht-degree: 97%
 ---
 # Utiliser les composants de contenu {#content-components}
 
@@ -40,6 +40,12 @@ ht-degree: 100%
 >id="ac_content_components_template"
 >title="À propos des contenus"
 >abstract="Les composants de contenu sont des espaces réservés de contenu vides que vous pouvez utiliser pour créer la disposition d’un modèle."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment ajouter des composants de contenu aux structures d’e-mail dans le Designer d’e-mail, appliquer un style distinct avec des conteneurs et configurer des boutons pour diriger les destinataires vers une autre page, afin de personnaliser chaque élément de votre e-mail.
+
+>[!ENDSHADEBOX]
 
 Lorsque vous créez le contenu de votre e-mail, les composants de **[!UICONTROL contenu]** vous permettent de personnaliser votre e-mail à l’aide des composants bruts et vides que vous pouvez utiliser une fois placés dans un e-mail.
 

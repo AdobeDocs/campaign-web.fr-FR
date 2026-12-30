@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '574'
-ht-degree: 97%
+source-wordcount: '610'
+ht-degree: 91%
 ---
 # Créer une diffusion SMS {#create-sms}
 
@@ -34,6 +34,12 @@ ht-degree: 97%
 >title="Sélection du modèle de SMS"
 >abstract="Sélectionnez un modèle prédéfini pour démarrer votre diffusion par SMS. Les modèles de diffusion vous permettent de réutiliser du contenu et des paramètres personnalisés dans vos campagnes et diffusions."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/msg/delivery-template.html?lang=fr" text="Utiliser des modèles de diffusion"
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer une diffusion SMS autonome en choisissant un modèle, en saisissant ses propriétés et en sélectionnant une audience avec une population témoin facultative, afin de pouvoir mesurer l’impact de votre diffusion.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez créer une diffusion SMS autonome ou créer un SMS dans le cadre d’un workflow de campagne. Les étapes ci-dessous expliquent la procédure d’une diffusion SMS autonome (ponctuelle). Si vous travaillez dans le contexte d’un workflow de campagne, les étapes de création sont expliquées dans [cette section](../workflows/activities/channels.md#create-a-delivery-in-a-workflow).
 

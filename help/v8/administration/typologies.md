@@ -18,10 +18,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1500'
-ht-degree: 100%
+source-wordcount: '1533'
+ht-degree: 97%
 ---
 # Utiliser les règles métier (typologies) {#typologies}
 
@@ -34,6 +34,12 @@ ht-degree: 100%
 >id="acw_business_rules_typology_rules_type"
 >title="Filtrage"
 >abstract=" Deux types de règles de typologie sont disponibles : les règles <br/><br/>**Contrôle** qui assurent la qualité et la validité des messages avant leur envoi (par exemple, l’affichage des caractères, la longueur des SMS, le format des adresses ou le raccourcissement des URL). Les règles <br/><br/>**Filtrage** excluent des segments de l’audience cible en fonction de critères spécifiques (par exemple, l’âge, l’adresse, le pays ou les numéros de téléphone)."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser des typologies pour regrouper des règles métier, créer des typologies et des règles de typologie, et les appliquer aux messages, afin que vous puissiez contrôler, filtrer et surveiller l&#39;envoi des diffusions.
+
+>[!ENDSHADEBOX]
 
 ## À propos des typologies
 

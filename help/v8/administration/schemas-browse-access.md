@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '531'
-ht-degree: 83%
+source-wordcount: '564'
+ht-degree: 79%
 ---
 # Accéder aux schémas et les configurer {#access}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment parcourir les schémas dans Adobe Campaign, inspecter leurs enregistrements de présentation et de base de données, et ouvrir la définition d’écran, afin de personnaliser l’affichage des données de schéma dans l’interface.
+
+>[!ENDSHADEBOX]
 
 Les schémas sont accessibles à partir du menu **[!UICONTROL Administration]** > **[!UICONTROL Schémas]**.
 
@@ -70,4 +76,4 @@ Dans l’onglet Définition d’écran, vous pouvez :
 * [Ajouter des listes de collections](schemas-collection-lists.md) : ajoutez des listes de collections pour afficher les données associées dans les écrans de profil.
 * [Actions de contrôle sur les données](schemas-action-data.md) - Restreignez les actions de création, de modification et de suppression des schémas personnalisés.
 
-Pour les schémas qui alimentent une ou plusieurs entrées dans le volet de navigation de gauche, telles que **nms:delivery** ou **xtk:workflow**, la définition d’écran affiche également une section **[!UICONTROL Accès au volet de navigation]**. Cochez la case **[!UICONTROL Supprimer l’accès au menu pour]** correspondant à une entrée de menu pour la masquer du volet de navigation de gauche, pour tous les utilisateurs de l’instance, quels que soient leurs droits d’accès individuels. Certains schémas alimentent plusieurs entrées de menu : par exemple, **nms:delivery** est partagé par les entrées **[!UICONTROL Diffusions]** et **[!UICONTROL Messages transactionnels]**. Une case à cocher s’affiche donc pour chacune d’elles.
+Pour les schémas qui alimentent une ou plusieurs entrées dans le volet de navigation de gauche, telles que **nms:delivery** ou **xtk:workflow**, la définition d’écran affiche également une section **[!UICONTROL Accès à la navigation latérale]**. Select la case à cocher **[!UICONTROL Supprimer l&#39;accès au menu pour]** correspondant à une entrée de menu pour la masquer du volet de navigation de gauche, pour tous les utilisateurs de l&#39;instance, quels que soient leurs droits d&#39;accès individuels. Certains schémas alimentent plusieurs entrées de menu : par exemple, **nms:delivery** est partagé par les entrées **[!UICONTROL Diffusions]** et **[!UICONTROL Messages transactionnels]**, de sorte qu’une case à cocher s’affiche pour chacune d’elles.

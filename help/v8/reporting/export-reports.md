@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '113'
-ht-degree: 100%
+source-wordcount: '146'
+ht-degree: 77%
 ---
 # Exportation des rapports {#export-reports}
 
@@ -25,6 +25,12 @@ ht-degree: 100%
 >id="acw_reporting_email_exportation"
 >title="Exportation des rapports"
 >abstract="Cliquez sur le bouton **Exporter** pour exporter ces mesures au format PDF ou CSV, ce qui vous permet de les partager ou de les imprimer."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment choisir la sortie PDF ou CSV à partir de [!UICONTROL Exporter], sélectionner un dossier de destination et un nom de fichier, et enregistrer une copie de votre rapport que vous pouvez afficher, partager ou imprimer.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez  exporter vos rapports au format PDF ou CSV, ce qui vous permet de les partager, de les manipuler ou de les imprimer.
 

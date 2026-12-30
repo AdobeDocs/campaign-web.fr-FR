@@ -24,12 +24,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '997'
-ht-degree: 100%
+source-wordcount: '1032'
+ht-degree: 96%
 ---
 # Personnaliser votre marque {#brands-personalize}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment définir votre identité de marque dans [!UICONTROL À propos de la marque], établir des normes linguistiques dans [!UICONTROL le style d’écriture] et spécifier des directives visuelles pour les images et les couleurs, afin que votre contenu reste cohérent sur l’ensemble des canaux.
+
+>[!ENDSHADEBOX]
 
 Pour créer un kit de marque complet qui assure la cohérence de l’ensemble de votre contenu et de vos canaux, configurez les quatre onglets suivants. Chaque onglet se concentre sur un aspect différent de l’identité de votre marque :
 

@@ -36,12 +36,18 @@ level_v2:
 topic_v2:
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1690'
-ht-degree: 97%
+source-wordcount: '1728'
+ht-degree: 95%
 ---
 # Concevoir du contenu accessible {#accessible-content}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment améliorer la lisibilité du texte, appliquer des pratiques d&#39;accessibilité visuelle et écrire un texte secondaire qui explique l&#39;objectif des images, afin que les personnes en situation de handicap puissent lire, comprendre et interagir avec vos e-mails et landing pages.
+
+>[!ENDSHADEBOX]
 
 La [loi européenne sur l’accessibilité](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32019L0882){target="_blank"} est une directive visant à renforcer le marché intérieur des produits et services accessibles en éliminant les obstacles dus aux différences entre les règles nationales des États membres.
 
@@ -53,7 +59,6 @@ En conséquence, les bonnes pratiques pour concevoir un contenu accessible avec 
 
 Cette page a pour but de rendre votre contenu accessible à tous vos destinataires, afin que les personnes en situation de handicap puissent lire, comprendre et interagir avec vos e-mails et vos landing pages conçus avec [!DNL Adobe Campaign].
  
-
 ## Garantir la lisibilité du texte {#text-readability}
 
 Utilisez l’onglet **[!UICONTROL Styles]** du composant **[!UICONTROL Texte]** pour vous assurer que votre texte est lisible, par exemple en utilisant un contraste de couleur approprié et des polices simples. [En savoir plus](content-components.md#text)

@@ -32,10 +32,10 @@ level_v2:
 topic_v2:
   - id: c7d04a2c-412a-4c9d-9d7a-4456eaa5adeb
     internal-label: Governance
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1244'
-ht-degree: 100%
+source-wordcount: '1280'
+ht-degree: 97%
 ---
 # Verrouiller du contenu dans les modèles d’e-mail {#lock-content-email-templates}
 
@@ -63,6 +63,12 @@ ht-degree: 100%
 >id="ajo_email_locking_read_only"
 >title="Lecture seule"
 >abstract="Ce contenu est en lecture seule et ne peut pas être modifié."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment activer le verrouillage du contenu dans le Designer d&#39;e-mail, verrouiller les structures et les composants et identifier le contenu verrouillé, afin d&#39;empêcher les modifications ou suppressions involontaires dans les modèles tout en conservant les zones sélectionnées modifiables.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign permet de verrouiller du contenu dans les modèles d’e-mail, en verrouillant soit l’ensemble du modèle, soit des structures et composants spécifiques. Cela permet d’éviter les modifications ou suppressions involontaires, de mieux contrôler la personnalisation des modèles et d’améliorer l’efficacité et la fiabilité de vos campagnes par e-mail.
 <!--
@@ -225,5 +231,5 @@ TO REPLACE WITH VIDEO FOR CAMPAIGN IF/WHEN CREATED
 
 Learn how to lock content in email templates.
 
->[!VIDEO](https://video.tv.adobe.com/v/3451609?captions=fre_fr&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3451591?quality=12)
 -->

@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '648'
-ht-degree: 100%
+source-wordcount: '681'
+ht-degree: 95%
 ---
 # Concevoir le fichier d’extraction {#design-direct-mail}
 
@@ -35,6 +35,12 @@ ht-degree: 100%
 >id="acw_directmail_properties_content"
 >title="Content"
 >abstract="Dans cette section, indiquez les colonnes à afficher dans le fichier d’extraction. Une fois cette opération terminée, vous pouvez prévisualiser le fichier d’extraction à l’aide du bouton **Simuler le contenu**."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer les propriétés du fichier d’extraction, y compris un nom de fichier personnalisé avec des attributs de base de données et ses colonnes, afin que le fichier contienne les données dont votre fournisseur de publipostage direct a besoin.
+
+>[!ENDSHADEBOX]
 
 Pour concevoir le contenu du fichier d’extraction généré par votre diffusion par courrier, cliquez sur le bouton **[!UICONTROL Modifier le contenu]** à partir de la page de diffusion, puis configurez les propriétés et le contenu du fichier.
 

@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '405'
-ht-degree: 100%
+source-wordcount: '439'
+ht-degree: 92%
 ---
 # Prévisualiser et envoyer une diffusion par SMS {#send-sms-delivery}
 
@@ -25,6 +25,12 @@ ht-degree: 100%
 >id="acw_deliveries_metrics_newquarantines"
 >title="Nouvelle mesure de quarantaines"
 >abstract="Nombre total d’adresses mises en quarantaine à la suite d’un échec de diffusion (utilisateur ou utilisatrice inconnu(e), domaine non valide) par rapport au nombre de messages à diffuser."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment prévisualiser votre SMS avec des profils de test, tester le message et envoyer la diffusion, afin de confirmer que le contenu personnalisé s’affiche correctement avant d’atteindre votre audience principale.
+
+>[!ENDSHADEBOX]
 
 ## Prévisualiser votre diffusion par SMS {#preview-sms}
 

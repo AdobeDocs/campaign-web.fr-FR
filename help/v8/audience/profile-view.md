@@ -10,10 +10,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '249'
-ht-degree: 100%
+source-wordcount: '290'
+ht-degree: 85%
 ---
 # Explorer les détails des profils {#profile-view}
 
@@ -21,6 +21,12 @@ ht-degree: 100%
 >id="acw_recipients_subscription_list"
 >title="Liste des abonnements"
 >abstract="Cet onglet répertorie tous les services auxquels le profil est abonné."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment ouvrir un profil, inspecter et modifier ses attributs intégrés ou personnalisés, et passer en revue ses abonnements aux services et les données associées dans des onglets personnalisés, afin de voir tout ce qui est connu sur un profil en un seul endroit.
+
+>[!ENDSHADEBOX]
 
 Pour accéder aux détails d’un profil, accédez à la section **[!UICONTROL Gestion des clientes et clients]** > **[!UICONTROL Profils]**, puis cliquez sur le profil auquel vous souhaitez accéder.
 

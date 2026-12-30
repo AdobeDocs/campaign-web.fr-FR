@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 51aec5719294dd43869b9ede8bb56ff1b86e27ba
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '583'
-ht-degree: 97%
+source-wordcount: '618'
+ht-degree: 92%
 ---
 # Démarrer et surveiller vos workflows {#start-monitor}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment lancer un workflow à partir de sa zone de travail, inspecter les données véhiculées par les transitions et surveiller les indicateurs d’exécution des activités, puis examiner les journaux, les tâches et les commandes d’exécution pour suivre l’exécution de votre workflow.
+
+>[!ENDSHADEBOX]
 
 Une fois que vous avez créé votre workflow et conçu les tâches à effectuer dans la zone de travail, vous pouvez lancer et  son exécution.
 

@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '573'
-ht-degree: 100%
+source-wordcount: '606'
+ht-degree: 94%
 ---
 # Prévisualiser et envoyer une diffusion par courrier {#send-direct-mail}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment prévisualiser le fichier d’extraction avec des profils de test, envoyer des BAT et envoyer la diffusion courrier, afin de vérifier la personnalisation avant de générer le fichier pour votre fournisseur.
+
+>[!ENDSHADEBOX]
 
 Une fois que vous avez configuré le fichier d’extraction pour votre diffusion par courrier, utilisez des profils de test pour le prévisualiser. Si du contenu personnalisé est inclus, examinez comment ce contenu apparaît dans les colonnes à l’aide des données de profil de test. Cela permet de s’assurer que le contenu du fichier est correctement rendu et que les éléments personnalisés sont correctement intégrés.
 

@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '229'
-ht-degree: 100%
+source-wordcount: '264'
+ht-degree: 86%
 ---
 # À propos de la prévisualisation et du test {#about-preview-test}
 
@@ -27,6 +27,12 @@ ht-degree: 100%
 >abstract="Une fois le contenu défini, prévisualisez-le et testez-le à l’aide de profils et de profils de test."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/msg/preview-test/preview-test.html?lang=fr" text="Envoi de BAT"
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/landing-pages/create-lp.html?lang=fr#test-landing-page" text="Tester des landing pages"
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment prévisualiser le contenu et la personnalisation des messages dans [!DNL Adobe Campaign Web user interface], envoyer des BAT aux destinataires sélectionnés et vérifier le rendu des e-mails sur les clients les plus courants, afin de garantir la précision et d’éliminer les erreurs avant l’envoi.
+
+>[!ENDSHADEBOX]
 
 Une fois le contenu de la diffusion rédigé, vous pouvez utiliser les profils et les profils de test pour le prévisualiser et le tester avant d’envoyer le message. Cette étape garantit la précision et élimine les erreurs dans le contenu et les paramètres de personnalisation.
 

@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '779'
-ht-degree: 100%
+source-wordcount: '815'
+ht-degree: 95%
 ---
 # Créer une diffusion par notification push {#create-push}
 
@@ -28,6 +28,12 @@ ht-degree: 100%
 >id="acw_deliveries_push_properties"
 >title="Propriétés de diffusion par notification push"
 >abstract="Définissez les propriétés de votre diffusion par notification push. Saisissez le libellé de la notification push et utilisez les **Options supplémentaires** pour configurer le nom interne, le dossier de diffusion et le code. Vous pouvez également ajouter une description personnalisée."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer une diffusion push autonome, configurer ses paramètres, sélectionner l&#39;audience, définir le contenu et planifier l&#39;envoi, afin de pouvoir avertir les utilisateurs de votre application mobile au bon moment.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez créer une diffusion de notification push autonome ou créer une notification push dans le cadre d’un workflow de campagne. Les étapes ci-dessous détaillent la procédure d’une diffusion de notification push autonome (ponctuelle). Si vous travaillez dans le contexte d’un workflow de campagne, les étapes de création sont détaillées dans [cette section](../workflows/activities/channels.md#create-a-delivery-in-a-campaign-workflow).
 

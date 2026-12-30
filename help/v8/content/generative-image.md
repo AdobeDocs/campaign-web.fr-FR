@@ -17,19 +17,25 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1255'
-ht-degree: 96%
+source-wordcount: '1294'
+ht-degree: 93%
 ---
 # Générer des images {#generative-image}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer la génération d’images par l’IA pour les e-mails et les landing pages dans Adobe Campaign Web, examiner les variations et l’alignement des marques et générer des images pour les notifications push afin de produire des visuels sur la marque qui résonnent avec votre audience.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >
 >Avant de commencer à utiliser cette fonctionnalité, lisez la section sur les [Mécanismes de sécurisation et limitations](generative-gs.md#generative-guardrails) connexes.
 ></br>
 >
->Vous devez accepter les termes d’un [contrat d’utilisation](https://www.adobe.com/fr/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html){target="_blank"} avant de pouvoir utiliser l’IA pour générer du contenu dans Adobe Campaign Web. Pour plus d’informations, contactez votre personne représentante Adobe.
+>Vous devez accepter les termes d’un [contrat d’utilisation](https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html){target="_blank"} avant de pouvoir utiliser l’IA pour générer du contenu dans Adobe Campaign Web. Pour plus d’informations, contactez votre personne représentante Adobe.
 
 Utilisez l’IA dans Adobe Campaign Web pour créer un contenu visuel attrayant qui améliore vos messages dans les e-mails, les pages de destination et les notifications push. L’IA vous aide à générer et à optimiser des images, afin de garantir que votre contenu soit visuellement attrayant et en accord avec votre marque.
 

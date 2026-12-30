@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '431'
-ht-degree: 100%
+source-wordcount: '469'
+ht-degree: 91%
 ---
 # Gestion des quarantaines {#quarantines}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser la quarantaine, qui exclut les adresses non valides des cibles de diffusion, pourquoi les adresses sont envoyées en quarantaine et localisez les adresses e-mail, numéros de téléphone et jetons d&#39;appareil mis en quarantaine, afin de protéger la réputation de votre expéditeur.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign gère les adresses en quarantaine pour les canaux e-mail, push, SMS.
 

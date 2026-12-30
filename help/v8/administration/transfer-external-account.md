@@ -15,12 +15,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4ac71499967647b9e0b51b504669e917c157cf62
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '794'
-ht-degree: 93%
+source-wordcount: '828'
+ht-degree: 95%
 ---
 # Comptes externes de transfert de données {#transfer-external-account}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer les comptes externes de transfert de données pour Amazon Simple Storage Service (S3), Azure Blob Storage, SFTP, HTTP et FTP afin d’importer ou d’exporter des données avec Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 ## Amazon Simple Storage Service (S3) {#amazon-simple-storage-service--s3--external-account}
 
@@ -70,11 +76,11 @@ Pour configurer le **[!UICONTROL compte externe Azure]** afin de l’utiliser av
 
 * **[!UICONTROL Clé d’accès]**
 
-  Pour savoir où trouver votre **&#x200B;**&#x200B;clé d’accès[, consultez cette page](https://docs.microsoft.com/fr-fr/azure/storage/common/storage-account-keys-manage?tabs=azure-portal).
+  Pour savoir où trouver votre **** clé d’accès[, consultez cette page](https://docs.microsoft.com/fr-fr/azure/storage/common/storage-account-keys-manage?tabs=azure-portal).
 
   >[!NOTE]
   >
-  >Le stockage Blob d’Azure filtre les fichiers par préfixe de nom, et non par motif. Un astérisque de fin (`*`) dans un masque de fichier est supprimé, de sorte `TEST_EXPORT_AZURE_*` correspond à tous les fichiers commençant par `TEST_EXPORT_AZURE_`. Les caractères après l’astérisque, comme dans `TEST_EXPORT_AZURE_*.csv`, ne sont pas pris en charge. [En savoir plus dans la documentation de Microsoft](https://learn.microsoft.com/en-us/rest/api/storageservices/list-blobs){target="_blank"}.
+  >Le stockage Blob Azure filtre les fichiers par préfixe de nom, et non par modèle. Un astérisque de fin (`*`) dans un masque de fichier est supprimé, ainsi `TEST_EXPORT_AZURE_*` correspond à tous les fichiers commençant par `TEST_EXPORT_AZURE_`. Les caractères après l’astérisque, comme dans `TEST_EXPORT_AZURE_*.csv`, ne sont pas pris en charge. [En savoir plus dans la documentation Microsoft](https://learn.microsoft.com/fr-fr/rest/api/storageservices/list-blobs){target="_blank"}.
 
 ## SFTP
 

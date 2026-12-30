@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '710'
-ht-degree: 100%
+source-wordcount: '743'
+ht-degree: 95%
 ---
 # Rapport de diffusion externe {#direct-mail-report}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment lire les mesures de vue d&#39;ensemble de la diffusion courrier, analyser la population cible initiale et interpréter les statistiques de diffusion, afin de comprendre les messages réussis et les erreurs pour votre diffusion externe.
+
+>[!ENDSHADEBOX]
 
 Le **rapport de diffusion externe** fournit des informations et des données complètes relatives à votre diffusion externe. Il fournit des informations détaillées sur les performances, l’efficacité et les résultats de vos diffusions individuelles, ce qui vous permet d’obtenir une vue d’ensemble complète.
 

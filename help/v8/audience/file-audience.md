@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1012'
-ht-degree: 67%
+source-wordcount: '1051'
+ht-degree: 64%
 ---
 # Charger une audience d’e-mail à partir d’un fichier {#audience-from-file}
 
@@ -40,6 +40,12 @@ ht-degree: 67%
 >id="acw_audience_fromfile_preview"
 >title="Prévisualiser votre fichier"
 >abstract="Vérifiez l’aperçu des colonnes du fichier externe. Cet écran n’affiche que 30 enregistrements au maximum."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment répondre aux exigences de chargement de profils à partir d’un fichier, sélectionner et configurer un fichier d’entrée TXT ou CSV, prévisualiser et tester votre e-mail afin de pouvoir l’envoyer en toute confiance à des profils externes.
+
+>[!ENDSHADEBOX]
 
 L’interface utilisateur d’Adobe Campaign Web vous permet de cibler des profils contenus dans un fichier externe. Une fois les profils chargés, tous les champs du fichier d’entrée peuvent être utilisés pour personnaliser votre diffusion. [Découvrez comment personnaliser votre contenu](../personalization/personalize.md).
 
@@ -70,9 +76,9 @@ Pour cibler des profils à partir d’un fichier dans vos e-mails, procédez com
    ![Capture d’écran montrant la prévisualisation du mapping de données dans la section centrale](assets/select-from-file-map.png)
 
 1. Sélectionnez la colonne contenant l’adresse e-mail dans la liste déroulante **Champ d’adresse**. Vous pouvez également sélectionner la colonne de liste bloquée si vous disposez de ces informations dans le fichier d’entrée.
-1. Dans la section **[!UICONTROL Colonnes]**, développez une colonne pour ajuster ses paramètres et définir le format des données à l’aide des options disponibles. Pour chaque colonne que vous souhaitez utiliser pour la réconciliation, utilisez **[!UICONTROL Sélectionner le champ de destination]** pour la mapper à un attribut de schéma de destinataire.
+1. Dans la section **[!UICONTROL Colonnes]**, développez une colonne pour ajuster ses paramètres et définir le format des données à l’aide des options disponibles. Pour chaque colonne que vous souhaitez utiliser pour la réconciliation, utilisez **[!UICONTROL le champ de destination Select]** pour la mapper à un attribut de schéma de destinataire.
 
-1. Utilisez le bouton **[!UICONTROL Ne pas importer les destinataires dans la base de données]** pour contrôler si les profils du fichier sont importés et réconciliés dans la base de données. Si vous choisissez de les importer, une section **[!UICONTROL Mappage et réconciliation des champs]** s&#39;affiche. Configurez les paramètres suivants :
+1. Utilisez le commutateur **[!UICONTROL Ne pas importer les destinataires dans la base de données]** pour contrôler si les profils du fichier sont importés et réconciliés dans la base de données. Si vous choisissez de les importer, une section **[!UICONTROL Mappage et réconciliation des champs]** s&#39;affiche. Configurez les paramètres suivants :
 
    ![Capture d’écran montrant la prévisualisation du mapping de données dans la section centrale](assets/select-from-file-map2.png)
 
@@ -80,11 +86,11 @@ Pour cibler des profils à partir d’un fichier dans vos e-mails, procédez com
 
    Choisissez l&#39;action à effectuer sur la base de données :
 
-   * **[!UICONTROL Mise à jour ou insertion]** : met à jour l&#39;enregistrement s&#39;il existe dans la base de données et le crée dans le cas contraire.
-   * **[!UICONTROL Insertion]** : insère les enregistrements dans la base.
+   * **[!UICONTROL Mettre à jour ou insérer]** : met à jour l&#39;enregistrement s&#39;il existe dans la base de données et le crée dans le cas contraire.
+   * **[!UICONTROL Insérer]** : insère les enregistrements dans la base de données.
    * **[!UICONTROL Mise à jour]** : met à jour uniquement les enregistrements existants.
    * **[!UICONTROL Réconciliation seule]** : recherche l’enregistrement dans la base de données mais n’effectue aucune mise à jour.
-   * **[!UICONTROL Delete]** : supprime les enregistrements de la base de données.
+   * **[!UICONTROL Supprimer]** : supprime des enregistrements de la base de données.
 
    +++
 
@@ -92,9 +98,9 @@ Pour cibler des profils à partir d’un fichier dans vos e-mails, procédez com
 
    Choisissez comment gérer un enregistrement qui existe à la fois dans le fichier et dans la base de données :
 
-   * **[!UICONTROL Mise à jour]** (par défaut) : met à jour l&#39;enregistrement.
-   * **[!UICONTROL Rejeter l&#39;entité]** : l&#39;exclut et enregistre une erreur.
-   * **[!UICONTROL Ignorer]** : l&#39;exclut sans laisser de trace.
+   * **[!UICONTROL Mettre à jour]** (par défaut) : met à jour l&#39;enregistrement.
+   * **[!UICONTROL Rejeter l&#39;entité]** : l&#39;exclut et consigne une erreur.
+   * **[!UICONTROL Ignorer]** : l&#39;exclut sans conserver de trace.
 
    +++
 
@@ -103,8 +109,8 @@ Pour cibler des profils à partir d’un fichier dans vos e-mails, procédez com
    Choisissez comment gérer un enregistrement qui apparaît plusieurs fois dans le fichier lui-même :
 
    * **[!UICONTROL Mise à jour]** (par défaut) : ne déduplique pas ; le dernier enregistrement correspondant a la priorité.
-   * **[!UICONTROL Rejeter l&#39;entité]** : exclut les enregistrements en trop et enregistre une erreur.
-   * **[!UICONTROL Ignorer]** : exclut les enregistrements en trop sans laisser de trace.
+   * **[!UICONTROL Rejeter l&#39;entité]** : exclut les enregistrements supplémentaires et consigne une erreur.
+   * **[!UICONTROL Ignorer]** : exclut les enregistrements supplémentaires sans conserver de trace.
 
    +++
 
@@ -112,7 +118,7 @@ Pour cibler des profils à partir d’un fichier dans vos e-mails, procédez com
 
    Choisissez comment gérer une erreur au niveau du champ lors de la réconciliation :
 
-   * **[!UICONTROL Ignorer mais générer un avertissement]** : importe tous les autres champs et enregistre l&#39;erreur.
+   * **[!UICONTROL Ignorer et enregistrer un avertissement]** : importe tous les autres champs et enregistre l&#39;erreur.
    * **[!UICONTROL Rejeter l&#39;élément parent]** : rejette l&#39;enregistrement entier.
    * **[!UICONTROL Rejeter tous les éléments]** : arrête l&#39;import et rejette tout.
 

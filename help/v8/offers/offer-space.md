@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '921'
-ht-degree: 100%
+source-wordcount: '958'
+ht-degree: 96%
 ---
 # Créer et gérer des emplacements {#offer-space}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer ou modifier un emplacement, définir ses champs de contenu et ses fonctions de rendu, puis le déployer et le prévisualiser afin que vous puissiez contrôler où et comment les offres sont exposées à un contact.
+
+>[!ENDSHADEBOX]
 
 Un **emplacement** définit où et comment une offre est exposée à un contact : le canal qu’elle utilise (e-mail, courrier, SMS, web entrant, etc.), les champs de contenu que l’offre peut utiliser et la manière dont la représentation finale est créée. Un seul environnement peut contenir plusieurs emplacements, un pour chaque point d’exposition.
 
@@ -84,7 +90,7 @@ Les valeurs de statut disponibles correspondent à la liste utilisée par la con
 <!--
 >[!NOTE]
 >
->Status updates run asynchronously through the tracking workflow. For an outbound delivery containing a tracked link, the status of the proposition is automatically switched to **[!UICONTROL Presented]** when the delivery reaches the **[!UICONTROL Sent]** state. To trigger the **[!UICONTROL Interested]** status from a click, add the `_urlType="11"` attribute to the link. The full **inbound interaction** URL syntax (for example to apply the **[!UICONTROL Rejected]** status from a web app) must be configured in the client console — see [Inbound interaction status update](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html?lang=fr#configuring-the-status-when-the-proposition-is-accepted){target="_blank"}.
+>Status updates run asynchronously through the tracking workflow. For an outbound delivery containing a tracked link, the status of the proposition is automatically switched to **[!UICONTROL Presented]** when the delivery reaches the **[!UICONTROL Sent]** state. To trigger the **[!UICONTROL Interested]** status from a click, add the `_urlType="11"` attribute to the link. The full **inbound interaction** URL syntax (for example to apply the **[!UICONTROL Rejected]** status from a web app) must be configured in the client console — see [Inbound interaction status update](https://experienceleague.adobe.com/docs/campaign/campaign-v8/offers/interaction-offer-spaces.html#configuring-the-status-when-the-proposition-is-accepted){target="_blank"}.
 -->
 
 ### Configurer les paramètres avancés {#advanced}

@@ -36,10 +36,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '692'
-ht-degree: 100%
+source-wordcount: '735'
+ht-degree: 94%
 ---
 # Ajouter du CSS personnalisé au contenu de votre e-mail {#email-metadata}
 
@@ -47,6 +47,12 @@ ht-degree: 100%
 >id="ac_edition_css"
 >title="Saisir votre propre CSS"
 >abstract="Pour plus de flexibilité et de contrôle sur l’apparence de votre contenu, vous pouvez ajouter du CSS personnalisé directement dans le concepteur d’e-mail pour appliquer un style avancé et spécifique."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment définir un CSS personnalisé pour le contenu d’un e-mail dans le Designer d’e-mail, vérifier que votre CSS est valide et comprendre comment les styles globaux sont insérés dans HTML afin de pouvoir appliquer un style avancé et spécifique à vos e-mails.
+
+>[!ENDSHADEBOX]
 
 Lors de la conception de vos e-mails, vous pouvez ajouter votre propre CSS personnalisé directement dans le [concepteur d’e-mail](get-started-email-designer.md). Cette fonctionnalité vous permet d’appliquer un style avancé et spécifique, pour une plus grande flexibilité et un meilleur contrôle de l’aspect de votre contenu.
 

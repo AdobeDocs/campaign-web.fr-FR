@@ -35,12 +35,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '3646'
-ht-degree: 100%
+source-wordcount: '3681'
+ht-degree: 99%
 ---
 # Configurer les paramètres de diffusion {#del-settings}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer les paramètres techniques de diffusion, y compris les règles de typologie, l&#39;audience, la diffusion, le suivi et les options de reprises, afin de connaître les paramètres définis par un modèle et ceux que chaque diffusion peut surcharger.
+
+>[!ENDSHADEBOX]
 
 Les paramètres de diffusion sont des **paramètres de diffusions techniques** définis dans le modèle de diffusion. Ils peuvent être surchargés pour chaque diffusion. Ces paramètres sont disponibles depuis le bouton **Paramètres** disponible lors de la modification d’une diffusion ou d’un modèle de diffusion.
 

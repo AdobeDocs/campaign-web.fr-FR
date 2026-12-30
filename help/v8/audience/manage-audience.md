@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '418'
-ht-degree: 100%
+source-wordcount: '453'
+ht-degree: 92%
 ---
 # Commencer avec les audiences {#monitor-manage}
 
@@ -37,6 +37,12 @@ ht-degree: 100%
 >id="acw_audiences_workflow_error_data_execution"
 >title="Erreur d’audience"
 >abstract="Données d’audience non disponibles Attendez la fin de l’exécution du workflow."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment parcourir les audiences disponibles et leurs origines dans Campaign Web, inspecter les propriétés des audiences et le nombre de profils, et personnaliser la vue de données afin de pouvoir examiner qui appartient à chaque audience.
+
+>[!ENDSHADEBOX]
 
 L’audience est la cible principale de votre diffusion : il s’agit des profils qui reçoivent les messages. La liste des audiences disponibles dans Campaign Web est accessible à partir du menu **[!UICONTROL Audiences]**.
 

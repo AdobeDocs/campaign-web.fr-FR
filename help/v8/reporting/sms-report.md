@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '620'
-ht-degree: 100%
+source-wordcount: '652'
+ht-degree: 95%
 ---
 # Rapports de diffusion SMS {#sms-report}
 
@@ -27,6 +27,12 @@ ht-degree: 100%
 >id="acw_delivery_reporting_sending_sms"
 >title="Envoi des rapports"
 >abstract="L’onglet **Envoi** de votre rapport fournit des informations détaillées sur les interactions de vos visiteurs et visiteuses avec vos diffusions, ainsi que sur les erreurs potentielles qu’ils ont pu rencontrer."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment lire les mesures de vue d&#39;ensemble des diffusions SMS, analyser la population ciblée et interpréter les statistiques globales, afin de suivre les messages envoyés, les diffusions réussies, les erreurs et les mises en quarantaine pour une diffusion individuelle.
+
+>[!ENDSHADEBOX]
 
 La **Vue d’ensemble de la diffusion SMS** offre un résumé complet de votre diffusion SMS, avec des informations détaillées et des données spécifiques. Elle fournit des informations exhaustives sur les performances, l’efficacité et les résultats de chaque diffusion.
 

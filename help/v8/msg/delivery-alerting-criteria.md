@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '718'
-ht-degree: 100%
+source-wordcount: '752'
+ht-degree: 95%
 ---
 # Critères des alertes de diffusion {#delivery-alerting-criteria}
 
@@ -25,6 +25,12 @@ ht-degree: 100%
 >id="acw_delivery_alerting_criteria"
 >title="Tableau de bord des critères des alertes de diffusion"
 >abstract="L’interface d’utilisation de Campaign Web fournit des critères des alertes prédéfinis (diffusions avec faible débit, diffusions dont la préparation a échoué...) que vous pouvez ajouter à votre tableau de bord. Vous pouvez également créer vos propres critères en fonction de vos besoins."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser les critères d’alerte prédéfinis et créer votre propre critère, afin que vos tableaux de bord d’alertes de diffusion puissent signaler des problèmes tels que des diffusions à faible débit ou dont la préparation a échoué.
+
+>[!ENDSHADEBOX]
 
 L’interface d’utilisation de Campaign Web fournit des critères des alertes prédéfinis, tels que des diffusions avec faible débit ou des diffusions dont la préparation a échoué, que vous pouvez ajouter à votre tableau de bord. Vous pouvez également créer vos propres critères en fonction de vos besoins.
 

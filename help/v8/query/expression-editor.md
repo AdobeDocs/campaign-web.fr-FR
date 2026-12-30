@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '2205'
-ht-degree: 100%
+source-wordcount: '2246'
+ht-degree: 98%
 ---
 # Éditer les expressions {#expression}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment ouvrir l&#39;éditeur d&#39;expression à partir de conditions de requête personnalisées, créer des expressions à l&#39;aide d&#39;attributs et de valeurs de base de données et utiliser des fonctions d&#39;assistance pour les calculs et la manipulation de données, afin de pouvoir écrire des règles avancées pour exécuter des requêtes spécifiques.
+
+>[!ENDSHADEBOX]
 
 L’édition d’une expression consiste à saisir manuellement des conditions pour former une règle. Ce mode permet d’utiliser des fonctions avancées, vous permettant ainsi de manipuler les valeurs utilisées afin de réaliser des requêtes spécifiques comme la manipulation de dates, de chaînes, de champs numériques et le tri.
 

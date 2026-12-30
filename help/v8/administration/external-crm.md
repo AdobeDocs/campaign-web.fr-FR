@@ -15,12 +15,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '863'
-ht-degree: 100%
+source-wordcount: '894'
+ht-degree: 96%
 ---
 # Compte externe CRM {#external-crm}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer les comptes externes Microsoft Dynamics CRM et Salesforce avec leurs paramètres d’authentification et de connexion, afin de connecter Adobe Campaign à votre système CRM externe.
+
+>[!ENDSHADEBOX]
 
 Utilisez un compte externe de type CRM pour connecter Adobe Campaign à une base de données tierce.
 

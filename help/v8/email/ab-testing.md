@@ -10,10 +10,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1170'
-ht-degree: 100%
+source-wordcount: '1208'
+ht-degree: 96%
 ---
 # Créer des expériences de contenu {#content-experiment}
 
@@ -21,6 +21,12 @@ ht-degree: 100%
 >id="acw_deliveries_email_content_experiment"
 >title="Expériences de contenu"
 >abstract="Les expériences de contenu permettent de définir plusieurs variantes de diffusion de test A/B afin de mesurer celle qui fonctionne le mieux pour votre audience cible. Vous pouvez faire varier le contenu, l’objet ou l’expéditeur ou expéditrice de la diffusion afin de tester différentes versions et de déterminer la variante produisant les meilleurs résultats."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer une expérience de contenu d’e-mail dans Adobe Campaign Web, configurer l’attribution d’audiences et la stratégie gagnante, et définir les traitements de contenu, afin de pouvoir mesurer la variante la plus performante pour votre audience cible.
+
+>[!ENDSHADEBOX]
 
 ## À propos des expériences de contenu {#about-content-experiment}
 

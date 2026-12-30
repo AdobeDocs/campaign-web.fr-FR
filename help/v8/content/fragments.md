@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '379'
-ht-degree: 100%
+source-wordcount: '417'
+ht-degree: 90%
 ---
 # Commencer avec les fragments de contenu {#gs-fragments}
 
@@ -27,6 +27,12 @@ ht-degree: 100%
 >id="acw_personalization_editor_fragments"
 >title="Ajouter des fragments d’expression"
 >abstract="Les fragments d’expression sont des blocs de contenu prédéfini qui contiennent un rendu spécifique que vous pouvez insérer dans vos diffusions. Vous pouvez par exemple ajouter un logo, un message de salutation ou un lien vers la page miroir du message. Vous pouvez également créer vos propres fragments d’expression en fonction de vos besoins."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment distinguer les fragments d’expression des fragments visuels, et comment créer et insérer des fragments de contenu, afin de pouvoir mettre à jour un bloc réutilisable une seule fois et de faire en sorte que chaque message qui l’utilise reflète la modification.
+
+>[!ENDSHADEBOX]
 
 ## Que sont les fragments de contenu ? {#what}
 

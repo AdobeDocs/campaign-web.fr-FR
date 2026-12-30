@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '346'
-ht-degree: 100%
+source-wordcount: '383'
+ht-degree: 90%
 ---
 # Changement de dimension {#change-dimension}
 
@@ -27,6 +27,12 @@ ht-degree: 100%
 >id="acw_orchestration_change_dimension"
 >title="Activité Changement de dimension"
 >abstract="Cette activité vous permet de modifier la dimension de ciblage à mesure que vous créez une audience. Elle déplace l’axe en fonction du modèle de données et de la dimension d’entrée. Par exemple, vous pouvez passer de la dimension « contrats » à la dimension « clientèle »."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment basculer un workflow vers une nouvelle dimension de ciblage, conserver ses enregistrements pendant la modification et comparer les données de transition à l’aide d’un exemple qui cible les acheteurs, afin de pouvoir atteindre les destinataires appropriés.
+
+>[!ENDSHADEBOX]
 
 L’activité **Changement de dimension** est une activité de **ciblage**. Cette activité permet de modifier la dimension de ciblage au fur et à mesure de la construction de votre workflow. Elle déplace l’axe en fonction du modèle de données et de la dimension d’entrée. [Découvrez les dimensions de ciblage](../../audience/about-recipients.md#targeting-dimensions).
 

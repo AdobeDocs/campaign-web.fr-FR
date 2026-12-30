@@ -27,10 +27,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '659'
-ht-degree: 100%
+source-wordcount: '694'
+ht-degree: 94%
 ---
 # Personnaliser votre contenu {#add-personalization}
 
@@ -38,6 +38,12 @@ ht-degree: 100%
 >id="acw_personalization_editor_add_current_date"
 >title="Ajouter la date actuelle"
 >abstract="Ce menu fournit des fonctions liées à la mise en forme des dates que vous pouvez utiliser pour personnaliser votre contenu."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** découvrez comment insérer des données de profil dans le contenu de la diffusion avec l’éditeur d’expression, suivre la syntaxe de balise de personnalisation et utiliser les variables de diffusion afin d’adapter les messages à chaque destinataire et d’améliorer l’engagement.
+
+>[!ENDSHADEBOX]
 
 La personnalisation du contenu de la diffusion est une fonctionnalité clé qui vous permet d’adapter les messages à chaque personne destinataire, rendant ainsi la communication plus pertinente et attrayante.
 

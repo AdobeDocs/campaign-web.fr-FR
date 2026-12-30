@@ -22,12 +22,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '326'
-ht-degree: 100%
+source-wordcount: '358'
+ht-degree: 91%
 ---
 # Commencer avec les alertes de diffusion {#gs-delivery-alerting}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment lire le contenu des notifications par e-mail des alertes de diffusion et configurer des alertes de diffusion afin que les groupes d’utilisateurs puissent surveiller les exécutions de diffusion et réagir rapidement aux problèmes.
+
+>[!ENDSHADEBOX]
 
 Les alertes de diffusion sont un système de gestion des alertes qui permet à des groupes d’utilisateurs et utilisatrices de recevoir automatiquement des notifications par e-mail contenant des informations sur leurs exécutions de diffusion. Les personnes destinataires surveillent les diffusions en cours traitées par Adobe Campaign et prennent les mesures appropriées en cas de problème.
 

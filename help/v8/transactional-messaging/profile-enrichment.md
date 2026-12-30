@@ -10,12 +10,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '470'
-ht-degree: 97%
+source-wordcount: '506'
+ht-degree: 90%
 ---
 # Enrichir des messages transactionnels avec des données de profils{#profile-enrichment}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer un message transactionnel, définir le type d&#39;événement, configurer des paramètres d&#39;enrichissement et définir le contenu afin de personnaliser les messages à l&#39;aide des données de la base de données Adobe Campaign avant la validation et l&#39;envoi.
+
+>[!ENDSHADEBOX]
 
 Cette fonctionnalité vous permet de personnaliser les messages transactionnels en liant des champs de la base de données Adobe Campaign au contenu des messages. Vous pouvez sélectionner des mappings de ciblage, des colonnes d’enrichissement et une clé de réconciliation pour garantir une personnalisation précise en temps réel tout en maintenant vos seuils de performances.
 

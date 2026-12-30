@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '141'
-ht-degree: 100%
+source-wordcount: '178'
+ht-degree: 79%
 ---
 # Ajouter des attributs de style intégrés {#adding-inline-styling-attributes}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment sélectionner un composant d’e-mail dans le Designer d’e-mail, modifier ses valeurs d’attribut intégrées et ajouter des propriétés compatibles CSS via [!UICONTROL Avancé] dans l’onglet [!UICONTROL Styles], afin de personnaliser cet élément spécifique.
+
+>[!ENDSHADEBOX]
 
 Dans l’interface du concepteur d’e-mail, lorsque vous sélectionnez un élément et affichez ses paramètres dans le volet de droite, vous personnalisez les attributs intégrés et leurs valeurs pour cet élément spécifique.
 

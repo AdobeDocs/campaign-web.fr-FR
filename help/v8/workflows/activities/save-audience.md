@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '439'
-ht-degree: 100%
+source-wordcount: '475'
+ht-degree: 92%
 ---
 # Sauvegarde d&#39;audience {#save-audience}
 
@@ -27,6 +27,12 @@ ht-degree: 100%
 >id="acw_orchestration_saveaudience_outbound"
 >title="Générer une transition sortante"
 >abstract="Utilisez cette option si vous souhaitez ajouter une transition après l’activité **Enregistrer l’audience**."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment conserver une population de workflow en tant qu’audience réutilisable, choisir les paramètres de création ou de mise à jour et suivre un exemple récurrent qui actualise les abonnés d’une audience existante pour l’utiliser dans des campagnes ultérieures.
+
+>[!ENDSHADEBOX]
 
 L’activité **Enregistrer l’audience** est une activité de **ciblage**. Cette activité permet de mettre à jour une audience existante ou de créer une audience à partir de la population calculée en amont dans un workflow. Les audiences créées sont ajoutées à la liste des audiences de l’application, disponible via le menu **Audiences**.
 
