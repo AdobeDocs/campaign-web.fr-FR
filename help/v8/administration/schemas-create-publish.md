@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '537'
-ht-degree: 100%
+source-wordcount: '573'
+ht-degree: 93%
 ---
 # Créer et publier des schémas {#create-publish}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer ou étendre des schémas, définir l’édition de l’écran et publier les modifications de schéma avec une entrée de navigation, de sorte que vos données personnalisées soient synchronisées avec la base de données et accessibles dans Adobe Campaign.
+
+>[!ENDSHADEBOX]
 
 ## Création et publication de schémas {#create-schemas}
 

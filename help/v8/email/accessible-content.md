@@ -36,12 +36,18 @@ level_v2:
 topic_v2:
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1690'
-ht-degree: 97%
+source-wordcount: '1728'
+ht-degree: 95%
 ---
 # Concevoir du contenu accessible {#accessible-content}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment améliorer la lisibilité du texte, appliquer des pratiques d&#39;accessibilité visuelle et écrire un texte secondaire qui explique l&#39;objectif des images, afin que les personnes en situation de handicap puissent lire, comprendre et interagir avec vos e-mails et landing pages.
+
+>[!ENDSHADEBOX]
 
 La [loi européenne sur l’accessibilité](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32019L0882){target="_blank"} est une directive visant à renforcer le marché intérieur des produits et services accessibles en éliminant les obstacles dus aux différences entre les règles nationales des États membres.
 

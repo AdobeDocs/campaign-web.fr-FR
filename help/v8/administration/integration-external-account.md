@@ -13,12 +13,18 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '213'
-ht-degree: 100%
+source-wordcount: '249'
+ht-degree: 85%
 ---
 # Comptes externes d’intégration de solutions Adobe {#integration-external-account}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer le compte externe Adobe Experience Cloud en définissant les paramètres de connexion IMS, les informations d’identification du client et les détails de l’organisation, afin de vous connecter à la console Adobe Campaign à l’aide d’une Adobe ID.
+
+>[!ENDSHADEBOX]
 
 Selon le type de compte externe d’intégration de solution Adobe que vous avez sélectionné, suivez les étapes ci-dessous pour configurer les paramètres de connexion et de compte afin d’assurer une intégration transparente aux services Adobe.
 

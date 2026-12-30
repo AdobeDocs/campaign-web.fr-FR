@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '295'
-ht-degree: 100%
+source-wordcount: '335'
+ht-degree: 88%
 ---
 # À propos des workflows en lecture seule {#readonly-workflows}
 
@@ -25,6 +25,12 @@ ht-degree: 100%
 >id="acw_wf_read_only_canvas"
 >title="Ce workflow est en lecture seule."
 >abstract="Vous ne pouvez pas modifier ce workflow en raison de vos droits ou du type du workflow."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser les workflows de campagne en lecture seule et les workflows techniques intégrés, trouver leurs limites d’accès et identifier les actions de pause et d’arrêt qui restent disponibles, afin de savoir ce que vous pouvez faire avec chaque type.
+
+>[!ENDSHADEBOX]
 
 Certains workflows sont en lecture seule. Les workflows techniques natifs sont toujours en lecture seule, mais cette restriction peut également être appliquée à d’autres types de workflows.
 

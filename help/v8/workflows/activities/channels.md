@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 9f6e7f05783276d217311e1b2ab6ea6bb1f8b536
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '987'
-ht-degree: 100%
+source-wordcount: '1022'
+ht-degree: 96%
 ---
 # Activités e-mail, SMS, notification push, courrier {#channel}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment préparer les activités de ciblage et de planification dont les diffusions ont besoin, configurer une activité de canal et explorer un exemple cross-canal combinant la segmentation d’audience et les diffusions pour créer des campagnes à messages multiples.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Web vous permet d’automatiser et d’exécuter des campagnes marketing sur les canaux e-mail, SMS, courrier et notification Push. Vous pouvez combiner des activités de canal dans la zone de travail du workflow afin de créer des workflows cross-canal qui déclenchent des actions en fonction du comportement de la clientèle et des données.
 

@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '661'
-ht-degree: 100%
+source-wordcount: '694'
+ht-degree: 95%
 ---
 # Rapports globaux pour le canal Courrier {#global-report-direct}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment lire les mesures de diffusion de publipostage direct au niveau du canal, analyser les données d’audience ciblée et interpréter les statistiques de diffusion, afin de comprendre les diffusions réussies et les erreurs dans votre instance Campaign.
+
+>[!ENDSHADEBOX]
 
 Les rapports globaux sur le courrier offrent aux utilisateurs et utilisatrices une vue d’ensemble complète des mesures de trafic et d’engagement au niveau d’un canal.
 

@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '185'
-ht-degree: 100%
+source-wordcount: '224'
+ht-degree: 82%
 ---
 # Attente {#wait}
 
@@ -22,6 +22,12 @@ ht-degree: 100%
 >id="acw_orchestration_wait"
 >title="Activité Attente"
 >abstract="L’activité **Attente** est utilisée pour retarder la transition d’une activité à une autre."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment insérer un délai entre les activités de workflow avec l’attribut Attente, définir sa durée et son unité de temps, et suivre un exemple d’envoi de SMS après une invitation par e-mail afin que les messages atteignent les destinataires au bon moment.
+
+>[!ENDSHADEBOX]
 
 L’activité d’**attente** est une activité de **contrôle de flux**. Elle est utilisée pour permettre qu’un certain temps s’écoule entre l’exécution de deux activités. Elle peut par exemple être utilisée pour attendre plusieurs jours après une activité de diffusion e-mail, puis analyser les ouvertures et les clics générés pendant cette période avant d’effectuer les opérations à suivre, comme l’envoi d’un e-mail de rappel ou la création d’une audience.
 

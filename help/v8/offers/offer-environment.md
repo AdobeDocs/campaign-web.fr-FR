@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '319'
-ht-degree: 100%
+source-wordcount: '355'
+ht-degree: 89%
 ---
 # Vérifier les paramètres de l’environnement d’offres {#offer-environment}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment accéder aux environnements d’offres, en créer un et configurer ses propriétés, son éligibilité, son poids d’offre et ses paramètres de sécurité, afin que vous puissiez organiser votre catalogue d’offres et contrôler le déploiement des offres.
+
+>[!ENDSHADEBOX]
 
 Un **environnement d’offres** est le conteneur dans lequel vous organisez votre catalogue d’offres et les emplacements associés. Il existe deux types d’environnements :
 

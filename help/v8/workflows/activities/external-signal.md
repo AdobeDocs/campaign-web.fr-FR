@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: b12f6872-9271-4369-85e5-86969a0b99a2
     internal-label: APIs
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '408'
-ht-degree: 100%
+source-wordcount: '445'
+ht-degree: 91%
 ---
 # Signal externe {#external-signal}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer une activité Signal externe qui attend un déclencheur, puis utiliser la fonction JavaScript PostEvent pour lancer le workflow et transmettre les valeurs de variable à partir d’un autre workflow ou d’un appel API.
+
+>[!ENDSHADEBOX]
 
 <!--External Signal End-->
 

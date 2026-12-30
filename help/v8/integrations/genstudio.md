@@ -27,10 +27,10 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '562'
-ht-degree: 100%
+source-wordcount: '596'
+ht-degree: 94%
 ---
 # Utiliser GenStudio for Performance Marketing {#genstudio}
 
@@ -38,6 +38,12 @@ ht-degree: 100%
 >id="ac_genstudio_button"
 >title="Utiliser un modèle créé avec GenStudio"
 >abstract="Grâce à l’intégration transparente à Adobe GenStudio for Performance Marketing, vous pouvez facilement importer un modèle GenStudio amélioré par la technologie d’IA Adobe."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser l’intégration avec [!DNL GenStudio for Performance Marketing], exporter un modèle HTML à partir de [!DNL Adobe Campaign] et importer les variations d’e-mail générées dans une diffusion, afin que les spécialistes du marketing technique et des performances puissent collaborer sur les e-mails de marque.
+
+>[!ENDSHADEBOX]
 
 ## Commencer à utiliser GenStudio {#gs-genstudio}
 
@@ -113,7 +119,7 @@ Pour utiliser les variations d’e-mail [!DNL GenStudio] que vous venez de crée
 
    >[!NOTE]
    >
-   >Les expériences GenStudio [créées à partir d’un modèle [!DNL Adobe Campaign] ](#export-from-ajo-to-genstudio) sont importées directement dans le Concepteur d’e-mail. Les expériences GenStudio créées sans modèle [!DNL Adobe Campaign] sont importées en [mode de compatibilité](../email/existing-content.md).
+   >Les expériences GenStudio [créées à partir d’un modèle [!DNL Adobe Campaign] &#x200B;](#export-from-ajo-to-genstudio) sont importées directement dans le Concepteur d’e-mail. Les expériences GenStudio créées sans modèle [!DNL Adobe Campaign] sont importées en [mode de compatibilité](../email/existing-content.md).
 
    Utilisez les [outils d’édition de contenu d’e-mail](../email/create-email-content.md) et les [champs de personnalisation](../personalization/personalize.md) pour modifier votre e-mail selon vos besoins. Enregistrez votre contenu.
 

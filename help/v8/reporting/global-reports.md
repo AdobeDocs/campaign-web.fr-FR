@@ -19,10 +19,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '389'
-ht-degree: 100%
+source-wordcount: '422'
+ht-degree: 92%
 ---
 # Prise en main des rapports globaux {#global-report-gs}
 
@@ -30,6 +30,12 @@ ht-degree: 100%
 >id="acw_campaign_reporting_global_report"
 >title="Rapport global"
 >abstract="Les rapports globaux offrent un moyen puissant et efficace d’analyser les performances de votre campagne. Ces rapports fournissent une vue consolidée des mesures clés du trafic et de l’engagement pour chaque canal de votre campagne."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment accéder aux tableaux de bord à partir de [!UICONTROL Rapports] et passer en revue les mesures de canal consolidées, puis filtrer les données de rapport par période, dossier ou règles de requête pour concentrer votre analyse sur ce qui importe.
+
+>[!ENDSHADEBOX]
 
 Les **rapports globaux** constitue un outil efficace, offrant un résumé global consolidé des mesures de trafic et d’engagement pour chaque canal de votre instance Campaign. Ces rapports se composent de différents widgets, chacun offrant une perspective différente des performances de vos campagnes ou diffusions.
 

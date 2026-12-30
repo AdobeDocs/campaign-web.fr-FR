@@ -8,10 +8,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '423'
-ht-degree: 100%
+source-wordcount: '460'
+ht-degree: 91%
 ---
 # Actions de contrôle sur les données {#action-data}
 
@@ -19,6 +19,12 @@ ht-degree: 100%
 >id="acw_schema_action_data"
 >title="Données d’action"
 >abstract="Configurez les actions disponibles dans les écrans des détails et de liste du schéma. Activez l’option **[!UICONTROL Lecture seule]** pour définir l’écran de détails en lecture seule et supprimer les actions de la liste. Activez l’option **[!UICONTROL Ne pas autoriser la suppression]** pour supprimer l’action de suppression des écrans des détails et de liste."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment restreindre les actions sur les enregistrements de schéma personnalisés en activant [!UICONTROL Lecture seule], en interdisant la suppression ou la duplication et en vérifiant le résultat dans des écrans de liste et de détail, afin que vous puissiez contrôler ce que les utilisateurs peuvent modifier.
+
+>[!ENDSHADEBOX]
 
 La section **[!UICONTROL Données d’action]** vous permet de restreindre les actions disponibles sur les enregistrements d’un schéma personnalisé, quelles que soient les [règles de sécurité](../get-started/work-with-folders.md) configurées sur des dossiers individuels. Cette restriction s’applique au niveau du schéma, dans chaque dossier, pour chaque utilisateur et utilisatrice, y compris les administrateurs et administratrices.
 

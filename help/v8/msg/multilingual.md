@@ -10,10 +10,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 001cd7b1e4d95122acbec01234630963ce58bfeb
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1517'
-ht-degree: 97%
+source-wordcount: '1551'
+ht-degree: 95%
 ---
 # Configurer une diffusion multilingue {#multilingual-delivery}
 
@@ -26,6 +26,12 @@ ht-degree: 97%
 >id="acw_multilingual_file_upload"
 >title="Importer les variantes linguistiques"
 >abstract="Utilisez cette boîte de dialogue pour ajouter une variante linguistique en important un fichier CSV. Le fichier renseigne automatiquement tous les champs disponibles pour la langue sélectionnée. Vous pouvez faire glisser et déposer votre fichier ou le choisir sur votre ordinateur avant de confirmer."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment ajouter des variantes de langue, définir le contenu de chacune d&#39;elles, gérer les variantes et les importer à partir du fichier CSV pour les notifications push, afin de pouvoir envoyer des messages dans la langue préférée de chaque profil.
+
+>[!ENDSHADEBOX]
 
 Dans l’interface d’utilisation de Campaign Web, vous pouvez configurer vos diffusions en tant que diffusions multilingues, ce qui vous permet d’envoyer des messages en fonction de la langue préférée d’un profil. Lorsqu’aucune préférence n’est définie ou qu’aucune variante ne correspond à la langue du profil, le message est envoyé dans la langue par défaut.
 

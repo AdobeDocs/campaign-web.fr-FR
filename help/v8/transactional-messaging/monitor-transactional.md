@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '301'
-ht-degree: 100%
+source-wordcount: '333'
+ht-degree: 90%
 ---
 # Surveiller des messages transactionnels
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment accéder aux logs des messages transactionnels, à l&#39;historique des messages et à l&#39;historique des événements, afin de vérifier l&#39;exécution et le statut des messages publiés et des événements qui les ont déclenchés.
+
+>[!ENDSHADEBOX]
 
 Après avoir publié et envoyé votre message transactionnel, vous pouvez accéder aux rapports et aux logs associés.
 

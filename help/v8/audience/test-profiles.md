@@ -42,10 +42,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '645'
-ht-degree: 100%
+source-wordcount: '682'
+ht-degree: 94%
 ---
 # Créer et gérer des profils de test {#create-test-profiles}
 
@@ -53,6 +53,12 @@ ht-degree: 100%
 >id="acw_recipients_testprofiles_menu"
 >title="Créer des profils de test"
 >abstract="Les profils de test sont des profils destinataires supplémentaires qui vous permettent de prévisualiser et de tester la personnalisation et le rendu avant d’envoyer vos messages. Vous pouvez sélectionner un profil de test lors de la prévisualisation du contenu d’un message et envoyer des BAT aux profils de test afin de contrôler et de valider le contenu et les paramètres d’un message."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment accéder aux profils de test et les gérer, créer des profils avec des informations de contact contrôlées et les utiliser pour prévisualiser la personnalisation et recevoir des BAT, afin de pouvoir valider les messages avant de les envoyer à votre audience.
+
+>[!ENDSHADEBOX]
 
 Les profils de test sont utilisés pour envoyer des BAT et valider le contenu et les paramètres de votre message. Ces profils sont des profils destinataires supplémentaires qui vous permettent de prévisualiser et de tester la personnalisation et le rendu avant d’envoyer vos messages. Vous pouvez sélectionner un profil de test lors de la prévisualisation du contenu d’un message et envoyer des BAT aux profils de test afin de contrôler et de valider le contenu et les paramètres d’un message.
 

@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '3472'
-ht-degree: 100%
+source-wordcount: '3506'
+ht-degree: 99%
 ---
 # Concevoir une diffusion de notification push Android enrichie {#rich-push}
 
@@ -25,6 +25,12 @@ ht-degree: 100%
 >id="acw_deliveries_push_remind_later"
 >title="Bouton Rappeler plus tard"
 >abstract="Le bouton **Rappeler plus tard** permet de planifier un rappel. Le champ Date et heure exige une valeur représentant une époque en secondes."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment choisir entre les types de messages Firebase Cloud Messaging, choisir un modèle push enrichi et configurer les paramètres de notification avancés afin d&#39;envoyer des notifications Android plus riches à votre audience.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >

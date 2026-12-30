@@ -25,13 +25,19 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '594'
-ht-degree: 13%
+source-wordcount: '629'
+ht-degree: 12%
 ---
 
 # Envoyer un message LINE {#send-line}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer une diffusion LINE, sélectionner une audience, définir du texte, une image ou du contenu vidéo, et planifier et envoyer la diffusion, afin de pouvoir atteindre vos abonnés LINE avec le message approprié.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez créer et envoyer des messages LINE à vos abonnés, à l&#39;aide de contenu texte, image ou vidéo. Les diffusions LINE peuvent être créées en tant que diffusions autonomes ou ajoutées à un workflow.
 
@@ -45,7 +51,7 @@ Cette page décrit comment créer une diffusion LINE autonome, mais les mêmes �
 
 1. Parcourez le menu **[!UICONTROL Diffusions]** et cliquez sur **[!UICONTROL Créer une diffusion]**.
 
-1. Choisissez **[!UICONTROL LINE]** et sélectionnez un modèle de diffusion, tel que le modèle par défaut **[!UICONTROL diffusion LINE V2]**. [En savoir plus sur les modèles](../msg/delivery-template.md).
+1. Choisissez **[!UICONTROL LINE]** et sélectionnez un modèle de diffusion, tel que le modèle de diffusion **[!UICONTROL LINE V2]** par défaut. [En savoir plus sur les modèles](../msg/delivery-template.md).
 
    ![Modèle de création de message Line](assets/line-message2.png)
 
@@ -53,11 +59,11 @@ Cette page décrit comment créer une diffusion LINE autonome, mais les mêmes �
 
 1. Saisissez un **[!UICONTROL Libellé]** pour la diffusion et définissez des options supplémentaires ou personnalisées, si nécessaire. [En savoir plus](../push/create-push.md#configure-push-settings).
 
-   ![Propriétés du message Line](assets/line-message3.png)
+   ![Propriétés des messages LINE](assets/line-message3.png)
 
 ## Sélection de l’audience {#audience}
 
-1. Cliquez sur **[!UICONTROL Sélectionner une audience]** pour cibler une audience existante ou en créer une. Le ciblage des diffusions LINE est basé sur **[!UICONTROL abonnements des visiteurs]**. [En savoir plus sur les audiences](../audience/about-recipients.md).
+1. Cliquez sur **[!UICONTROL Sélectionner une audience]** pour cibler une audience existante ou en créer une. Le ciblage des diffusions LINE est basé sur **[!UICONTROL les abonnements des visiteurs]**. [En savoir plus sur les audiences](../audience/about-recipients.md).
 
 1. Activez l’option **[!UICONTROL Activer la population témoin]** pour définir une population témoin et mesurer l’impact de votre diffusion. Les messages ne sont pas envoyés à cette population témoin. Vous pouvez ainsi comparer le comportement de la population qui a reçu le message avec celui des contacts qui ne l’ont pas reçu. [En savoir plus](../audience/control-group.md)
 
@@ -65,13 +71,13 @@ Cette page décrit comment créer une diffusion LINE autonome, mais les mêmes �
 
 Cliquez sur **[!UICONTROL Modifier le contenu]**.
 
-![Bouton Modifier le contenu du message Line](assets/line-message4.png)
+![Bouton de modification du contenu du message Line](assets/line-message4.png)
 
 L&#39;éditeur de contenu LINE s&#39;affiche.
 
-![Écran de modification du contenu du message en ligne](assets/line-message5.png)
+![Écran de modification du contenu du message line](assets/line-message5.png)
 
-Une diffusion LINE peut contenir jusqu&#39;à cinq messages. Cliquez sur **[!UICONTROL Ajouter un message]** pour ajouter un autre message à la diffusion, ou **[!UICONTROL Supprimer un message]** pour en supprimer un.
+Une diffusion LINE peut contenir jusqu&#39;à cinq messages. Cliquez sur **[!UICONTROL Ajouter un message]** pour ajouter un autre message à la diffusion ou sur **[!UICONTROL Supprimer le message]** pour en supprimer un.
 
 Vous pouvez utiliser, le cas échéant, l’éditeur de personnalisation pour insérer du contenu dynamique. [En savoir plus](../personalization/personalize.md).
 
@@ -85,18 +91,18 @@ Chaque message utilise l’un des types suivants.
 
 Un message texte est un message simple envoyé sous forme de texte. Il vous suffit de saisir le message dans le champ associé et d’utiliser les champs de personnalisation, si nécessaire.
 
-![Texte de modification du contenu du message Line](assets/line-message6.png)
+![Texte de modification du contenu du message linéaire](assets/line-message6.png)
 
 ### Message image {#image-message}
 
 Un message image vous permet d’envoyer une image, éventuellement divisée en zones cliquables, chacune d’elles étant liée à une URL différente.
 
-![Image de contenu de modification du message en ligne](assets/line-message7.png)
+![Modifier l&#39;image du contenu du message line](assets/line-message7.png)
 
 * **[!UICONTROL Image personnalisée]** : définissez l’image dynamiquement par destinataire.
-* **[!UICONTROL URL de l’image]** : indiquez l’URL de votre image. La taille recommandée est de 1 040 x 1 040 px. Activez **[!UICONTROL Définir des images par taille d’écran d’appareil]** pour fournir différentes résolutions d’image optimisées pour différentes tailles d’écran.
-* **[!UICONTROL Texte secondaire]** : texte secondaire obligatoire affiché si l’image ne peut pas être chargée.
-* **[!UICONTROL Liens]** : choisissez une mise en page pour diviser votre image en une ou plusieurs zones cliquables, puis attribuez une URL à chaque zone.
+* **[!UICONTROL URL de l’image]** : indiquez l’URL de votre image. La taille recommandée est de 1 040 x 1 040 px. Activez **[!UICONTROL Définir des images par taille d’écran d’appareil]** afin de fournir différentes résolutions d’image optimisées pour différentes tailles d’écran.
+* **[!UICONTROL Texte secondaire]** : texte secondaire obligatoire, affiché si l’image ne peut pas être chargée.
+* **[!UICONTROL Liens]** : choisissez une disposition pour diviser votre image en une ou plusieurs zones cliquables, puis attribuez une URL à chaque zone.
 
 ### Message vidéo {#video-message}
 
@@ -105,13 +111,13 @@ Un message vidéo permet d’envoyer une vidéo à vos destinataires.
 ![Vidéo de modification du contenu du message en ligne](assets/line-message8.png)
 
 * **[!UICONTROL URL de la vidéo]** : URL de votre vidéo. Seul le format MP4 est pris en charge.
-* **[!UICONTROL URL de l’image d’aperçu]** : URL d’une image affichée avant la lecture de la vidéo.
+* **[!UICONTROL URL de l&#39;image d&#39;aperçu]** : URL d&#39;une image affichée avant la lecture de la vidéo.
 
 ## Planifier et envoyer {#schedule-send}
 
-1. Après avoir défini le contenu, cliquez sur **Enregistrer** puis sur l’icône Précédent pour revenir à l’écran de configuration de la diffusion.
+1. Après avoir défini le contenu, cliquez sur **Enregistrer**, puis sur l’icône Précédent pour revenir à l’écran de configuration de la diffusion.
 
-1. Activez **[!UICONTROL Activer la planification]** pour envoyer à une date et une heure spécifiques. [En savoir plus](../msg/create-deliveries.md#gs-schedule).
+1. Activer **[!UICONTROL Activer la planification]** pour envoyer à une date et une heure spécifiques. [En savoir plus](../msg/create-deliveries.md#gs-schedule).
 
    ![Planning des messages LINE](assets/line-message9.png)
 
@@ -119,6 +125,6 @@ Un message vidéo permet d’envoyer une vidéo à vos destinataires.
 
    ![Tableau de bord des messages LINE](assets/line-message10.png)
 
-1. Cliquez sur **[!UICONTROL Préparer]**, puis confirmez. En cas d’erreur, corrigez-la et cliquez de nouveau sur **[!UICONTROL Préparer]**.
+1. Cliquez sur **[!UICONTROL Préparer]**, puis confirmez. En cas d&#39;erreur, corrigez-la et cliquez de nouveau sur **[!UICONTROL Préparer]**.
 
-1. Cliquez sur **[!UICONTROL Envoyer]**. Vous pouvez ensuite suivre les résultats à partir des points d’entrée **[!UICONTROL Rapports]** et **[!UICONTROL Logs]** de la diffusion.
+1. Cliquez Sur **[!UICONTROL Envoyer]**. Vous pouvez ensuite suivre les résultats des **[!UICONTROL rapports]** et **[!UICONTROL journaux]** points d’entrée de la diffusion.

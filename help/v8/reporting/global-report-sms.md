@@ -16,12 +16,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '689'
-ht-degree: 100%
+source-wordcount: '722'
+ht-degree: 95%
 ---
 # Rapports globaux du canal SMS {#campaign-reports-sms}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment lire des résumés de diffusion SMS au niveau du canal, analyser les données d’audience ciblée et interpréter les statistiques de diffusion, afin de comprendre les messages réussis, les erreurs et les quarantaines dans votre instance Campaign.
+
+>[!ENDSHADEBOX]
 
 Les rapports globaux offrent aux utilisateurs et aux utilisatrices une vue d’ensemble complète des mesures de trafic et d’engagement au niveau d’un canal.
 

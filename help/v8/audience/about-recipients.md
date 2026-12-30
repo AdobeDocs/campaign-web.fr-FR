@@ -13,10 +13,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '441'
-ht-degree: 100%
+source-wordcount: '478'
+ht-degree: 92%
 ---
 # Prise en main des profils {#profiles}
 
@@ -24,6 +24,12 @@ ht-degree: 100%
 >id="acw_recipients_list"
 >title="Profils"
 >abstract="Un profil est un enregistrement ciblé pour recevoir les messages envoyés par Adobe Campaign. Depuis cette liste, vous pouvez visualiser les détails des profils, en fonction de vos autorisations. Utilisez les options de filtrage pour parcourir cette liste. Vous pouvez modifier et mettre à jour un petit ensemble d’attributs de vos profils."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser les profils pour la création et la personnalisation d&#39;audiences, et ouvrez la liste des profils pour filtrer les enregistrements et passer en revue les détails, afin de surveiller et de gérer les données auxquelles vous êtes autorisé à accéder.
+
+>[!ENDSHADEBOX]
 
 ## Qu’est-ce qu’un profil ? {#what}
 

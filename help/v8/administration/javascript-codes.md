@@ -15,10 +15,10 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '535'
-ht-degree: 100%
+source-wordcount: '570'
+ht-degree: 93%
 ---
 # Utiliser les codes JavaScript {#javascript-codes}
 
@@ -31,6 +31,12 @@ ht-degree: 100%
 >id="acw_javascript_codes_create"
 >title="Créer du code JavaScript"
 >abstract="Définissez un espace de noms, un nom et un libellé pour votre code JavaScript, puis écrivez son contenu à l’aide des fonctions prédéfinies disponibles pour les conditions et le formatage des dates. Une fois créés, l’espace de noms et le nom ne peuvent plus être modifiés."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser les codes JavaScript en tant que fonctions réutilisables, comment créer un code avec son espace de noms et son contenu, et comment charger des bibliothèques et des fonctions de référence dans les workflows, afin de réutiliser la logique entre les workflows.
+
+>[!ENDSHADEBOX]
 
 ## À propos des codes JavaScript {#about}
 

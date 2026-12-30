@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '545'
-ht-degree: 100%
+source-wordcount: '579'
+ht-degree: 94%
 ---
 # Rapports de campagne de canal de notification push {#campaign-reports-push-channel}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment analyser les performances des campagnes push à l&#39;aide des mesures de résumé des diffusions, des statistiques initiales sur l&#39;audience cible et des statistiques d&#39;exécution, afin de visualiser en un coup d&#39;œil les messages réussis, les erreurs et les nouvelles mises en quarantaine.
+
+>[!ENDSHADEBOX]
 
 Chaque rapport de campagne est divisé en différents widgets qui détaillent le succès et les erreurs de votre campagne. Pour le canal de notification push, les mesures et les rapports sont détaillés ci-dessous. Découvrez comment accéder aux rapports de campagne sur [cette page](campaign-reports.md).
 

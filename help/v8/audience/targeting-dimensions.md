@@ -16,10 +16,10 @@ feature_v2:
 subfeature_v2:
   - id: cfc95e9b-b035-4403-a6a9-b27a8a053a37
     internal-label: PI
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '587'
-ht-degree: 100%
+source-wordcount: '623'
+ht-degree: 94%
 ---
 # Dimension de ciblage et dimension de filtrage {#targeting-dimensions}
 
@@ -27,6 +27,12 @@ ht-degree: 100%
 >id="acw_orchestration_build_audience_dimension"
 >title="Sélectionner la dimension de ciblage"
 >abstract="La dimension de ciblage permet de définir la population ciblée par l’opération : destinataires, bénéficiaires d’un contrat, opérateurs ou opératrices, personnes abonnées, etc. Par défaut, pour les e-mails et les SMS, la cible est sélectionnée à partir du tableau intégré Personnes destinataires. Pour les notifications push, la dimension cible par défaut est Applications des personnes abonnées."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser les dimensions de ciblage pour définir la population gérée par les activités de workflow et comment filtrer les dimensions afin d’appliquer des critères à partir des données associées. Vous pouvez ainsi affiner les requêtes sans modifier la population ciblée.
+
+>[!ENDSHADEBOX]
 
 La dimension de ciblage, ou mapping de ciblage, est le type de données qu’une opération gère. Elle définit la population ciblée comme les profils, les bénéficiaires de contrats, les opérateurs et opératrices ou les personnes abonnées. La dimension de filtrage permet d’appliquer des filtres à la population ciblée en référençant des critères associés sans modifier la dimension de ciblage principale.
 

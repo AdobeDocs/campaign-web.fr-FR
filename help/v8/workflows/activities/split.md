@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1076'
-ht-degree: 100%
+source-wordcount: '1111'
+ht-degree: 96%
 ---
 # Partage {#split}
 
@@ -22,6 +22,12 @@ ht-degree: 100%
 >id="acw_orchestration_split"
 >title="Activité Partage"
 >abstract="L’activité **Partage** permet de segmenter les populations entrantes en plusieurs sous-ensembles selon différents critères de sélection, tels que les règles de filtrage ou la taille de la population."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment segmenter les populations de workflows entrantes en sous-ensembles avec des règles de filtrage ou des limites de taille, configurer des transitions de sortie et éventuellement générer un complémentaire pour les enregistrements restants afin que chaque profil soit géré.
+
+>[!ENDSHADEBOX]
 
 L’activité **Partage** est une activité de **ciblage** qui segmente les populations entrantes en plusieurs sous-ensembles selon différents critères de sélection, tels que les règles de filtrage ou la taille de la population.
 

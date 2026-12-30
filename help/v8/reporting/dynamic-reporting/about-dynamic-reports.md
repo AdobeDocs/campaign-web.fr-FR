@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '201'
-ht-degree: 100%
+source-wordcount: '234'
+ht-degree: 85%
 ---
 # Commencer avec les rapports dynamiques {#about-dynamic-reports}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment accéder aux rapports dynamiques des campagnes ou des diffusions et comment utiliser des modèles ou des rapports personnalisés afin d’explorer les performances des campagnes à l’aide des dimensions de profil et des données d’engagement des e-mails.
+
+>[!ENDSHADEBOX]
 
 Les rapports dynamiques fournissent des rapports entièrement personnalisables en temps réel. Ils offrent la possibilité d’accéder aux données de profil, ce qui permet l’analyse démographique par dimensions de profil, comme le genre, la ville et l’âge, en plus des données de campagne par e-mail fonctionnelles comme les ouvertures et les clics. Grâce à l’interface glisser-déposer, vous pouvez explorer les données, déterminer les performances de vos campagnes par e-mail par rapport à vos segments de clients les plus importants et mesurer leur impact sur les destinataires.
 

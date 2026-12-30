@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '251'
-ht-degree: 100%
+source-wordcount: '289'
+ht-degree: 86%
 ---
 # Créer une audience ponctuelle {#one-time}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment interroger des profils de base de données avec le requêteur, confirmer la population résultante comme cible de votre diffusion et éventuellement définir une population témoin afin de cibler une diffusion sans enregistrer d&#39;audience réutilisable.
+
+>[!ENDSHADEBOX]
 
 Cette section explique comment créer une audience lors de la création d’une nouvelle diffusion. Dans ce scénario, les profils inclus dans l’audience de diffusion sont ciblés en interrogeant la base de données à l’aide du concepteur de requête. L’audience obtenue est utilisée une seule fois pour cette diffusion et n’est pas enregistrée dans la liste des audiences.
 

@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '966'
-ht-degree: 100%
+source-wordcount: '1003'
+ht-degree: 96%
 ---
 # Code JavaScript {#javascript-code}
 
@@ -45,6 +45,12 @@ ht-degree: 100%
 >id="acw_orchestration_javascript_processerrors"
 >title="Traiter les erreurs"
 >abstract="Activez l’option **[!UICONTROL Traiter les erreurs]** pour conserver les erreurs qui se produisent pendant l’exécution du script dans une transition de sortie supplémentaire."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment exécuter JavaScript dans un workflow, configurer des activités de code avancées et suivre des exemples qui initialisent des variables basées sur la population ou activent des transitions en fonction de valeurs de variable pour ajouter une logique personnalisée à votre workflow.
+
+>[!ENDSHADEBOX]
 
 L’activité **Code JavaScript** est une activité de **Gestion des données**. Utilisez cette activité pour exécuter un script JavaScript dans le contexte d’un workflow. Vous pouvez ainsi collecter des informations de la base de données ou effectuer d’autres opérations complexes.
 

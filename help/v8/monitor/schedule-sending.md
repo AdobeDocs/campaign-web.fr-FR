@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '534'
-ht-degree: 100%
+source-wordcount: '568'
+ht-degree: 94%
 ---
 # Planifier l’envoi d’une diffusion {#schedule-sending}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment planifier des diffusions autonomes par e-mail, par SMS et par notification push, et comment planifier des diffusions dans un workflow de campagne, de sorte que vos messages soient envoyés à la date et à l’heure que vous choisissez.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez planifier l’envoi d’une diffusion. Les étapes dépendent du fait qu’il s’agisse d’une diffusion autonome (ponctuelle) ou que vous travailliez dans le cadre d’un workflow de campagne.
 
@@ -75,7 +81,7 @@ Vous pouvez créer une diffusion autonome dans une campagne sans utiliser de wor
 
 ## Planifier une diffusion dans un workflow de campagne
 
-Dans le cadre d’un workflow de campagne, la bonne pratique consiste à utiliser l’activité **[!UICONTROL Planificateur]** pour appliquer une date et une heure de lancement du workflow, impliquant l’envoi de la diffusion. [En savoir plus sur le planificateur ](../workflows/activities/scheduler.md)
+Dans le cadre d’un workflow de campagne, la bonne pratique consiste à utiliser l’activité **[!UICONTROL Planificateur]** pour appliquer une date et une heure de lancement du workflow, impliquant l’envoi de la diffusion. [En savoir plus sur le planificateur &#x200B;](../workflows/activities/scheduler.md)
 
 ![Planifier une diffusion dans un workflow de campagne](assets/schedule-workflow.png){zoomable="yes"}
 

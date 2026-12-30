@@ -9,12 +9,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '442'
-ht-degree: 93%
+source-wordcount: '477'
+ht-degree: 86%
 ---
 # Utiliser les formulaires personnalisés {#custom-forms}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer et publier des schémas personnalisés, configurer leur définition d&#39;écran et ajouter des entrées de navigation afin de pouvoir créer, modifier et parcourir des enregistrements dans les schémas personnalisés à partir de l&#39;interface utilisateur web.
+
+>[!ENDSHADEBOX]
 
 Les formulaires personnalisés sont des interfaces de saisie de données qui vous permettent de gérer des enregistrements dans des schémas personnalisés directement à partir de l’interface d’utilisation web. Chaque formulaire personnalisé correspond à un schéma personnalisé spécifique et fournit une vue de liste pour parcourir les enregistrements et une vue détaillée pour créer, modifier et supprimer des enregistrements.
 

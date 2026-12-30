@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '170'
-ht-degree: 77%
+source-wordcount: '209'
+ht-degree: 62%
 ---
 # Coder votre propre contenu d’e-mail {#code-content}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment entrer de l&#39;HTML brute à l&#39;aide de [!UICONTROL Coder le vôtre] dans le Designer d&#39;e-mail, ajouter une personnalisation dans le volet de gauche et prévisualiser le résultat avec des profils de test, afin de pouvoir créer du contenu d&#39;e-mail directement dans le code.
+
+>[!ENDSHADEBOX]
 
 Utilisez le mode **[!UICONTROL Coder le vôtre]** pour importer du code HTML brut et coder le contenu de l’e-mail.
 

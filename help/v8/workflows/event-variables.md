@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '370'
-ht-degree: 100%
+source-wordcount: '403'
+ht-degree: 91%
 ---
 # Variables d’événement de workflow {#event-variables}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser des objets de script de workflow et des variables d’événement, puis les utiliser dans l’éditeur d’expression pour récupérer des données d’activités antérieures, créer des conditions ou calculer des noms de fichier.
+
+>[!ENDSHADEBOX]
 
 Certaines activités de workflow vous permettent de modifier des scripts dans l’éditeur d’expression afin d’effectuer des actions spécifiques, telles que récupérer des données provenant d’activités précédentes, créer des conditions ou calculer les noms de fichiers en fonction de variables d’événement.
 

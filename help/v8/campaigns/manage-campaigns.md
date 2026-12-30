@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1002'
-ht-degree: 100%
+source-wordcount: '1039'
+ht-degree: 96%
 ---
 # Accéder aux campagnes et les gérer {#manage-campaigns}
 
@@ -25,6 +25,12 @@ ht-degree: 100%
 >id="acw_campaign_schedule"
 >title="Planning de la campagne"
 >abstract="Définissez ou modifiez le planning de votre campagne."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment parcourir et filtrer l’inventaire des campagnes, utiliser le tableau de bord des campagnes et supprimer, dupliquer ou réutiliser des campagnes par le biais de modèles, afin que vos campagnes restent organisées et que vous puissiez en configurer de nouvelles plus rapidement.
+
+>[!ENDSHADEBOX]
 
 Pour accéder à vos campagnes et les gérer, cliquez sur le menu **[!UICONTROL Campagnes]** dans le volet de navigation de gauche. Deux onglets sont disponibles :
 

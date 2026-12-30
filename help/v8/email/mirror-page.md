@@ -20,12 +20,18 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '397'
-ht-degree: 100%
+source-wordcount: '440'
+ht-degree: 90%
 ---
 # Page miroir {#mirror-page}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment ajouter une version en ligne de votre e-mail en insérant le bloc de personnalisation intégré Lien vers la page miroir , et comment Adobe Campaign contrôle la génération des pages miroir, afin que les destinataires puissent toujours voir le message en cas de problèmes de rendu.
+
+>[!ENDSHADEBOX]
 
 La page miroir est une version en ligne de votre e-mail. Il est recommandé, pour le marketing par e-mail, d’insérer un lien vers la page miroir. Les utilisateurs et utilisatrices peuvent consulter la page miroir d’un e-mail, par exemple en cas de problèmes de rendu ou d’images endommagées dans leur boîte de réception. Il est également recommandé de fournir une version en ligne pour des raisons d’accessibilité ou pour encourager le partage sur les réseaux sociaux.
 

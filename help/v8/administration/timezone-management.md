@@ -15,12 +15,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '374'
-ht-degree: 100%
+source-wordcount: '411'
+ht-degree: 90%
 ---
 # Gestion des fuseaux horaires {#timezone-management}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment interpréter les fuseaux horaires du navigateur, de l&#39;opérateur, du serveur et du workflow, comparer les horodatages affichés à l&#39;aide d&#39;un exemple et évaluer l&#39;impact de ces différences afin de pouvoir lire correctement les dates et heures sur les interfaces.
+
+>[!ENDSHADEBOX]
 
 L’interface d’utilisation d’Adobe Campaign Web affiche toutes les valeurs de date et d’heure en fonction du **fuseau horaire local du navigateur web de l’utilisateur ou de l’utilisatrice**. Ce comportement peut faire apparaître des différences entre les dates et heures de l’interface d’utilisation web et de la console cliente.
 

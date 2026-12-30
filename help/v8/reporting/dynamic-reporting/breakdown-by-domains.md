@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '236'
-ht-degree: 100%
+source-wordcount: '270'
+ht-degree: 87%
 ---
 # Répartition par domaine{#breakdown-by-domains}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment analyser les performances des e-mails par domaine de destinataire à l&#39;aide des statistiques de diffusion pour les erreurs de diffusion et des statistiques de tracking pour les déclarations d&#39;ouverture, de clics et de spam, pour voir comment chaque domaine de client répond.
+
+>[!ENDSHADEBOX]
 
 Ce rapport contient les données de performance pour chaque domaine représenté dans l&#39;audience pour une diffusion email. S&#39;il s&#39;agit d&#39;un rapport de campagne ou de programme, les données de performance sont disponibles pour des audiences multiples. Ces données vous permettent d&#39;analyser le comportement de chaque domaine par rapport à des événements spécifiques. Par exemple l’affichage de liens, le placement d’URL sur la liste bloquée, etc.
 

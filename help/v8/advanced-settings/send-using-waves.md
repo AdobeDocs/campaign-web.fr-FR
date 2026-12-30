@@ -18,10 +18,10 @@ feature_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: bc86048e548df4c551cde273c6100c6b5450fc5b
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '846'
-ht-degree: 96%
+source-wordcount: '882'
+ht-degree: 92%
 ---
 # Envoyer par vagues {#send-using-waves}
 
@@ -34,6 +34,12 @@ ht-degree: 96%
 >id="acw_deliveries_waves_size"
 >title="Définir la taille de chaque vague"
 >abstract="Vous devez indiquer une taille pour toutes les vagues que vous ajoutez. Saisissez une valeur numérique (nombre de messages pour chaque vague) ou un pourcentage (0 à 100 %)."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment fractionner une diffusion e-mail en lots en planifiant des vagues de même taille ou en suivant un calendrier, afin de pouvoir équilibrer la charge au lieu d’envoyer des volumes importants en même temps.
+
+>[!ENDSHADEBOX]
 
 Pour équilibrer la charge, vous pouvez diviser les diffusions par e-mail en plusieurs lots. Configurez le nombre de lots et leur proportion par rapport à l’ensemble de la diffusion, ainsi que l’intervalle entre deux vagues.
 

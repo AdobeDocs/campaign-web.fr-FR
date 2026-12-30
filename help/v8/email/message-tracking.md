@@ -11,12 +11,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '571'
-ht-degree: 100%
+source-wordcount: '610'
+ht-degree: 93%
 ---
 # Ajouter des liens et tracker les messages {#tracking}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment insérer des liens dans le contenu de votre e-mail à l&#39;aide du Designer d&#39;e-mail, vérifier les URL suivies à partir du volet [!UICONTROL Liens] et ajuster les paramètres de suivi pour les liens individuels, afin de pouvoir surveiller le comportement de vos destinataires.
+
+>[!ENDSHADEBOX]
 
 Utilisez le Concepteur d’e-mail pour ajouter des liens à votre contenu et tracker les messages envoyés afin de surveiller le comportement de vos destinataires.
 

@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '805'
-ht-degree: 100%
+source-wordcount: '842'
+ht-degree: 95%
 ---
 # Ajouter des offres à vos messages {#offers-content}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer les offres à proposer et les insérer dans votre diffusion afin de pouvoir présenter des offres pertinentes aux destinataires directement à partir de l’interface utilisateur web de Campaign sans passer à la console cliente.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez ajouter des offres à vos diffusions directement depuis l’interface d’utilisation de Campaign Web. Ces offres sont disponibles à partir du menu **Offres** à gauche qui vous permet d’accéder à la liste des offres.
 

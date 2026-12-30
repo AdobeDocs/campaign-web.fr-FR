@@ -37,12 +37,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '986'
-ht-degree: 100%
+source-wordcount: '1019'
+ht-degree: 96%
 ---
 # Création dʼune diffusion {#create-delivery}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer des diffusions autonomes ou de workflow, les personnaliser, les prévisualiser et les tester, planifier l’envoi et suivre les logs de tracking, afin que vous puissiez envoyer votre premier message en toute confiance.
+
+>[!ENDSHADEBOX]
 
 <!-- /NEO-92684 / DOCAC-13767-->
 

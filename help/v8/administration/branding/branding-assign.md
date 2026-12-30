@@ -19,12 +19,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '667'
-ht-degree: 100%
+source-wordcount: '701'
+ht-degree: 95%
 ---
 # Attribuer votre marque {#branding-assign}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment lier une marque à un modèle de diffusion, affecter une marque à une diffusion individuelle et vérifier l’identité graphique des messages transactionnels afin que vos messages utilisent les données de marque configurées.
+
+>[!ENDSHADEBOX]
 
 ## Associer une marque à un modèle {#linking-a-brand-to-a-template}
 

@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '278'
-ht-degree: 100%
+source-wordcount: '308'
+ht-degree: 90%
 ---
 # Créer une diffusion par SMS {#design-sms}
 
@@ -30,6 +30,12 @@ ht-degree: 100%
 >id="acw_deliveries_sms_msg"
 >title="Contenu du message SMS"
 >abstract="Définissez le contenu de votre SMS. Pour composer votre message, cliquez sur le champ **Message** et saisissez le contenu du message. Utilisez l’éditeur d’expression pour ajouter des données personnalisées et du contenu dynamique. Vous pouvez également personnaliser le nom de l’expéditeur ou de l’expéditrice. Par défaut, le suivi est activé pour toutes les diffusions SMS, ce qui vous permet de mesurer le nombre de fois où les personnes destinataires cliquent sur les liens."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment personnaliser le nom de l’expéditeur, écrire du contenu de message personnalisé et passer en revue les paramètres de suivi, afin de simuler le SMS et de l’enregistrer prêt pour l’envoi.
+
+>[!ENDSHADEBOX]
 
 Pour concevoir le contenu d’une diffusion SMS, procédez comme suit :
 

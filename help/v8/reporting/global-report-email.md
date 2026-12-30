@@ -21,12 +21,18 @@ topic_v2:
     internal-label: Security
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1689'
-ht-degree: 100%
+source-wordcount: '1723'
+ht-degree: 98%
 ---
 # Rapports globaux du canal e-mail {#global-report-direct}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment analyser les résumés de diffusion par e-mail au niveau du canal, passer en revue le débit de diffusion et enquêter sur les échecs de diffusion par type d&#39;erreur et par domaine, afin que vous puissiez évaluer les résultats sur les campagnes et les diffusions.
+
+>[!ENDSHADEBOX]
 
 Les rapports globaux offrent aux utilisateurs et aux utilisatrices une vue d’ensemble complète des mesures de trafic et d’engagement au niveau d’un canal.
 

@@ -9,10 +9,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '723'
-ht-degree: 100%
+source-wordcount: '759'
+ht-degree: 95%
 ---
 # Validation {#approval}
 
@@ -20,6 +20,12 @@ ht-degree: 100%
 >id="acw_orchestration_approval"
 >title="Activité de validation"
 >abstract="Une activité **Validation** requiert la participation d’un opérateur ou d’une opératrice. Attribuez la tâche à un groupe, à un opérateur individuel ou à une opératrice individuelle, personnalisez le titre et le message de la notification, puis définissez les réponses possibles comme branches de sortie."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment suivre le processus d’approbation, affecter un opérateur ou un groupe et personnaliser le message de notification, puis définir des branches de réponses et une expiration facultative afin que votre workflow puisse réagir à chaque réponse.
+
+>[!ENDSHADEBOX]
 
 L’activité de workflow **Validation** vous permet d’attribuer une tâche à un groupe, à un opérateur individuel ou à une opératrice individuelle, de personnaliser le titre et le message de l’e-mail de notification, puis de définir les réponses possibles (par exemple, Oui/Non) comme branches de sortie.
 

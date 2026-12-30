@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1130'
-ht-degree: 100%
+source-wordcount: '1164'
+ht-degree: 97%
 ---
 # Tableaux de bord des alertes de diffusion {#delivery-alerting-dashboards}
 
@@ -22,6 +22,12 @@ ht-degree: 100%
 >id="acw_delivery_alerting_dashboards"
 >title="Tableaux de bord des alertes de diffusion"
 >abstract="Les alertes de diffusion sont un système de gestion des alertes qui permet à des groupes d’utilisateurs et d’utilisatrices de recevoir automatiquement des notifications par e-mail contenant des informations sur l’exécution de leurs diffusions. Les tableaux de bord des alertes de diffusion permettent de spécifier qui recevra des alertes par e-mail, de choisir et de configurer les critères des alertes à utiliser pour envoyer ces alertes et d’accéder à l’historique de toutes les notifications envoyées."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer un tableau de bord des alertes de diffusion et gérer les tableaux de bord existants afin de choisir qui reçoit les alertes par e-mail, configurer les critères d’alerte et accéder à l’historique des notifications envoyées.
+
+>[!ENDSHADEBOX]
 
 Les tableaux de bord des alertes de diffusion permettent de spécifier qui recevra des alertes par e-mail, de choisir et de configurer les critères des alertes à utiliser pour envoyer ces alertes et d’accéder à l’historique de toutes les notifications envoyées. Ils sont accessibles à partir du menu **Alertes de diffusion** dans le volet de navigation de gauche, sous l’onglet **Tableaux de bord**.
 
@@ -74,7 +80,7 @@ Pour créer un tableau de bord de diffusion, procédez comme suit :
    +++Paramètres de critères disponibles
 
    * **Taille minimale de la cible de la diffusion** : si vous saisissez par exemple la valeur 100 dans ce champ, une notification est envoyée uniquement pour les diffusions dont la cible est supérieure ou égale à 100 destinataires. Ce paramètre s&#39;applique à tous les critères.
-   * **Période de  avant et après la date de contact (en heures)** : nombre d&#39;heures avant et après l&#39;heure actuelle. Seules les diffusions dont la date de contact est comprise dans cette plage sont prises en compte. Ce paramètre s&#39;applique à tous les critères. Par défaut, la valeur de ce champ est définie sur 24 heures.
+   * **Période de surveillance avant et après la date de contact (en heures)** : nombre d&#39;heures avant et après l&#39;heure actuelle. Seules les diffusions dont la date de contact est comprise dans cette plage sont prises en compte. Ce paramètre s&#39;applique à tous les critères. Par défaut, la valeur de ce champ est définie sur 24 heures.
    * **Taux maximal de rebonds temporaires** : une notification est envoyée pour toutes les diffusions dont le taux de rebonds temporaires est supérieur à la valeur spécifiée. Par défaut, la valeur de ce champ est définie sur 0,05 (5 %).
    * **Taux maximal de rebonds définitifs** : une notification est envoyée pour toutes les diffusions dont le taux de rebonds définitifs est supérieur à la valeur spécifiée. Par défaut, la valeur de ce champ est définie sur 0,05 (5 %).
    * **Durée minimale pour une diffusion ayant le statut Démarrage en attente (en minutes)** : une notification est envoyée pour toutes les diffusions ayant le statut Démarrage en attente pendant une durée supérieure à celle spécifiée dans ce champ. Le statut Démarrage en attente signifie que les messages n’ont pas encore été pris en compte par le système.

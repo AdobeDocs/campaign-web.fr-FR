@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '424'
-ht-degree: 100%
+source-wordcount: '460'
+ht-degree: 92%
 ---
 # Interface de reporting{#reporting-interface}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser les onglets pour les panneaux, les visualisations et les composants, puis comment appliquer des contrôles de barre d’outils pour gérer les rapports, annuler les modifications et insérer des tableaux ou des graphiques, afin que vous puissiez naviguer dans votre espace de travail en toute confiance.
+
+>[!ENDSHADEBOX]
 
 La barre d’outils supérieure vous permet de modifier, d’enregistrer ou d’imprimer votre rapport, par exemple.
 

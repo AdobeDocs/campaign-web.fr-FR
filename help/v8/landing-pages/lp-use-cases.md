@@ -30,10 +30,10 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1445'
-ht-degree: 100%
+source-wordcount: '1481'
+ht-degree: 97%
 ---
 # Comment utiliser une page de destination {#lp-use-cases}
 
@@ -47,6 +47,12 @@ ht-degree: 100%
 >title="Copier l’URL avec précaution"
 >abstract="Lors de la création d’une page de destination, quatre modèles prêts à l’emploi permettent de mettre en œuvre différents cas pratiques : ajouter ou mettre à jour un profil dans la base de données Campaign, abonner des clientes et clients à un service, les désabonner d’un service ou exclure des utilisateurs et utilisatrices."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/landing-pages/create-lp.html?lang=fr#create-landing-page" text="Créer une landing page"
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser des modèles de landing page dans l&#39;interface [!DNL Adobe Campaign Web] pour acquérir ou mettre à jour des profils, inviter des clients à s&#39;abonner à des services et gérer le désabonnement, en suivant les mêmes étapes principales pour chaque cas d&#39;utilisation.
+
+>[!ENDSHADEBOX]
 
 Pour utiliser correctement votre page de destination, référencez-la en tant que lien dans un message à l’aide de l’option dédiée. Vous ne pouvez pas copier-coller le lien affiché dans le tableau de bord des diffusions publiées directement dans vos diffusions ou dans une page web. Utilisez plutôt la fonctionnalité **Simuler le contenu** pour le tester.
 

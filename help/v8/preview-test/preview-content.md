@@ -14,12 +14,18 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '363'
-ht-degree: 100%
+source-wordcount: '401'
+ht-degree: 90%
 ---
 # Prévisualiser le contenu du message {#preview-content}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment sélectionner des profils, des profils de test ou des abonnés aux notifications push dans [!UICONTROL Simuler du contenu], consulter des aperçus de diffusion personnalisés et ajuster l’affichage des e-mails sur le bureau ou sur les appareils mobiles, afin de pouvoir vérifier votre contenu avant de l’envoyer.
+
+>[!ENDSHADEBOX]
 
 La fonctionnalité de simulation de contenu de [!DNL Campaign] permet de prévisualiser le contenu du message avant son envoi. Cette fonctionnalité vous permet de contrôler la personnalisation et de vérifier l’affichage du message pour vos destinataires.
 

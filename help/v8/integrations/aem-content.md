@@ -19,18 +19,24 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '615'
-ht-degree: 100%
+source-wordcount: '649'
+ht-degree: 94%
 ---
 # Gérer les modèles avec [!DNL Adobe Experience Manager as a Cloud Service]{#aem-assets}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser l’intégration web d’Adobe Campaign avec [!DNL Adobe Experience Manager as a Cloud Service], créer un modèle et l’importer dans une diffusion e-mail, afin de gérer le contenu des e-mails directement dans Adobe Experience Manager.
+
+>[!ENDSHADEBOX]
 
 ## Commencer avec [!DNL Adobe Experience Manager as a Cloud Service]{#create-aem}
 
 L’intégration de l’interface Adobe Campaign Web à Adobe Experience Manager offre une gestion rationalisée du contenu et des formulaires de diffusion des e-mails directement au sein de la plateforme Adobe Experience Manager.
 
-![](assets/do-not-localize/book.png)[En savoir plus sur Adobe Experience Manager as a Cloud Service](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/authoring/getting-started/quick-start.html?lang=fr)
+![](assets/do-not-localize/book.png) [En savoir plus sur Adobe Experience Manager as a Cloud Service](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/authoring/getting-started/quick-start.html?lang=fr)
 
 ## Créer un modèle dans [!DNL Adobe Experience Manager as a Cloud Service]{#create-aem-template}
 

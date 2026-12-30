@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: e6ff21d3-dec6-4298-8590-7c749fffaf78
     internal-label: Content and assets
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '542'
-ht-degree: 100%
+source-wordcount: '577'
+ht-degree: 93%
 ---
 # Créer et gérer vos marques {#brands}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer les profils de produit requis pour accéder aux marques dans [!DNL Adobe Campaign Web], comment créer des directives manuellement ou à partir d&#39;un document et comment désigner une marque par défaut par rapport à laquelle votre contenu est automatiquement évalué.
+
+>[!ENDSHADEBOX]
 
 Les directives de marque sont un ensemble complet de règles et de normes qui définissent l’identité visuelle et verbale d’une marque. Elles servent de référence pour homogénéiser la représentation de la marque sur tous les canaux de marketing et de communication.
 

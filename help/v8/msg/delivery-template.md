@@ -36,10 +36,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1109'
-ht-degree: 100%
+source-wordcount: '1144'
+ht-degree: 96%
 ---
 # Utiliser des modèles de diffusion {#work-with-delivery-templates}
 
@@ -47,6 +47,12 @@ ht-degree: 100%
 >id="acw_delivery_template_for_campaign"
 >title="Modèles de diffusion"
 >abstract="Pour améliorer et accélérer le processus de conception, créez des modèles de diffusion pour réutiliser le contenu et les paramètres personnalisés dans vos campagnes. Cette fonctionnalité normalise l’aspect créatif, permettant une exécution et un lancement plus rapides des campagnes."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** découvrez comment accéder aux modèles de diffusion et les gérer, les créer en dupliquant un modèle, convertir une diffusion ou en redémarrant, puis les tester afin de réutiliser le contenu et les paramètres dans les campagnes.
+
+>[!ENDSHADEBOX]
 
 Pour améliorer et accélérer le processus de conception, créez des modèles de diffusion pour réutiliser le contenu et les paramètres personnalisés dans vos campagnes. Cette fonctionnalité normalise l’aspect créatif, permettant une exécution et un lancement plus rapides des campagnes.
 

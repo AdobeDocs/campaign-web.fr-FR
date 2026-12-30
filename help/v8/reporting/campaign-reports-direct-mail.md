@@ -19,12 +19,18 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '576'
-ht-degree: 100%
+source-wordcount: '609'
+ht-degree: 94%
 ---
 # Rapports de campagne des canaux de diffusion externe {#campaign-reports-direct-mail}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment analyser les performances des campagnes de publipostage direct par le biais des mesures de présentation des diffusions, des statistiques d’audience initiales et des résultats d’exécution, et réutiliser le même rapport pour le centre d’appels et les canaux externes personnalisés.
+
+>[!ENDSHADEBOX]
 
 Chaque rapport de campagne est divisé en différents widgets qui détaillent le succès et les erreurs de votre campagne. Pour les canaux de diffusion externe, les mesures et les rapports sont détaillés ci-dessous. Découvrez comment accéder aux rapports de campagne sur [cette page](campaign-reports.md).
 

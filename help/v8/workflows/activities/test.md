@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '382'
-ht-degree: 100%
+source-wordcount: '416'
+ht-degree: 91%
 ---
 # Test {#test}
 
@@ -30,6 +30,12 @@ ht-degree: 100%
 >id="acw_orchestration_test_conditions"
 >title="Conditions"
 >abstract="L’activité **Test** peut avoir plusieurs transitions sortantes. Lors de l’exécution du workflow, chaque condition est testée de manière séquentielle jusqu’à ce que l’une d’elles soit remplie. Si aucune des conditions n’est remplie, le workflow se poursuit sur la voie de la **[!UICONTROL condition par défaut]**. Si aucune condition par défaut n’est activée, le workflow s’arrête à ce stade."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer des transitions de workflow conditionnelles avec l’activité Test, définir des expressions à l’aide de variables ou de fonctions d’événement et suivre un exemple d’embranchement en fonction du nombre de profils ciblés.
+
+>[!ENDSHADEBOX]
 
 L’activité **Test** est une activité de **contrôle de flux**. Il permet d’activer des transitions en fonction de conditions spécifiées.
 

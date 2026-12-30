@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '290'
-ht-degree: 100%
+source-wordcount: '324'
+ht-degree: 89%
 ---
 # Synthèse des rebonds{#bounce-summary}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment trouver les cinq diffusions les plus mises en quarantaine, interpréter les raisons des bounces et analyser les problèmes de diffusion par domaine de destinataire, afin que vous puissiez enquêter sur les erreurs de diffusion dans vos campagnes envoyées.
+
+>[!ENDSHADEBOX]
 
 Ce rapport présente l’ensemble des erreurs relatives aux rebonds définitifs et temporaires survenues lors des diffusions ainsi que le traitement automatique des rebonds.
 

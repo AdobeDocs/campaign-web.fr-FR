@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7bbc2d4c383886788afc1ef83cdd27e7ec4b24ae
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1255'
-ht-degree: 96%
+source-wordcount: '1294'
+ht-degree: 93%
 ---
 # Générer des images {#generative-image}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer la génération d’images par l’IA pour les e-mails et les landing pages dans Adobe Campaign Web, examiner les variations et l’alignement des marques et générer des images pour les notifications push afin de produire des visuels sur la marque qui résonnent avec votre audience.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >

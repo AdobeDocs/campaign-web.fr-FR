@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '646'
-ht-degree: 100%
+source-wordcount: '679'
+ht-degree: 95%
 ---
 # Gérer les énumérations {#enumerations}
 
@@ -37,6 +37,12 @@ ht-degree: 100%
 >id="acw_enumerations_values"
 >title="Liste de valeurs d’énumération"
 >abstract="Pour ajouter une valeur à l’énumération, cliquez sur le bouton **[!UICONTROL Ajouter une valeur]**, puis configurez-la selon vos besoins."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser des énumérations pour normaliser les valeurs de champ dans Adobe Campaign, créer une énumération du type approprié et ajouter des valeurs prédéfinies pour faciliter la saisie de données et les requêtes.
+
+>[!ENDSHADEBOX]
 
 ## En quoi consiste une énumération ? {#about}
 

@@ -7,12 +7,18 @@ TQID: https://experienceleague.adobe.com/s8cjbxjs-71srb0hufQBlBgqJhUxBHFSHhBsxID
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
-source-git-commit: 73553f19c6e88256f0e9f38479bdfc292a3221f8
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '3041'
-ht-degree: 91%
+source-wordcount: '3080'
+ht-degree: 90%
 ---
 # Créer votre première requête {#build-query}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment inspecter les distributions de valeurs de champ dans le modéliseur de requêtes, ajouter des composants de filtrage à l’aide de conditions personnalisées, d’audiences ou de filtres prédéfinis et réorganiser les composants sur la zone de travail afin d’affiner votre requête et de la valider.
+
+>[!ENDSHADEBOX]
 
 Pour commencer à créer une requête, accédez au concepteur de requête à partir de l’emplacement de votre choix, en fonction de l’action que vous souhaitez effectuer. Le concepteur de requête s’ouvre et affiche une zone de travail vierge. Cliquez sur le bouton **+** pour configurer le premier nœud de votre requête.
 
@@ -185,9 +191,9 @@ Voici un exemple de requête dans laquelle un lien de table a été directement 
 
 #### Lien 1-N
 
-Pour un lien **1-N** vous pouvez définir des conditions de deux manières :
+Pour un lien **1-N**, vous pouvez définir des conditions de deux manières :
 
-* **Sélectionnez la collection elle-même** par exemple **Achats**. Cela crée une condition **[!UICONTROL existe telle que]** dans laquelle vous pouvez ajouter des sous-conditions.
+* **Select de la collection elle-même**, par exemple **Achats**. Cela crée une condition **[!UICONTROL existante telle que]** dans laquelle vous pouvez ajouter des sous-conditions.
 
   +++Exemple d&#39;édition d&#39;une requête
 
@@ -205,17 +211,17 @@ Pour un lien **1-N** vous pouvez définir des conditions de deux manières :
 
   +++
 
-* **Sélectionnez un attribut de la collection** tel que **Prix** sous **Achats**. Trois options vous sont proposées pour définir la condition.
+* **Select un attribut de la collection**, tel que **Prix** sous **Achats**. Trois options vous sont proposées pour définir la condition.
 
-  ![Capture d’écran affichant les options de condition de collection](assets/rule-builder-collection.png){zoomable="yes"}{width="85%" align="center"}
+  ![Capture d&#39;écran montrant les options de condition de collection](assets/rule-builder-collection.png){zoomable="yes"}{width="85%" align="center"}
 
-  * **[!UICONTROL Par défaut]** : l’option recommandée pour la plupart des cas d’utilisation. Cela crée automatiquement une condition **[!UICONTROL existe telle que]** pour la collection. Cela équivaut à sélectionner la collection directement avec la méthode décrite ci-dessus et produit le même résultat. Par exemple, la sélection de l’attribut **Price** dans **Achats** crée une condition **Les achats existent, telle que**. Vous pouvez ensuite définir l’opérateur et la valeur, par exemple **égal à** `0`.
+  * **[!UICONTROL Valeur par défaut]** : option recommandée pour la plupart des cas d’utilisation. Cela crée automatiquement une condition **[!UICONTROL exists telle que]** pour la collection. Cela équivaut à sélectionner la collection directement avec la méthode décrite ci-dessus et produit le même résultat. Par exemple, la sélection de l’attribut **Price** dans **Achats** crée une condition **Achats existants telle que**. Vous pouvez ensuite définir l’opérateur et la valeur, par exemple **égal à** `0`.
 
-  * **[!UICONTROL Aggregate]** : applique une fonction d&#39;agrégat à l&#39;attribut de collection sélectionné. Par exemple, sélectionnez **Compte** pour créer une condition telle que **Compte(Prix) égal à 0**. Vous pouvez utiliser la condition supplémentaire pour affiner les enregistrements inclus dans l&#39;agrégation.
+  * **[!UICONTROL Agrégat]** : applique une fonction d&#39;agrégat à l&#39;attribut de collection sélectionné. Par exemple, sélectionnez **Count** pour créer une condition telle que **Count(Price) égal à 0**. Vous pouvez utiliser la condition supplémentaire pour affiner les enregistrements inclus dans l&#39;agrégation.
 
-  * **[!UICONTROL Avancé]** : utilise une jointure directe sur l&#39;élément de collection. L’attribut sélectionné est évalué directement, par exemple **Prix (achats/@price)**. Utilisez cette option pour une seule condition sur l&#39;élément de collection.
+  * **[!UICONTROL Avancé]** : utilise une jointure directe à l&#39;élément de collection. L’attribut sélectionné est évalué directement, par exemple **Prix (achats/@price)**. Utilisez cette option pour une seule condition sur l&#39;élément de collection.
 
-  L’option **[!UICONTROL Par défaut]** est sélectionnée par défaut. Utilisez **[!UICONTROL Agrégé]** lorsque vous devez compter ou agréger des enregistrements de collection, ou **[!UICONTROL Avancé]** lorsque vous avez besoin d’une jointure directe à un attribut de collection.
+  L&#39;option **[!UICONTROL Par défaut]** est sélectionnée par défaut. Utilisez **[!UICONTROL Agrégat]** lorsque vous devez compter ou agréger des enregistrements de collection, ou **[!UICONTROL Avancé]** lorsque vous avez besoin d&#39;une jointure directe à un attribut de collection.
 
 ### Sélectionner une audience {#audiences}
 

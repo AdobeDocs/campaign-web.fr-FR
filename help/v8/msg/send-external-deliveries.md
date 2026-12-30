@@ -14,12 +14,18 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '466'
-ht-degree: 100%
+source-wordcount: '502'
+ht-degree: 92%
 ---
 # Envoyer des diffusions externes {#gs-direct-mail}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer un compte externe [!UICONTROL Routage] dédié, puis créer et envoyer une diffusion externe afin qu’un fournisseur puisse diffuser en masse des e-mails personnalisés, des SMS ou des messages push à partir d’un fichier d’extraction.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign vous permet de gérer des diffusions créées en dehors de Campaign afin de diffuser en masse des e-mails personnalisés, des SMS ou des notifications push (iOS et Android) via un système externe.
 

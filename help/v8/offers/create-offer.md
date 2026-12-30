@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1057'
-ht-degree: 100%
+source-wordcount: '1094'
+ht-degree: 96%
 ---
 # Créer et publier une offre {#create-offer}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment accéder au catalogue d&#39;offres, créer une offre avec son éligibilité et son contenu, la prévisualiser, la valider et la déployer, puis l&#39;utiliser dans une diffusion afin de présenter des propositions pertinentes aux destinataires.
+
+>[!ENDSHADEBOX]
 
 Une **offre** est une proposition individuelle avec sa propre période d’éligibilité, son filtre cible, son poids et son contenu. Les offres sont organisées dans le catalogue d’offres au travers de **catégories** et sont présentées aux destinataires par le biais d’un **emplacement**.
 

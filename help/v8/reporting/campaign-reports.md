@@ -17,12 +17,18 @@ feature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 01252df5ef63ee2453f94f658da4ddcd42779259
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '377'
-ht-degree: 100%
+source-wordcount: '410'
+ht-degree: 91%
 ---
 # Prise en main des rapports de campagne {#campaign-reports}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment ouvrir les tableaux de bord des campagnes à partir de [!UICONTROL Campagnes] et explorer les données de rapports par canal, puis filtrer les résultats selon les diffusions, les périodes, les dossiers ou les règles de requête sélectionnés pour cibler votre analyse.
+
+>[!ENDSHADEBOX]
 
 Les **rapports de campagne** fournissent une vue d’ensemble de votre **campagne**, avec toutes les informations pertinentes concernant les diffusions incluses. Ces rapports proposent une analyse détaillée des performances de chaque diffusion, pour chaque canal : taux de succès, engagement de l’audience et autres mesures clés. Ils vous aident à évaluer l’efficacité globale et l’impact de votre campagne.
 

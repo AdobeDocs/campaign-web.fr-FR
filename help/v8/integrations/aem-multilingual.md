@@ -26,12 +26,18 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '527'
-ht-degree: 100%
+source-wordcount: '564'
+ht-degree: 93%
 ---
 # Créer des e-mails multilingues avec Adobe Experience Manager {#aem-multilingual}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** découvrez comment remplir les conditions préalables pour les copies de langue Adobe Experience Manager, activer la diffusion multilingue, créer des variantes de contenu dans Campaign Web et gérer les langues par défaut, afin que vous puissiez envoyer des e-mails avec du contenu dans différentes langues.
+
+>[!ENDSHADEBOX]
 
 L’intégration d’Adobe Experience Manager vous permet de créer des diffusions par e-mail multilingues à l’aide de copies linguistiques Adobe Experience Manager. Vous pouvez ainsi gérer des variantes de contenu dans différentes langues et diffuser des e-mails personnalisés en fonction des préférences linguistiques des destinataires.
 

@@ -7,10 +7,10 @@ TQID: https://experienceleague.adobe.com/6CerJ1hOBDDc3gAN-AQFuxkiBpbcxH-2YLPAXaB
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
-source-git-commit: 1c4cdd5164d0cf572e9b88881bbe240b06308866
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '528'
-ht-degree: 92%
+source-wordcount: '566'
+ht-degree: 85%
 ---
 # Créer une audience {#build-audience}
 
@@ -18,6 +18,12 @@ ht-degree: 92%
 >id="acw_orchestration_build_audience"
 >title="Activité Créer une audience"
 >abstract="L’activité **Créer une audience** permet de définir l’audience qui va entrer dans le workflow. Lors de l’envoi de messages dans le cadre d’un workflow, l’audience du message n’est pas définie dans l’activité de canal, mais dans l’activité **Créer une audience**."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment définir la population qui entre dans votre workflow avec Créer une audience, choisir une audience existante ou une sélection basée sur une requête et passer en revue les exemples qui combinent des audiences avec des diffusions de canal pour atteindre les profils appropriés.
+
+>[!ENDSHADEBOX]
 
 L’activité **Créer une audience** est une activité de **ciblage**. Cette activité permet de définir l’audience qui va entrer dans le workflow. Lors de l’envoi de messages dans le cadre d’un workflow, l’audience du message n’est pas définie dans l’activité de canal, mais dans l’activité **Créer une audience**.
 

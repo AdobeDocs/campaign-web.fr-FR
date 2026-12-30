@@ -13,12 +13,18 @@ product_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '94'
-ht-degree: 100%
+source-wordcount: '130'
+ht-degree: 72%
 ---
 # Compte externe Hadoop {#external-hadoop}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer un compte externe Hadoop en spécifiant l’URL de votre serveur de stockage Hadoop et le nom du compte, afin de connecter votre instance Campaign à une base de données Hadoop externe.
+
+>[!ENDSHADEBOX]
 
 Le compte externe Hadoop vous permet de connecter votre instance Campaign à votre base de données externe Hadoop. Pour en savoir plus sur Hadoop, consultez la [documentation de la console Campaign V7](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/installing-campaign-classic/accessing-external-database/configure-fda/config-databases/configure-fda-hadoop){target=_blank}.
 

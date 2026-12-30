@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '382'
-ht-degree: 100%
+source-wordcount: '416'
+ht-degree: 91%
 ---
 # Sélectionner une audience existante {#add-audience}
 
@@ -25,6 +25,12 @@ ht-degree: 100%
 >id="acw_deliveries_email_audience_select"
 >title="Sélectionner une audience existante"
 >abstract="Parcourez la liste pour sélectionner une audience existante. Utilisez l&#39;icône Afficher les filtres pour filtrer la liste ou sélectionnez un dossier spécifique."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment choisir une audience existante pour une diffusion, affiner la liste avec une sélection de dossiers et des filtres et passer en revue la population cible afin de pouvoir définir qui reçoit votre message.
+
+>[!ENDSHADEBOX]
 
 Cette section explique comment sélectionner une audience existante lors de la définition de la population cible d’une diffusion. Lors de la définition de la cible principale d’une diffusion, vous pouvez également :
 * [Créer une audience unique](one-time-audience.md) à l’aide du concepteur de requête.

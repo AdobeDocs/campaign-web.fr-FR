@@ -10,12 +10,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '205'
-ht-degree: 100%
+source-wordcount: '240'
+ht-degree: 85%
 ---
 # Créer et gérer un dossier
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer un dossier dans l’arborescence de navigation d’Adobe Campaign, passer en revue le type de dossier hérité de son parent et sélectionner un autre type afin de conserver l’organisation de votre contenu.
+
+>[!ENDSHADEBOX]
 
 Dans Adobe Campaign, vous pouvez créer des dossiers pour gérer votre arborescence de navigation. Dans **[!UICONTROL Explorateur]**, accédez au dossier dans lequel vous souhaitez créer votre dossier.
 

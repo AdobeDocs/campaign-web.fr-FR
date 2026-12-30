@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '228'
-ht-degree: 100%
+source-wordcount: '265'
+ht-degree: 86%
 ---
 # Synthèse des diffusions{#delivery-summary}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment analyser les résultats de l’envoi des e-mails dans les statistiques de diffusion, suivre l’engagement des destinataires par le biais de l’ouverture et des clics et comparer l’état de diffusion sur les domaines des destinataires à l’aide de la répartition de domaine pour évaluer le succès de vos diffusions.
+
+>[!ENDSHADEBOX]
 
 Le rapport **[!UICONTROL Synthèse des diffusions]** présente l&#39;ensemble des informations principales relatives à un email, ou à plusieurs emails.
 

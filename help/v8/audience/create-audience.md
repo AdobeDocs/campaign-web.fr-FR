@@ -14,10 +14,10 @@ product_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1018'
-ht-degree: 100%
+source-wordcount: '1053'
+ht-degree: 96%
 ---
 # Création d’audiences {#create-audiences}
 
@@ -25,6 +25,12 @@ ht-degree: 100%
 >id="acw_audiences_list"
 >title="Audiences"
 >abstract="Depuis cet écran, vous pouvez accéder à la liste de toutes les audiences qui peuvent être ciblées dans des workflows ou des diffusions autonomes. Cliquez sur **Créer** pour créer une audience dans une zone de travail visuelle.<br/><br/>En plus de commencer de zéro pour créer une audience simple, vous pouvez également tirer parti des activités de workflow pour affiner votre audience. Vous pouvez par exemple combiner plusieurs audiences en une seule, enrichir votre audience avec des attributs externes ou la diviser en plusieurs audiences en fonction des règles de votre choix."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer des audiences dans la zone de travail visuelle, vérifier les autorisations pour les groupes d’opérateurs personnalisés et créer votre première audience avec des activités de workflow, afin de cibler les profils dans les workflows ou les diffusions.
+
+>[!ENDSHADEBOX]
 
 <!--
 [!CONTEXTUALHELP]

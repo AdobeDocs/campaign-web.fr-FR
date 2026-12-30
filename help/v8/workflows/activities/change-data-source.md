@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '395'
-ht-degree: 100%
+source-wordcount: '431'
+ht-degree: 91%
 ---
 # Modifier la source de données {#change-data-source}
 
@@ -22,6 +22,12 @@ ht-degree: 100%
 >id="acw_orchestration_change_data_source"
 >title="Modifier la source de données"
 >abstract="L’activité **Modifier la source de données** vous permet de sélectionner une autre source de données pour la table de travail de votre workflow."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser Modifier la source de données pour traiter la table de travail du workflow dans une autre base de données, configurer l’activité et suivre un exemple ciblant les clients VIP afin de gérer les données de vos bases de données.
+
+>[!ENDSHADEBOX]
 
 L’activité **Modifier la source de données** est une activité de **ciblage**. Cette activité permet de modifier la source de données utilisée par la table de travail de votre workflow. Vous bénéficiez ainsi d’une plus grande flexibilité grâce à la gestion des données dans vos différentes bases de données et à l’amélioration des performances.
 

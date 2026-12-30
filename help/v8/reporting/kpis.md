@@ -13,10 +13,10 @@ product_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1204'
-ht-degree: 100%
+source-wordcount: '1238'
+ht-degree: 97%
 ---
 # Indicateurs clés de performance {#kpis}
 
@@ -24,6 +24,12 @@ ht-degree: 100%
 >id="acw_homepage_kpi"
 >title="Indicateurs clés de performance"
 >abstract="La section **Indicateurs clés de performance** vous permet de vérifier l’efficacité de votre plateforme à travers des KPI communs."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser les indicateurs de la page d’accueil pour comprendre les messages diffusés, les ouvertures d’e-mail et les taux de clics, et ajuster la période de création de rapports ou le canal pour examiner les performances de votre plateforme.
+
+>[!ENDSHADEBOX]
 
 <!-- à enlever? -->
 

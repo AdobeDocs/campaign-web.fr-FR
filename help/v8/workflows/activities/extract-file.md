@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '951'
-ht-degree: 100%
+source-wordcount: '987'
+ht-degree: 96%
 ---
 # Extraction de fichier {#extract-file}
 
@@ -27,6 +27,12 @@ ht-degree: 100%
 >id="acw_orchestration_extractfile"
 >title="Extraction de fichier"
 >abstract="L’activité **Extraction de fichier** permet d’exporter des données présentes dans Adobe Campaign sous la forme d’un fichier externe. Les données peuvent ensuite être exportées vers un emplacement de serveur tel que SFTP, l’espace de stockage dans le cloud ou votre serveur de campagne à l’aide d’une activité Transfert de fichier."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment définir les données et les propriétés d’un fichier extrait, configurer son format de sortie et ajouter une étape de traitement facultative telle que la compression ou le chiffrement, afin de pouvoir exporter les profils ciblés.
+
+>[!ENDSHADEBOX]
 
 L’activité **Extraction de fichier** est une activité de **Gestion des données**. Utilisez cette activité pour exporter des données présentes dans Adobe Campaign sous la forme d’un fichier externe. Les données peuvent ensuite être exportées vers un emplacement de serveur tel que SFTP, l’espace de stockage dans le cloud ou votre serveur de campagne à l’aide d’une activité Transfert de fichier.
 

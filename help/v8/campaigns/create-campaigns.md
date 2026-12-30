@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '455'
-ht-degree: 100%
+source-wordcount: '489'
+ht-degree: 93%
 ---
 # Créer votre première campagne {#create-first-campaigns}
 
@@ -30,6 +30,12 @@ ht-degree: 100%
 >id="acw_campaign_properties"
 >title="Propriétés de la campagne"
 >abstract="Dans cet écran, vous pouvez vérifier et mettre à jour les paramètres de votre campagne : son libellé, son nom interne, son dossier et sa description. Vous pouvez également afficher la personne à laquelle elle est affectée."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer une campagne, la surveiller et la suivre, définir son planning et combiner des canaux dans une campagne cross-canal, afin de pouvoir exécuter des communications coordonnées à partir d’un seul emplacement.
+
+>[!ENDSHADEBOX]
 
 Pour créer une campagne, définissez ses paramètres et son planning, puis incluez des workflows et des diffusions.
 

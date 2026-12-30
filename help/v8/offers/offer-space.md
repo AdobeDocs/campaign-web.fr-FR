@@ -16,12 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '921'
-ht-degree: 100%
+source-wordcount: '958'
+ht-degree: 96%
 ---
 # Créer et gérer des emplacements {#offer-space}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer ou modifier un emplacement, définir ses champs de contenu et ses fonctions de rendu, puis le déployer et le prévisualiser afin que vous puissiez contrôler où et comment les offres sont exposées à un contact.
+
+>[!ENDSHADEBOX]
 
 Un **emplacement** définit où et comment une offre est exposée à un contact : le canal qu’elle utilise (e-mail, courrier, SMS, web entrant, etc.), les champs de contenu que l’offre peut utiliser et la manière dont la représentation finale est créée. Un seul environnement peut contenir plusieurs emplacements, un pour chaque point d’exposition.
 

@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1281'
-ht-degree: 100%
+source-wordcount: '1319'
+ht-degree: 97%
 ---
 # Chargement de fichier {#load-file}
 
@@ -37,6 +37,12 @@ ht-degree: 100%
 >id="acw_orchestration_loadfile_outboundtransition_reject"
 >title="Transition sortante de la gestion des rejets (pour les rejets)"
 >abstract="Transition sortante de la gestion des rejets (pour les rejets)"
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer un import de fichier externe en chargeant un exemple pour définir sa structure, en sélectionnant la source de fichier cible et en spécifiant la manière dont les erreurs de chargement sont gérées pour importer des données externes dans votre workflow.
+
+>[!ENDSHADEBOX]
 
 L’activité **Chargement de fichier** est une activité de **Data Management**. Utilisez-la lorsque vous travaillez avec des profils et des données stockés dans un fichier externe. Les profils et les données ne sont pas ajoutés à la base de données, mais tous les champs du fichier d’entrée sont disponibles pour la [personnalisation](../../personalization/gs-personalization.md) ou la mise à jour des profils ou des tables.
 

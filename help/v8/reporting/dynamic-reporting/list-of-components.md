@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '764'
-ht-degree: 100%
+source-wordcount: '802'
+ht-degree: 95%
 ---
 # Liste des composants {#list-of-components}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment utiliser les dimensions de rapports et leurs définitions, comment appliquer des mesures d’e-mail pour la diffusion et l’engagement, et comment sélectionner des segments en fonction de l’âge. Vous pourrez ainsi sélectionner les composants appropriés pour filtrer les données des destinataires dans les rapports dynamiques.
+
+>[!ENDSHADEBOX]
 
 Notez que si deux composants ne sont pas compatibles, la cellule affiche la valeur **Aucun**.
 

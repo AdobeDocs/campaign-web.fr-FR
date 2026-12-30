@@ -14,12 +14,18 @@ product_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '128'
-ht-degree: 100%
+source-wordcount: '163'
+ht-degree: 78%
 ---
 # Non-délivrables et rebonds{#non-deliverables-and-bounces}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment lire les erreurs de diffusion dans le tableau [!UICONTROL Aperçu], distinguer les bounces temporaires et permanents et analyser la répartition des bounces sur les domaines des destinataires, afin de déterminer où vos diffusions échouent.
+
+>[!ENDSHADEBOX]
 
 Le rapport **[!UICONTROL Non-délivrables et rebonds]** fournit des détails sur toutes les erreurs rencontrées lors d’une diffusion.
 

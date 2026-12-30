@@ -17,10 +17,10 @@ feature_v2:
 subfeature_v2:
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1170'
-ht-degree: 100%
+source-wordcount: '1211'
+ht-degree: 96%
 ---
 # Définir du contenu spécifique à une page de destination {#lp-content}
 
@@ -33,6 +33,12 @@ ht-degree: 100%
 >id="acw_landingpages_primarypage"
 >title="Définir les paramètres de la page principale"
 >abstract="La page principale est la page que les utilisateurs et les utilisatrices voient en premier après avoir cliqué sur le lien de votre page de destination (à partir d’un e-mail ou d’un site web, par exemple)."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer le composant [!UICONTROL Formulaire] sur une page de destination, définir les actions d’envoi et les messages de confirmation, et personnaliser les éléments de formulaire avec des paramètres de style, afin de concevoir le contenu de chaque page de destination en fonction de vos besoins.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez modifier le contenu de n’importe quelle page de votre page de destination.
 

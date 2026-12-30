@@ -14,10 +14,10 @@ product_v2:
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '806'
-ht-degree: 100%
+source-wordcount: '842'
+ht-degree: 95%
 ---
 # Créer le workflow {#create-first-workflow}
 
@@ -25,6 +25,12 @@ ht-degree: 100%
 >id="acw_campaign_creation_workflow"
 >title="Liste des workflows de la campagne"
 >abstract="L’onglet **Workflows** dresse la liste des workflows liés à la campagne. Cliquez sur le nom d’un workflow pour le modifier. Utilisez le bouton **Créer un workflow** pour ajouter un nouveau workflow à cette campagne."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment créer un workflow autonome ou un workflow de campagne en sélectionnant un modèle et en définissant des propriétés générales, puis en utilisant des modèles de workflow pour réutiliser des paramètres et des activités préconfigurés dans de nouveaux workflows.
+
+>[!ENDSHADEBOX]
 
 Vous pouvez créer des workflows autonomes ou des workflows au sein d’une campagne. La première étape consiste à sélectionner un modèle et à définir ses propriétés générales. Vous pouvez ensuite configurer d’autres paramètres si nécessaire.
 

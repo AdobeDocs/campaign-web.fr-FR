@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1130'
-ht-degree: 100%
+source-wordcount: '1164'
+ht-degree: 97%
 ---
 # Créer et gérer des services d’abonnement {#manage-services}
 
@@ -22,6 +22,12 @@ ht-degree: 100%
 >id="acw_subscriptions_list"
 >title="Créer et gérer des services"
 >abstract="Utilisez Adobe Campaign pour créer et surveiller vos services tels que les newsletters, ainsi que pour vérifier les abonnements et désabonnements relatifs à ces services. Les abonnements ne s’appliquent qu’aux diffusions e-mail et SMS."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment accéder aux services d&#39;abonnement, créer un service pour les e-mails ou les SMS et configurer un message de confirmation afin de surveiller les abonnements et les désabonnements à vos newsletters et alertes.
+
+>[!ENDSHADEBOX]
 
 Utilisez Adobe Campaign Web pour créer et surveiller vos services tels que les newsletters, ainsi que pour vérifier les abonnements et désabonnements relatifs à ces services.
 

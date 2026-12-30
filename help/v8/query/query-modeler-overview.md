@@ -11,10 +11,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '898'
-ht-degree: 100%
+source-wordcount: '936'
+ht-degree: 95%
 ---
 # Utiliser le concepteur de requête {#segment-builder}
 
@@ -32,6 +32,12 @@ ht-degree: 100%
 >id="acw_deliveries_refine_target"
 >title="Affiner la cible"
 >abstract="Ces règles ne peuvent être modifiées que dans la console cliente."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment trouver le module de modélisation des requêtes Web Adobe Campaign, créer des règles de filtrage sur sa zone de travail centrale et passer en revue les informations de requête dans le volet [!UICONTROL Propriétés de la règle], afin de pouvoir filtrer la base de données selon divers critères.
+
+>[!ENDSHADEBOX]
 
 L’interface utilisateur web d’Adobe Campaign comporte un concepteur de requête qui simplifie le processus de filtrage des bases de données selon différents critères. Elle assure une compatibilité totale avec les requêtes créées dans la console cliente, ce qui facilite une transition transparente vers l’interface utilisateur web.
 

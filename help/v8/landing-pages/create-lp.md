@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1660'
-ht-degree: 100%
+source-wordcount: '1699'
+ht-degree: 97%
 ---
 # Créer et publier des landing pages {#create-lp}
 
@@ -33,6 +33,12 @@ ht-degree: 100%
 >id="acw_landingpages_menu"
 >title="Créer et gérer des landing pages"
 >abstract="Adobe Campaign vous permet de créer, concevoir et partager des landing pages afin d’orienter vos utilisateurs et vos utilisatrices vers des pages web en ligne où vous pouvez gérer des cas d’utilisation d’acquisition, d’abonnement/de désabonnement et de liste de blocage, en fonction de modèles intégrés."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment accéder à l&#39;inventaire des pages de destination, créer une page à partir d&#39;un modèle disponible dans [!DNL Adobe Campaign], configurer la protection captcha, puis la tester et la publier afin de pouvoir insérer un lien vers votre formulaire dans une diffusion.
+
+>[!ENDSHADEBOX]
 
 L’interface d’utilisation web de Campaign vous permet de créer, concevoir et publier des landing pages. Une fois la publication effectuée, vous pouvez insérer un lien vers votre formulaire dans une diffusion. Lorsque les personnes destinataires cliquent sur ce lien, elles sont redirigées vers la page de destination correspondante.
 

@@ -27,10 +27,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '1096'
-ht-degree: 100%
+source-wordcount: '1133'
+ht-degree: 96%
 ---
 # Utiliser des modèles de contenu {#content-templates}
 
@@ -38,6 +38,12 @@ ht-degree: 100%
 >id="acw_contenttemplate_menu"
 >title="Modèles de contenu"
 >abstract="Pour un processus de conception accéléré et amélioré, vous pouvez créer des modèles d’e-mails autonomes pour réutiliser facilement le contenu personnalisé dans Adobe Campaign. Ces modèles de contenu peuvent être entièrement conçus, en fonction de modèles intégrés ou personnalisés, créés à partir d’un contenu existant ou importés dans l’éditeur de modèles de contenu."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment accéder aux modèles de contenu, les créer entièrement ou à partir de contenu d&#39;e-mail existant, et les modifier, les supprimer ou les dupliquer afin que les utilisateurs marketing puissent réutiliser et adapter vos conceptions dans leurs propres e-mails.
+
+>[!ENDSHADEBOX]
 
 Pour un processus de conception accéléré et amélioré, vous pouvez créer des modèles autonomes afin de réutiliser facilement le contenu personnalisé dans [!DNL Adobe Campaign]. Ces modèles de contenu peuvent être conçus en intégralité, en fonction de modèles intégrés ou personnalisés, créés à partir d’un contenu existant ou importés dans l’éditeur de modèles de contenu.
 

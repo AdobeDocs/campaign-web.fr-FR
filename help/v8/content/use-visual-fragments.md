@@ -12,12 +12,18 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '623'
-ht-degree: 100%
+source-wordcount: '661'
+ht-degree: 94%
 ---
 # Ajout de fragments visuels à vos e-mails {#use-visual-fragments}
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment insérer des blocs visuels réutilisables dans des e-mails ou des modèles avec le Designer d’e-mail, utiliser des fragments en lecture seule et rompre l’héritage, afin de pouvoir modifier le contenu des fragments indépendamment lorsque votre e-mail en a besoin.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

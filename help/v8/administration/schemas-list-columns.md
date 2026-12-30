@@ -9,10 +9,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '247'
-ht-degree: 100%
+source-wordcount: '283'
+ht-degree: 87%
 ---
 # Configurer des colonnes de listes {#list-columns}
 
@@ -21,6 +21,12 @@ ht-degree: 100%
 >title="Configuration de la liste d’inventaire"
 >abstract="Configurez les colonnes affichées par défaut dans les vues de liste. Chaque colonne affiche son libellé et l’attribut correspondant. Ajoutez des filtres personnalisés pour afficher les champs de filtre d’accès rapide dans le volet Filtres de la vue Liste."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/conf/schemas/schemas-custom-filters.html?lang=fr" text="Ajouter des filtres personnalisés"
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment ouvrir une définition d’écran de schéma modifiable, sélectionner les attributs affichés comme colonnes de liste par défaut et vérifier le résultat dans la liste des profils afin que les utilisateurs voient les données qui comptent le plus.
+
+>[!ENDSHADEBOX]
 
 La section **[!UICONTROL Configuration de la liste d’inventaire]** vous permet de configurer les colonnes affichées par défaut dans les vues Liste. Chaque colonne affiche son libellé et l’attribut correspondant.
 

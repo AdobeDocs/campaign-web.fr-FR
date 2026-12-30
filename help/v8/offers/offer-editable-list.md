@@ -16,14 +16,20 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '449'
-ht-degree: 100%
+source-wordcount: '485'
+ht-degree: 92%
 ---
 # Ajouter une liste modifiable au schéma d’offre {#offer-editable-list}
 
-Lorsque vous [étendez le schéma  [!DNL nms:offer] ](../administration/schemas.md) avec un lien de collection personnalisée, tel qu’un ensemble de segments liés à une offre, vous pouvez l’exposer en tant que liste modifiable directement dans la section **[!UICONTROL Options personnalisées]** de l’offre. Au lieu de gérer les enregistrements associés via un écran distinct, la collection est affichée sous forme de liste dans les détails de l’offre, et vous pouvez créer de nouveaux enregistrements associés directement dans cette liste, via une boîte de dialogue dédiée.
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment ajouter un champ de lien de collection au schéma [!DNL nms:offer], configurer sa liste modifiable et l&#39;utiliser dans une offre, afin de pouvoir gérer les enregistrements associés directement à partir de l&#39;écran des détails de l&#39;offre.
+
+>[!ENDSHADEBOX]
+
+Lorsque vous [étendez le schéma  [!DNL nms:offer] &#x200B;](../administration/schemas.md) avec un lien de collection personnalisée, tel qu’un ensemble de segments liés à une offre, vous pouvez l’exposer en tant que liste modifiable directement dans la section **[!UICONTROL Options personnalisées]** de l’offre. Au lieu de gérer les enregistrements associés via un écran distinct, la collection est affichée sous forme de liste dans les détails de l’offre, et vous pouvez créer de nouveaux enregistrements associés directement dans cette liste, via une boîte de dialogue dédiée.
 
 >[!NOTE]
 >

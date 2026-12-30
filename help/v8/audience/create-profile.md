@@ -10,10 +10,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '601'
-ht-degree: 100%
+source-wordcount: '639'
+ht-degree: 94%
 ---
 # Créer un profil {#profiles}
 
@@ -51,6 +51,12 @@ ht-degree: 100%
 >id="acw_recipients_creation_othersfields"
 >title="Autres"
 >abstract="Cette section fournit des attributs intégrés supplémentaires. Pour modifier des informations, apportez les modifications directement dans le champ correspondant, puis cliquez sur le bouton **Enregistrer** situé dans le coin supérieur droit de l’écran."
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment ajouter un profil dans Campaign Web en saisissant des informations de base, des coordonnées et une adresse postale, puis en enregistrant l’enregistrement afin que le profil soit stocké dans la base de données et disponible pour des modifications ultérieures.
+
+>[!ENDSHADEBOX]
 
 Pour créer un profil, procédez comme suit :
 

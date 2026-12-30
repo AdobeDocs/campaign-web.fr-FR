@@ -9,10 +9,10 @@ product_v2:
     internal-label: Campaign v8
   - id: ccdd4c6f-8203-4e89-85f0-79883f86f5fd
     internal-label: Campaign v8 Web User Interface
-source-git-commit: 4fa6c49fb2456ef2edeb3f609b77c0cc5d33b95e
+source-git-commit: f8cc0a9e5b44e86d5d816361332deb22e4bcdeb9
 workflow-type: tm+mt
-source-wordcount: '744'
-ht-degree: 100%
+source-wordcount: '777'
+ht-degree: 95%
 ---
 # Modifier des champs personnalisés {#fields}
 
@@ -21,6 +21,12 @@ ht-degree: 100%
 >title="Configuration de l’écran de détails"
 >abstract="Configurez les champs personnalisés qui s’affichent dans les écrans de détails et organisez-les en sections. Ajoutez des listes de collections pour afficher les données associées dans les écrans de profil."
 >additional-url="https://experienceleague.adobe.com/docs/campaign-web/v8/conf/schemas/schemas-collection-lists.html?lang=fr" text="Ajouter des listes de collections"
+
+>[!BEGINSHADEBOX]
+
+**Sur cette page :** Découvrez comment configurer les paramètres et la visibilité des champs personnalisés, prévisualiser le résultat et organiser les champs en sous-sections, afin de pouvoir contrôler quels attributs apparaissent sur les écrans de détails.
+
+>[!ENDSHADEBOX]
 
 Les champs personnalisés sont des attributs supplémentaires ajoutés aux schémas prêts à l’emploi via la console Adobe Campaign. Ils vous permettent de personnaliser les schémas en incluant de nouveaux attributs en fonction des besoins de votre entreprise.
 
